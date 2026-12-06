@@ -1,0 +1,33 @@
+{
+  "created": "2026-12-06T09:22:21Z",
+  "coins": [
+    "BTC",
+    "ETH",
+    "SOL",
+    "BTW",
+    "HYPE",
+    "MUSTOCK",
+    "QNT"
+  ],
+  "items": [],
+  "movers": [
+    {
+      "symbol": "ETHUSDT",
+      "change_pct": 8.33,
+      "last": 1394.62
+    },
+    {
+      "symbol": "SOLUSDT",
+      "change_pct": 8.94,
+      "last": 58.96
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "change_pct": 6.78,
+      "last": 60.465
+    }
+  ],
+  "errors": [
+    "CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests)"
+  ]
+}
