@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0e1116">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<title>Crypto Trader</title>
+<style>
+:root{--bg:#0b0e13;--panel:#131820;--panel2:#0f141b;--line:#232b36;--text:#e6edf3;--mute:#8b949e;--green:#3fb950;--red:#f85149;--amber:#e3b341;--blue:#58a6ff;--r:12px}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{position:sticky;top:0;z-index:5;background:rgba(11,14,19,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:10px 16px env(safe-area-inset-top)}
+.hrow{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:8px;font-weight:700;font-size:16px}
+.brand img{width:26px;height:26px;border-radius:7px}
+.pill{padding:2px 9px;border-radius:99px;border:1px solid var(--line);font-size:12px;color:var(--mute);white-space:nowrap}
+.pill.paper{color:var(--amber);border-color:#5c4813}.pill.live{color:var(--red);border-color:#6b2420}
+.sp{margin-left:auto}
+nav{display:flex;gap:4px;overflow-x:auto;margin-top:8px;scrollbar-width:none}
+nav button{background:none;border:0;color:var(--mute);padding:7px 12px;border-radius:8px;cursor:pointer;font:inherit;white-space:nowrap}
+nav button.on{background:var(--panel);color:var(--text)}
+main{padding:16px;max-width:1100px;margin:0 auto}
+section{display:none}section.on{display:block}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:16px;margin-bottom:14px}
+.card h2{font-size:15px;margin:0 0 12px;display:flex;align-items:center;gap:8px}
+.hero{background:linear-gradient(135deg,#132238,#131820 60%);border-color:#1f3a5c}
+.hero h2{font-size:18px}
+.big{width:100%;padding:16px;font-size:17px;font-weight:700;border:0;border-radius:10px;background:var(--blue);color:#04101f;cursor:pointer}
+.big:disabled{background:#2a3b52;color:#9fb3c8;cursor:wait}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end}
+label{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--mute);flex:1 1 120px;min-width:0}
+input,select{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:9px 10px;font:inherit;width:100%}
+button.go{background:var(--blue);color:#04101f;border:0;border-radius:8px;padding:10px 14px;font-weight:600;cursor:pointer;white-space:nowrap}
+button.ok{background:var(--green);color:#03140a;border:0;border-radius:8px;padding:10px 14px;font-weight:700;cursor:pointer}
+button.alt{background:none;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:9px 12px;cursor:pointer;white-space:nowrap}
+button:disabled{opacity:.55;cursor:wait}
+pre{background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:12px;white-space:pre-wrap;word-break:break-word;font:12.5px/1.5 Consolas,Menlo,monospace;margin:10px 0 0;max-height:560px;overflow:auto}
+pre:empty{display:none}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line)}
+th{color:var(--mute);font-weight:500}
+.up{color:var(--green)}.down{color:var(--red)}.mute{color:var(--mute)}.warn{color:var(--amber)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.tile{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:10px}
+.tile b{display:block;font-size:12px;color:var(--mute)}.tile span{font-size:17px;font-weight:600}
+.note{color:var(--mute);font-size:12px;margin-top:8px}
+.badge{font-size:11px;font-weight:700;padding:3px 8px;border-radius:6px;letter-spacing:.3px}
+.b-long{background:#12301b;color:var(--green)}.b-short{background:#3a1715;color:var(--red)}
+.b-EDGE{background:#12301b;color:var(--green)}.b-SLIGHT{background:#2d2a10;color:var(--amber)}
+.b-COIN,.b-UNCLEAR{background:#222a35;color:var(--mute)}.b-NEGATIVE{background:#3a1715;color:var(--red)}
+.idea{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
+.kv{background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+.kv small{display:block;color:var(--mute);font-size:11px}.kv b{font-size:15px}
+.bar{height:8px;border-radius:99px;background:#3a1715;overflow:hidden;display:flex;margin:6px 0}
+.bar i{display:block;background:var(--green)}.bar u{display:block;background:#2a3340}
+.list .it{display:flex;align-items:center;gap:8px;padding:10px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.list .it:last-child{border:0}
+details summary{cursor:pointer;color:var(--blue);margin-top:10px}
+.steps{margin:8px 0 0 18px;padding:0;color:#c9d1d9}
+.steps li{margin:3px 0}
+#banner{display:none;background:#3d2c00;color:#ffd166;padding:10px 16px;cursor:pointer;text-align:center}
+.switch{display:flex;flex-direction:row;align-items:center;gap:8px;font-size:13px;color:var(--mute);cursor:pointer;flex:0 0 auto}
+.switch input{width:auto}
+#qr{background:#fff;padding:10px;border-radius:10px;display:inline-block;margin-top:10px}
+@media (max-width:640px){main{padding:12px}.idea{grid-template-columns:repeat(2,1fr)}.hide-sm{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="hrow">
+    <div class="brand"><img src="/icon-192.png" alt="">Crypto Trader</div>
+    <span class="pill" id="mk">-</span>
+    <span class="pill" id="mode">-</span>
+    <span class="pill sp" id="pnl">P/L today -</span>
+  </div>
+  <nav id="tabs"></nav>
+</header>
+<div id="banner" onclick="this.style.display='none'"></div>
+<main>
+
+<section id="home">
+  <div class="card hero">
+    <h2>One button: scan, plan, odds, size, risk</h2>
+    <div class="row" style="margin-bottom:12px">
+      <label>Candles<select id="ap_int"><option>5m</option><option selected>15m</option><option>1h</option><option>4h</option></select></label>
+      <label>Coins to scan<select id="ap_top"><option>25</option><option selected>40</option><option>80</option></select></label>
+      <label class="switch"><input type="checkbox" id="auto"> Auto every 15 min</label>
+    </div>
+    <button class="big" id="runall" onclick="runAll()">Run Everything</button>
+    <div class="note" id="aptime">Never run yet.</div>
+    <div class="note" id="autostat"></div>
+  </div>
+
+  <div class="card" id="bestcard" style="display:none"></div>
+  <pre id="decout"></pre>
+  <div class="card" id="othercard" style="display:none"><h2>Other ideas</h2><div class="list" id="others"></div></div>
+
+  <div class="card"><h2>Open positions</h2><div id="poslist" class="mute">None.</div>
+    <div class="row" style="margin-top:10px"><button class="alt" onclick="act('positions',{},'homeout')">Refresh P/L</button></div>
+    <pre id="homeout"></pre></div>
+
+  <div class="card"><h2>Watchlist <span class="mute" style="font-weight:400;font-size:12px">live, every 15s</span></h2><div class="grid" id="tiles"></div></div>
+
+  <div class="card"><h2>Full report</h2><pre id="apout" class="mute">Press Run Everything.</pre></div>
+</section>
+
+<section id="tools">
+  <div class="card"><h2>Scanner</h2>
+    <div class="row">
+      <label>Candles<select id="s_int"><option>5m</option><option selected>15m</option><option>1h</option><option>4h</option></select></label>
+      <label>Side<select id="s_side"><option>both</option><option>long</option><option>short</option></select></label>
+      <label>Top coins<input id="s_top" value="40"></label>
+      <label>Only these (optional)<input id="s_syms" placeholder="BTC,ETH,SOL"></label>
+      <label>New listings<select id="s_fresh"><option value="">no</option><option value="1">refresh list</option></select></label>
+      <button class="go" onclick="act('scan',{interval:v('s_int'),side:v('s_side'),top:v('s_top'),symbols:v('s_syms'),fresh:v('s_fresh'),min_volume:1000000},'scanout')">Scan</button>
+    </div><pre id="scanout"></pre></div>
+
+  <div class="card"><h2>Entry check</h2>
+    <div class="row">
+      <label>Coin<input id="e_sym" placeholder="BTCUSDT"></label>
+      <label>Setup<select id="e_setup"><option>breakout</option><option>pullback</option><option>orb</option><option>level</option></select></label>
+      <label>Side<select id="e_side"><option>long</option><option>short</option></select></label>
+      <label>Candles<select id="e_int"><option>5m</option><option selected>15m</option><option>1h</option></select></label>
+      <label>Level<input id="e_lvl" placeholder="for level"></label>
+      <button class="go" onclick="act('entry',{symbol:v('e_sym'),setup:v('e_setup'),side:v('e_side'),interval:v('e_int'),level:v('e_lvl')},'entryout')">Check</button>
+    </div><pre id="entryout"></pre></div>
+
+  <div class="card"><h2>Plan a trade (exit + odds + size + risk)</h2>
+    <div class="row">
+      <label>Coin<input id="p_sym" placeholder="BTCUSDT"></label>
+      <label>Side<select id="p_side"><option>long</option><option>short</option></select></label>
+      <label>Entry (empty = now)<input id="p_entry"></label>
+      <label>Stop<input id="p_stop" value="atr:1.5"></label>
+      <label>Target<input id="p_tgt" value="r:2"></label>
+      <label>Leverage<input id="p_lev" placeholder="3"></label>
+      <label>Candles<select id="p_int"><option>5m</option><option selected>15m</option><option>1h</option></select></label>
+      <button class="go" onclick="planManual()">Plan it</button>
+    </div>
+    <div class="note">Stop: atr:1.5 / pct:2 / price:67200 / swing. Target: r:2 / pct:4 / price:71000. The plan becomes ticket 1 on Home.</div>
+    <pre id="planout"></pre></div>
+
+  <div class="card"><h2>Funding & crowding</h2>
+    <div class="row"><label>Coins<input id="f_syms" placeholder="BTC,ETH,SOL"></label>
+      <button class="go" onclick="act('funding',{symbols:v('f_syms'),exchange:cfg.exchange},'fundout')">Check</button>
+      <button class="alt" onclick="act('funding_scan',{exchange:cfg.exchange},'fundout')">Scan extremes</button></div>
+    <pre id="fundout"></pre></div>
+  <div class="card"><h2>News</h2>
+    <div class="row"><label>Coins (empty = watchlist)<input id="n_coins" placeholder="BTC,SOL"></label>
+      <button class="go" onclick="act('news',{coins:v('n_coins'),all:1},'newsout')">Get news</button></div>
+    <pre id="newsout"></pre></div>
+  <div class="card"><h2>Coin info</h2>
+    <div class="row"><label>Coins (1-6)<input id="ci" placeholder="SOL,SUI"></label>
+      <button class="go" onclick="act('coininfo',{coins:v('ci')},'coinout')">Look up</button></div>
+    <pre id="coinout"></pre></div>
+</section>
+
+<section id="positions">
+  <div class="card"><h2>Positions</h2>
+    <div class="row"><button class="go" onclick="act('positions',{},'posout')">Refresh</button>
+      <label>Close coin<input id="c_sym" placeholder="BTCUSDT"></label>
+      <label>Close price (empty = now)<input id="c_px"></label>
+      <button class="alt" onclick="act('close',{symbol:v('c_sym'),price:v('c_px')},'posout')">Close / record close</button></div>
+    <pre id="posout"></pre></div>
+  <div class="card"><h2>Results</h2><div class="grid" id="stats"></div>
+    <div class="row" style="margin-top:10px"><button class="alt" onclick="act('log',{},'logout')">Trade log</button>
+    <button class="alt" onclick="act('limits',{},'logout')">My limits today</button></div><pre id="logout"></pre></div>
+</section>
+
+<section id="alerts">
+  <div class="card"><h2>Alerts</h2>
+    <div class="row"><label>Coin<input id="a_sym" placeholder="BTCUSDT"></label>
+      <label>When<select id="a_kind"><option value="above">price above</option><option value="below">price below</option><option value="move">moves % (either way)</option><option value="funding">minutes before funding</option></select></label>
+      <label>Value<input id="a_val"></label>
+      <button class="go" onclick="act('alert_add',{symbol:v('a_sym'),kind:v('a_kind'),value:v('a_val')},'alout')">Add</button>
+      <button class="alt" onclick="act('alerts_check',{},'alout')">Check now</button>
+      <button class="alt" onclick="act('alerts_reset',{},'alout')">Clear rung</button></div>
+    <div id="allist" style="margin-top:12px"></div>
+    <div class="note">Checked every 30 seconds while this page is open. Phone push: set an ntfy topic in Settings.</div>
+    <pre id="alout"></pre></div>
+</section>
+
+<section id="settings">
+  <div class="card"><h2>Settings</h2>
+    <div class="row" id="cfgform"></div>
+    <div class="row" style="margin-top:12px"><button class="go" onclick="saveCfg()">Save</button>
+      <button class="alt" onclick="act('setup_check',{},'cfgout')">Test connection</button></div>
+    <div class="note">Safety caps: risk per trade max 5%, daily loss max 20%, leverage max 20x.</div>
+    <pre id="cfgout"></pre></div>
+  <div class="card" id="phonecard"><h2>Phone app</h2><div id="phone" class="mute">Loading...</div></div>
+</section>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+const TABS=[["home","Home"],["tools","Tools"],["positions","Positions"],["alerts","Alerts"],["settings","Settings"]];
+let cfg={}, st={}, busy=false;
+const $=id=>document.getElementById(id), v=id=>($(id).value||"").trim();
+TABS.forEach(([id,t])=>{const b=document.createElement("button");b.textContent=t;b.onclick=()=>show(id);b.id="tab_"+id;$("tabs").appendChild(b)});
+function show(id){document.querySelectorAll("section").forEach(s=>s.classList.toggle("on",s.id==id));
+  document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("on",b.id=="tab_"+id));
+  if(id=="settings") phone(); window.scrollTo(0,0)}
+show("home");
+if("serviceWorker" in navigator){navigator.serviceWorker.register("/sw.js").catch(()=>{})}
+
+async function post(url,body){const r=await fetch(url,{method:"POST",headers:{"Content-Type":"application/json","X-Requested-With":"dashboard"},body:JSON.stringify(body)});
+  const j=await r.json(); if(!r.ok) throw new Error(j.error||r.status); return j;}
+function lock(on){busy=on;document.querySelectorAll("button").forEach(b=>{if(!b.closest("nav"))b.disabled=on})}
+async function act(action,params,out){
+  const el=out?$(out):null; if(el) el.textContent="Working... (live data)";
+  lock(true);let j=null;
+  try{j=await post("/api/run",{action,params});
+    if(el) el.textContent=j.results.map(r=>(j.results.length>1?"### "+r.cmd+"\n":"")+r.out.trim()).join("\n\n");}
+  catch(e){if(el) el.textContent="Error: "+e.message}
+  lock(false); await load(); return j;
+}
+async function runAll(){
+  if(busy) return; const t0=Date.now(); const btn=$("runall");
+  const tick=setInterval(()=>{btn.textContent="Working... "+Math.round((Date.now()-t0)/1000)+"s  (scan, odds, risk)"},500);
+  await act("autopilot",{interval:v("ap_int"),top:v("ap_top")},"apout");
+  clearInterval(tick); btn.textContent="Run Everything";
+  const ap=st.autopilot||{}; if(ap.best){beep();banner("Trade idea ready: "+ap.best+" (waiting for your yes)")}
+}
+function planManual(){act("plan",{symbol:v("p_sym"),side:v("p_side"),entry:v("p_entry"),stop:v("p_stop"),target:v("p_tgt"),leverage:v("p_lev"),interval:v("p_int")},"planout")}
+function planIdea(sym,side){show("tools");$("p_sym").value=sym;$("p_side").value=side;planManual()}
+
+function fmt(x){if(x==null||x==="")return"-";x=+x;const a=Math.abs(x);return a>=1000?x.toLocaleString(undefined,{maximumFractionDigits:2}):a>=1?x.toFixed(4):a>=0.01?x.toFixed(5):x.toPrecision(4)}
+function usd(x){return x==null?"-":"$"+(+x).toFixed(2)}
+function esc(s){return String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+function vb(vd){return vd?`<span class="badge b-${vd.split(" ")[0]}">${vd}</span>`:""}
+function steps(o){const q=o.contracts!=null?o.contracts+" contracts":o.qty+" "+o.symbol.replace("USDT","");const px=fmt(o.price||o.entry_ref);
+  if(o.market=="futures") return [`Open ${o.exchange.toUpperCase()} app > Futures > USDT-M > ${o.symbol}`,`Margin: Isolated, Leverage: ${o.leverage}x`,`Limit order, price ${px}`,`Quantity: ${q}`,`TP/SL on: take profit ${fmt(o.take_profit)}, stop loss ${fmt(o.stop_loss)}`,`Press ${o.side=="BUY"?"Buy/Long":"Sell/Short"}, then check TP/SL shows on the position`];
+  return [`Open ${o.exchange.toUpperCase()} app > Spot > ${o.symbol}`,`Limit buy at ${px}, amount ${q}`,`After the fill, OCO sell: take profit ${fmt(o.take_profit)}, stop ${fmt(o.stop_loss)}`]}
+
+function renderAuto(){
+  const ap=st.autopilot||{}; const ideas=ap.ideas||[];
+  $("aptime").textContent=ap.created?("Last run "+new Date(ap.created).toLocaleString()+" | scanned "+(ap.scanned||0)+" coins, "+(ap.hits||0)+" setups"):"Never run yet.";
+  const best=ideas.find(i=>i.symbol==ap.best);
+  const bc=$("bestcard");
+  if(best&&best.order){const o=best.order,p=best.plan,w=best.win_pct,l=best.loss_pct;
+    const done=(st.positions||[]).some(x=>x.symbol==best.symbol);
+    bc.style.display="";bc.innerHTML=`<h2>Best idea right now ${vb(best.verdict)}</h2>
+    <div class="row" style="align-items:center;gap:8px"><b style="font-size:22px">${best.symbol}</b><span class="badge b-${best.side}">${best.side.toUpperCase()}</span><span class="mute">${esc(best.setup)} on ${ap.interval} | ${ap.exchange} ${ap.market}</span></div>
+    <div class="note">${esc(best.why)}</div>
+    <div class="idea"><div class="kv"><small>Entry</small><b>${fmt(p.entry)}</b></div><div class="kv"><small>Stop-loss</small><b class="down">${fmt(p.stop)}</b></div><div class="kv"><small>Take-profit</small><b class="up">${fmt(p.target)}</b></div>
+    <div class="kv"><small>Size</small><b>${o.contracts!=null?o.contracts+" ct":o.qty}</b></div><div class="kv"><small>Max loss</small><b class="down">${usd(o.max_loss_usdt)}</b></div><div class="kv"><small>If target</small><b class="up">${usd(o.reward_usdt)}</b></div></div>
+    <div class="mute" style="font-size:12px">Simulated: target first ${w}% | stop first ${l}% | ${best.expectancy_R>0?"+":""}${(+best.expectancy_R).toFixed(2)}R per trade</div>
+    <div class="bar"><i style="width:${w}%"></i><u style="width:${best.neither_pct}%"></u></div>
+    ${best.funding?`<div class="note">Funding ${best.funding.rate_pct}%${best.funding.long_pct?" | "+Math.round(best.funding.long_pct)+"% accounts long":""} - ${esc(best.funding.reads.join("; "))}</div>`:""}
+    ${(best.notes||[]).map(n=>`<div class="note warn">! ${esc(n)}</div>`).join("")}
+    ${done?`<div class="note up">Opened. See Positions.</div>`:`<div class="row" style="margin-top:12px">
+      <label>Type yes to approve<input id="yes1" placeholder="yes / haan"></label>
+      <button class="ok" onclick="act('approve_paper',{index:1,reply:v('yes1')},'decout')">Approve + Paper trade</button></div>
+    <details><summary>Place it for real in the app (you do this)</summary><ol class="steps">${steps(o).map(s=>"<li>"+esc(s)+"</li>").join("")}</ol>
+      <div class="row" style="margin-top:8px"><label>Approve<input id="yes2" placeholder="yes"></label><label>Your fill price<input id="fill1"></label>
+      <button class="alt" onclick="realFill()">Record real trade</button></div></details>`}
+    `;}
+  else if(ap.created){bc.style.display="";bc.innerHTML=`<h2>No trade right now</h2><div class="mute">Nothing passed every check (odds, risk, do-not-chase). No edge, no trade. Try again later or another timeframe.</div>`}
+  else bc.style.display="none";
+  const rest=ideas.filter(i=>i.symbol!=ap.best);
+  $("othercard").style.display=rest.length?"":"none";
+  $("others").innerHTML=rest.map(i=>`<div class="it"><b>${i.symbol}</b><span class="badge b-${i.side}">${i.side}</span><span class="mute">${esc(i.setup)}</span>
+    ${i.verdict?vb(i.verdict)+`<span class="mute">win ${i.win_pct}% | ${i.expectancy_R>0?"+":""}${(+i.expectancy_R).toFixed(2)}R</span>`:`<span class="mute">${esc((i.notes||[]).join("; ")||i.status)}</span>`}
+    ${i.risk&&i.risk.verdict=="FAIL"?`<span class="warn" style="font-size:12px">risk: ${esc(i.risk.fails[0]||"")}</span>`:""}
+    <button class="alt sp" onclick="planIdea('${i.symbol}','${i.side}')">Plan</button></div>`).join("");
+}
+async function realFill(){const a=await act("approve",{index:1,reply:v("yes2")},"decout"); if(a&&a.results[0].code==0) act("placed",{index:1,price:v("fill1")},"decout")}
+
+async function load(){
+  try{st=await (await fetch("/api/state")).json()}catch(e){return}
+  cfg=st.config;
+  $("mk").textContent=cfg.exchange.toUpperCase()+" "+cfg.market;
+  $("mode").textContent=cfg.paper?"PAPER":"LIVE"; $("mode").className="pill "+(cfg.paper?"paper":"live");
+  const p=st.today_pnl||0; $("pnl").innerHTML="Today <span class='"+(p>=0?"up":"down")+"'>"+(p>=0?"+":"")+"$"+p.toFixed(2)+"</span>";
+  const pos=st.positions||[];
+  $("poslist").innerHTML=pos.length?"<table><tr><th>Coin</th><th>Side</th><th class=hide-sm>Mode</th><th>Entry</th><th>Stop</th><th>Target</th></tr>"+
+    pos.map(x=>`<tr><td>${x.symbol}</td><td><span class="badge b-${x.side}">${x.side}</span></td><td class=hide-sm>${x.mode}</td><td>${fmt(x.entry)}</td><td>${fmt(x.stop)}</td><td>${fmt(x.target)}</td></tr>`).join("")+"</table>":"<span class=mute>None.</span>";
+  const cl=st.closed||[], wins=cl.filter(e=>e.pnl_usdt>0).length;
+  $("stats").innerHTML=[["Trades",cl.length],["Win rate",cl.length?Math.round(wins/cl.length*100)+"%":"-"],["Total P/L",usd(st.total_pnl)],["Today",usd(st.today_pnl)]]
+    .map(([k,x])=>`<div class=tile><b>${k}</b><span>${x}</span></div>`).join("");
+  const al=st.alerts||[];
+  $("allist").innerHTML=al.length?"<table><tr><th>#</th><th>Coin</th><th>When</th><th>Value</th><th>Status</th><th></th></tr>"+
+    al.map((a,i)=>`<tr><td>${i+1}</td><td>${a.symbol}</td><td>${esc(a.label||a.kind)}</td><td>${a.kind=="above"||a.kind=="below"?fmt(a.value):a.value}</td><td>${a.rang?"<span class=warn>RANG</span>":"waiting"}</td><td><button class=alt onclick="act('alert_remove',{index:${i+1}},'alout')">x</button></td></tr>`).join("")+"</table>":"<span class=mute>No alerts.</span>";
+  if(!$("cfgform").dataset.done) cfgForm();
+  const A=st.auto||{};
+  $("autostat").innerHTML=A.on?`<span class="up">AUTO PAPER ON</span> | ${A.running?"running now...":"next run "+(A.next_run?new Date(A.next_run).toLocaleTimeString():"soon")}${A.last_run?" | last: "+new Date(A.last_run).toLocaleTimeString()+" ("+esc(A.last_result)+")":""}`:"Auto Paper is off (Settings).";
+  renderAuto(); prices();
+}
+async function prices(){
+  const w=st.watchlist||[]; if(!w.length) return;
+  try{const j=await (await fetch("/api/prices?symbols="+encodeURIComponent(w.join(",")))).json();
+    $("tiles").innerHTML=w.map(s=>{const t=j[s]; if(!t) return `<div class=tile><b>${s}</b><span class=mute>-</span></div>`;
+      const c=t.change_pct||0; return `<div class=tile><b>${s}</b><span>${fmt(t.last)}</span> <small class="${c>=0?"up":"down"}">${c>=0?"+":""}${c.toFixed(2)}%</small></div>`}).join("");
+  }catch(e){}
+}
+const FIELDS=[["exchange","Exchange",["binance","mexc"]],["market","Market",["futures","spot"]],["account_usdt","Account (USDT)"],["risk_per_trade_pct","Risk per trade %"],
+ ["daily_loss_limit_pct","Daily loss limit %"],["max_leverage","Max leverage"],["default_leverage","Default leverage"],["max_open_positions","Max open positions"],
+ ["max_margin_pct","Max margin per trade %"],["min_reward_risk","Min reward:risk"],["max_losses_in_a_row","Cooldown after losers"],["paper","Paper mode",["true","false"]],
+ ["phone_access","Phone access (same WiFi)",["false","true"]],["auto_paper","Auto Paper (opens paper trades itself)",["false","true"]],["auto_every_min","Auto every (minutes)"],["ntfy_topic","ntfy topic (phone push)"],["watchlist","Watchlist"]];
+function cfgForm(){const f=$("cfgform");f.dataset.done=1;
+  f.innerHTML=FIELDS.map(([k,l,opt])=>{let val=Array.isArray(cfg[k])?cfg[k].join(","):cfg[k]; if(opt&&val==null) val=opt[0];
+    return opt?`<label>${l}<select id=cf_${k}>${opt.map(o=>`<option ${String(val)==o?"selected":""}>${o}</option>`).join("")}</select></label>`
+      :`<label style="${k=="watchlist"?"flex-basis:100%":""}">${l}<input id=cf_${k} value="${esc(val??"")}"></label>`}).join("");}
+async function saveCfg(){const body={};FIELDS.forEach(([k])=>{let x=v("cf_"+k);body[k]=(k=="paper"||k=="phone_access"||k=="auto_paper")?x=="true":x});
+  const was=!!cfg.phone_access;
+  try{await post("/api/config",body);$("cfgout").textContent="Saved."+(was!=body.phone_access?" Phone access changed: close the black dashboard window and start it again.":"");$("cfgform").dataset.done="";load();phone()}
+  catch(e){$("cfgout").textContent="Error: "+e.message}}
+async function phone(){
+  const el=$("phone");
+  let j; try{const r=await fetch("/api/phone"); if(!r.ok){$("phonecard").style.display="none";return} j=await r.json()}catch(e){return}
+  if(j.running&&j.url){el.innerHTML=`<div>Scan this with your phone camera (phone on the same WiFi):</div><div id=qr></div>
+    <ol class="steps"><li>The dashboard opens in Chrome on your phone.</li><li>Chrome menu (3 dots) > <b>Add to Home screen</b>. iPhone: Safari > Share > Add to Home Screen.</li>
+    <li>Now it opens like an app from the icon. This computer must be on with the dashboard running.</li></ol>
+    <div class="note">The QR holds a secret key: do not share it. Outside home WiFi it will not open.</div>`;
+    try{new QRCode($("qr"),{text:j.url,width:200,height:200})}catch(e){$("qr").outerHTML=`<pre>${esc(j.url)}</pre>`}}
+  else if(j.enabled){el.innerHTML="Phone access is ON in settings. Close the black dashboard window and start it again (desktop icon) to activate it."}
+  else el.innerHTML="Turn <b>Phone access</b> to true above, Save, then restart the dashboard. A QR code will appear here to open it on your phone and add it to your home screen."}
+function banner(t){$("banner").textContent=t;$("banner").style.display="block"}
+function beep(){try{const c=new AudioContext(),o=c.createOscillator();o.frequency.value=880;o.connect(c.destination);o.start();setTimeout(()=>o.stop(),400)}catch(e){}}
+
+load(); setInterval(prices,15000); setInterval(()=>{if(!busy)load()},60000);
+setInterval(()=>{if($("auto").checked&&!busy) runAll()},15*60*1000);
+setInterval(async()=>{if(busy)return; const al=(st.alerts||[]).filter(a=>!a.rang); if(!al.length)return;
+  try{const j=await post("/api/run",{action:"alerts_check",params:{}}); const o=j.results[0].out;
+    if(o.includes("ALERT")){$("alout").textContent=o; beep(); banner(o.split("\n").filter(l=>l.includes("ALERT")).join("  |  "))}
+    load()}catch(e){}},30000);
+</script>
+</body>
+</html>

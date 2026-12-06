@@ -1,0 +1,6 @@
+# your own data stays on your device, never in git
+trader/*
+!trader/config.default.json
+__pycache__/
+*.pyc
+.pytest_cache/
