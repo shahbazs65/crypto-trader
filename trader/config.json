@@ -15,7 +15,7 @@
   "maintenance_margin_pct": 0.5,
   "tz_offset_hours": 5,
   "paper": true,
-  "ntfy_topic": "",
+  "ntfy_topic": "ct-89efedf8aedf",
   "watchlist": [
     "BTCUSDT",
     "ETHUSDT",
