@@ -37,6 +37,14 @@ code: scan it with the phone (same WiFi), then Chrome menu > **Add to Home scree
 Safari > Share > Add to Home Screen). The QR holds a secret key; without it the page is locked.
 The computer must be on with the dashboard running. Settings can only be changed on the computer.
 
+## iPhone / any phone: free cloud version (no laptop needed)
+
+GitHub runs the autopilot every 15 minutes (`.github/workflows/paper.yml`) with Auto Paper,
+and publishes the results to **https://shahbazs65.github.io/crypto-trader/**. Open it in
+Safari > Share > **Add to Home Screen**. Paper trades only. GitHub's computers are in the USA,
+where Binance blocks access, so the cloud uses MEXC data when Binance does not answer.
+Run it by hand: repo > Actions > Auto Paper > Run workflow.
+
 ## Run it on an Android phone (no laptop needed)
 
 The phone itself becomes the server: it scans, paper-trades and updates itself from this repo.

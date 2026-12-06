@@ -1,0 +1,47 @@
+name: Auto Paper (every 15 min)
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["cloud/**", ".github/workflows/**", "autopilot.py", "skills/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auto-paper
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: site
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Restore paper trading state
+        run: |
+          mkdir -p trader
+          if [ -d site/trader ]; then cp -r site/trader/. trader/; fi
+      - name: Scan, plan, paper trade
+        run: python cloud/run.py
+      - name: Publish results to the iPhone page
+        run: |
+          rm -rf site/trader && cp -r trader site/trader
+          cp cloud/site/* site/
+          cp icon-192.png icon-512.png site/
+          cd site
+          git config user.name "crypto-trader-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Auto paper run $(date -u +%Y-%m-%dT%H:%MZ)" || exit 0
+          for i in 1 2 3; do git push -q && break; git pull -q --rebase; done
