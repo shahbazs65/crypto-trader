@@ -1,40 +1,83 @@
 {
-  "created": "2026-12-06T09:39:05Z",
+  "created": "2026-12-06T18:02:41Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "BTW",
-    "HYPE",
-    "ENA",
-    "TAO"
+    "POWER",
+    "SILVER",
+    "ADA",
+    "BNB"
   ],
-  "items": [],
+  "items": [
+    {
+      "source": "The Block",
+      "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+      "summary": "The foundation urged Tornado Cash users to withdraw their funds over the coming weeks but said regular ETH holders don't need to do anything.",
+      "time": "2026-12-06T17:14:44Z",
+      "coins": [
+        "ETH"
+      ],
+      "hot": [],
+      "id": "b41344e9a81596d6"
+    },
+    {
+      "source": "Decrypt",
+      "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
+      "link": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+      "summary": "Espresso Systems unveiled an experimental method that it says lets Bitcoin holders lock coins against future quantum attacks without a network upgrade.",
+      "time": "2026-12-06T16:01:03Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [
+        "upgrade"
+      ],
+      "id": "90899eb27b8da9c1"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+      "link": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+      "summary": "The Ethereum Foundation says a curve used by Tornado Cash and other privacy tools is insecure, even against non-quantum attackers.",
+      "time": "2026-12-06T15:18:20Z",
+      "coins": [
+        "ETH"
+      ],
+      "hot": [],
+      "id": "043549a482c6e670"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "time": "2026-12-06T14:20:00Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "043a2bf5f6f78168"
+    },
+    {
+      "source": "Decrypt",
+      "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+      "link": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+      "summary": "The AI firms say their discoveries don't affect post-quantum standards, as Bitcoin holders lock in a record $9 billion in losses in two days.",
+      "time": "2026-12-06T11:37:58Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "c76f82cf29ba145d"
+    }
+  ],
   "movers": [
     {
-      "symbol": "ETHUSDT",
-      "change_pct": 8.9,
-      "last": 1401.96
-    },
-    {
-      "symbol": "SOLUSDT",
-      "change_pct": 9.34,
-      "last": 59.18
-    },
-    {
-      "symbol": "HYPEUSDT",
-      "change_pct": 7.8,
-      "last": 61.043
-    },
-    {
-      "symbol": "ENAUSDT",
-      "change_pct": 7.86,
-      "last": 0.09
-    },
-    {
-      "symbol": "TAOUSDT",
-      "change_pct": 7.47,
-      "last": 149.04
+      "symbol": "POWERUSDT",
+      "change_pct": 23.48,
+      "last": 0.16786
     }
   ],
   "errors": [
