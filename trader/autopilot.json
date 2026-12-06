@@ -1,5 +1,5 @@
 {
-  "created": "2026-12-06T09:22:03Z",
+  "created": "2026-12-06T09:23:42Z",
   "exchange": "mexc",
   "market": "futures",
   "interval": "15m",
@@ -15,7 +15,7 @@
       "notes": [
         "not triggered yet: enter only after a 15m close above 3.0249"
       ],
-      "price": 2.9331,
+      "price": 2.9204,
       "plan": {
         "side": "long",
         "entry": 3.0249,
@@ -38,7 +38,7 @@
         "interval": "15m",
         "stop_rule": "atr:1.5",
         "target_rule": "r:2",
-        "created": "2026-12-06T09:22:19Z",
+        "created": "2026-12-06T09:24:00Z",
         "warnings": []
       },
       "win_pct": 44.3,
@@ -49,7 +49,7 @@
       "verdict": "EDGE",
       "verdict_why": "wins 45% of decided paths vs 34% needed to break even",
       "funding": {
-        "rate_pct": -0.0186,
+        "rate_pct": -0.0183,
         "long_pct": null,
         "oi_change_24h_pct": null,
         "reads": [
@@ -76,7 +76,7 @@
       "notes": [
         "not triggered yet: enter only after a 15m close above 60.6200"
       ],
-      "price": 60.504,
+      "price": 60.438,
       "plan": {
         "side": "long",
         "entry": 60.62,
@@ -99,7 +99,7 @@
         "interval": "15m",
         "stop_rule": "atr:1.5",
         "target_rule": "r:2",
-        "created": "2026-12-06T09:22:13Z",
+        "created": "2026-12-06T09:23:56Z",
         "warnings": []
       },
       "win_pct": 31.8,
@@ -143,7 +143,7 @@
         "notes": [
           "place only after the trigger close"
         ],
-        "created": "2026-12-06T09:22:14Z",
+        "created": "2026-12-06T09:23:56Z",
         "contracts": 12,
         "contract_size": 0.1
       },
@@ -159,98 +159,98 @@
       "score": -0.071
     },
     {
-      "symbol": "MUSTOCKUSDT",
+      "symbol": "AAVEUSDT",
       "setup": "flag",
       "side": "long",
-      "why": "pole +0.7% then 4 quiet candles near the top; trigger above 729.5500",
-      "level": 729.55,
-      "volume_ratio": 0.88,
+      "why": "pole +2.3% then 4 quiet candles near the top; trigger above 78.8100",
+      "level": 78.81,
+      "volume_ratio": 1.1,
       "status": "waiting",
       "notes": [
-        "not triggered yet: enter only after a 15m close above 729.5500"
+        "not triggered yet: enter only after a 15m close above 78.8100"
       ],
-      "price": 729.25,
+      "price": 78.54,
       "plan": {
         "side": "long",
-        "entry": 729.55,
-        "stop": 727.25,
-        "target": 734.16,
-        "risk_pct": 0.316,
-        "reward_pct": 0.631,
+        "entry": 78.81,
+        "stop": 78.13,
+        "target": 80.18,
+        "risk_pct": 0.867,
+        "reward_pct": 1.733,
         "reward_risk": 2.0,
-        "reward_risk_after_fees": 1.66,
-        "breakeven_winrate_pct": 37.6,
+        "reward_risk_after_fees": 1.87,
+        "breakeven_winrate_pct": 34.9,
         "fee_pct_per_side": 0.02,
-        "atr": 1.5351281770379293,
+        "atr": 0.45534499256745187,
         "leverage": 3.0,
-        "liquidation_est": 490.0144166666667,
+        "liquidation_est": 52.934050000000006,
         "liq_distance_pct": 32.83,
-        "stop_to_liq_ratio": 104.02,
-        "symbol": "MUSTOCKUSDT",
+        "stop_to_liq_ratio": 37.88,
+        "symbol": "AAVEUSDT",
         "exchange": "mexc",
         "market": "futures",
         "interval": "15m",
         "stop_rule": "atr:1.5",
         "target_rule": "r:2",
-        "created": "2026-12-06T09:22:21Z",
+        "created": "2026-12-06T09:23:57Z",
         "warnings": []
       },
-      "win_pct": 34.6,
-      "loss_pct": 65.4,
-      "neither_pct": 0.0,
-      "history_win_pct": 36.3,
-      "expectancy_R": -0.08,
-      "verdict": "COIN FLIP",
-      "verdict_why": "wins 35% vs 38% needed; no real edge after fees",
+      "win_pct": 29.7,
+      "loss_pct": 70.0,
+      "neither_pct": 0.3,
+      "history_win_pct": 27.4,
+      "expectancy_R": -0.144,
+      "verdict": "NEGATIVE",
+      "verdict_why": "wins only 30% vs 35% needed; this trade loses money on average",
       "funding": {
-        "rate_pct": 0.0,
+        "rate_pct": -0.0019,
         "long_pct": null,
         "oi_change_24h_pct": null,
         "reads": [
-          "funding is normal"
+          "funding is negative: shorts are paying"
         ]
       },
       "order": {
         "exchange": "mexc",
         "market": "futures",
-        "symbol": "MUSTOCKUSDT",
+        "symbol": "AAVEUSDT",
         "side": "BUY",
         "position": "long",
         "type": "LIMIT",
-        "qty": 0.12,
-        "price": 729.55,
-        "entry_ref": 729.55,
-        "stop_loss": 727.25,
-        "take_profit": 734.16,
+        "qty": 1.14,
+        "price": 78.81,
+        "entry_ref": 78.81,
+        "stop_loss": 78.13,
+        "take_profit": 80.18,
         "leverage": 3.0,
         "margin_mode": "isolated",
-        "notional_usdt": 87.55,
-        "margin_usdt": 29.18,
-        "max_loss_usdt": 0.31,
-        "max_loss_pct_of_account": 0.31,
-        "reward_usdt": 0.52,
-        "reward_risk_after_fees": 1.66,
-        "liquidation_est": 490.0144166666667,
+        "notional_usdt": 89.84,
+        "margin_usdt": 29.95,
+        "max_loss_usdt": 0.81,
+        "max_loss_pct_of_account": 0.81,
+        "reward_usdt": 1.53,
+        "reward_risk_after_fees": 1.87,
+        "liquidation_est": 52.934050000000006,
         "fee_pct_per_side": 0.02,
         "account_usdt": 100.0,
         "notes": [
           "size capped so margin stays under 30% of the account ($30.00)",
           "place only after the trigger close"
         ],
-        "created": "2026-12-06T09:22:21Z",
-        "contracts": 12,
+        "created": "2026-12-06T09:23:57Z",
+        "contracts": 114,
         "contract_size": 0.01
       },
       "risk": {
         "index": 1,
-        "symbol": "MUSTOCKUSDT",
-        "fingerprint": "mexc|futures|MUSTOCKUSDT|BUY|LIMIT|0.12|729.55|727.25|734.16|3.0",
+        "symbol": "AAVEUSDT",
+        "fingerprint": "mexc|futures|AAVEUSDT|BUY|LIMIT|1.14|78.81|78.13|80.18|3.0",
         "verdict": "PASS",
         "fails": [],
         "warnings": [],
-        "max_loss_usdt": 0.31
+        "max_loss_usdt": 0.81
       },
-      "score": -0.08
+      "score": -0.144
     },
     {
       "symbol": "QNTUSDT",
@@ -263,7 +263,7 @@
       "notes": [
         "not triggered yet: enter only after a 15m close above 113.1500"
       ],
-      "price": 112.33,
+      "price": 112.29,
       "plan": {
         "side": "long",
         "entry": 113.15,
@@ -286,7 +286,7 @@
         "interval": "15m",
         "stop_rule": "atr:1.5",
         "target_rule": "r:2",
-        "created": "2026-12-06T09:22:17Z",
+        "created": "2026-12-06T09:23:59Z",
         "warnings": []
       },
       "win_pct": 27.8,
@@ -297,7 +297,7 @@
       "verdict": "NEGATIVE",
       "verdict_why": "wins only 28% vs 35% needed; this trade loses money on average",
       "funding": {
-        "rate_pct": 0.0011,
+        "rate_pct": 0.0009,
         "long_pct": null,
         "oi_change_24h_pct": null,
         "reads": [
@@ -331,7 +331,7 @@
           "size capped so margin stays under 30% of the account ($30.00)",
           "place only after the trigger close"
         ],
-        "created": "2026-12-06T09:22:18Z",
+        "created": "2026-12-06T09:24:00Z",
         "contracts": 79,
         "contract_size": 0.01
       },
@@ -357,7 +357,7 @@
       "notes": [
         "not triggered yet: enter only after a 15m close above 149.3800"
       ],
-      "price": 148.97,
+      "price": 148.99,
       "plan": {
         "side": "long",
         "entry": 149.38,
@@ -380,7 +380,7 @@
         "interval": "15m",
         "stop_rule": "atr:1.5",
         "target_rule": "r:2",
-        "created": "2026-12-06T09:22:15Z",
+        "created": "2026-12-06T09:23:58Z",
         "warnings": []
       },
       "win_pct": 27.7,
@@ -391,7 +391,7 @@
       "verdict": "NEGATIVE",
       "verdict_why": "wins only 28% vs 35% needed; this trade loses money on average",
       "funding": {
-        "rate_pct": -0.0026,
+        "rate_pct": -0.0028,
         "long_pct": null,
         "oi_change_24h_pct": null,
         "reads": [
@@ -425,7 +425,7 @@
           "size capped so margin stays under 30% of the account ($30.00)",
           "place only after the trigger close"
         ],
-        "created": "2026-12-06T09:22:16Z",
+        "created": "2026-12-06T09:23:58Z",
         "contracts": 60,
         "contract_size": 0.01
       },
@@ -441,24 +441,102 @@
       "score": -0.196
     },
     {
-      "symbol": "XAUUSDT",
+      "symbol": "SHIBUSDT",
       "setup": "breakout",
       "side": "long",
-      "why": "closed above the 20-candle high on 5.4x volume",
-      "level": 3796.49,
-      "volume_ratio": 5.36,
-      "status": "skip",
-      "notes": [
-        "the stop is only 0.031% away: inside normal noise and fees. Widen it."
-      ],
-      "price": 3798.72
+      "why": "closed above the 20-candle high on 3.0x volume",
+      "level": 3.08e-06,
+      "volume_ratio": 3.01,
+      "status": "ok",
+      "notes": [],
+      "price": 3.09e-06,
+      "plan": {
+        "side": "long",
+        "entry": 3.09e-06,
+        "stop": 3.062e-06,
+        "target": 3.146e-06,
+        "risk_pct": 0.898,
+        "reward_pct": 1.797,
+        "reward_risk": 2.0,
+        "reward_risk_after_fees": 1.87,
+        "breakeven_winrate_pct": 34.8,
+        "fee_pct_per_side": 0.02,
+        "atr": 1.850613215537551e-08,
+        "leverage": 3.0,
+        "liquidation_est": 2.07545e-06,
+        "liq_distance_pct": 32.83,
+        "stop_to_liq_ratio": 36.55,
+        "symbol": "SHIBUSDT",
+        "exchange": "mexc",
+        "market": "futures",
+        "interval": "15m",
+        "stop_rule": "atr:1.5",
+        "target_rule": "r:2",
+        "created": "2026-12-06T09:23:54Z",
+        "warnings": []
+      },
+      "win_pct": 27.1,
+      "loss_pct": 71.4,
+      "neither_pct": 1.4,
+      "history_win_pct": 20.9,
+      "expectancy_R": -0.207,
+      "verdict": "NEGATIVE",
+      "verdict_why": "wins only 28% vs 35% needed; this trade loses money on average",
+      "funding": {
+        "rate_pct": -0.0163,
+        "long_pct": null,
+        "oi_change_24h_pct": null,
+        "reads": [
+          "funding is negative: shorts are paying"
+        ]
+      },
+      "order": {
+        "exchange": "mexc",
+        "market": "futures",
+        "symbol": "SHIBUSDT",
+        "side": "BUY",
+        "position": "long",
+        "type": "LIMIT",
+        "qty": 29126000.0,
+        "price": 3.09e-06,
+        "entry_ref": 3.09e-06,
+        "stop_loss": 3.062e-06,
+        "take_profit": 3.146e-06,
+        "leverage": 3.0,
+        "margin_mode": "isolated",
+        "notional_usdt": 90.0,
+        "margin_usdt": 30.0,
+        "max_loss_usdt": 0.85,
+        "max_loss_pct_of_account": 0.85,
+        "reward_usdt": 1.6,
+        "reward_risk_after_fees": 1.87,
+        "liquidation_est": 2.07545e-06,
+        "fee_pct_per_side": 0.02,
+        "account_usdt": 100.0,
+        "notes": [
+          "size capped so margin stays under 30% of the account ($30.00)"
+        ],
+        "created": "2026-12-06T09:23:55Z",
+        "contracts": 29126,
+        "contract_size": 1000.0
+      },
+      "risk": {
+        "index": 1,
+        "symbol": "SHIBUSDT",
+        "fingerprint": "mexc|futures|SHIBUSDT|BUY|LIMIT|29126000.0|3.09e-06|3.062e-06|3.146e-06|3.0",
+        "verdict": "PASS",
+        "fails": [],
+        "warnings": [],
+        "max_loss_usdt": 0.85
+      },
+      "score": -0.207
     }
   ],
   "best": null,
   "positions_report": "No open positions.",
   "scanned": 40,
   "hits": 9,
-  "news_report": "NEWS for BTC, ETH, SOL, BTW, HYPE, MUSTOCK, QNT (last 12 h, new only)\n\nMoving now (24h on mexc futures):\n  ETHUSDT       +8.33%  1,394.62\n  SOLUSDT       +8.94%  58.9600\n  HYPEUSDT      +6.78%  60.4650\n\nNo new headlines about your coins.\n\n(CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests))\n\nA headline is not a trade. Big news means big wicks: widen stops or stay out.",
+  "news_report": "NEWS for BTC, ETH, SOL, BTW, HYPE, AAVE, QNT (last 12 h, new only)\n\nMoving now (24h on mexc futures):\n  ETHUSDT       +8.39%  1,395.35\n  SOLUSDT       +8.88%  58.9300\n  HYPEUSDT      +6.77%  60.4640\n  AAVEUSDT      +8.33%  78.4800\n\nNo new headlines about your coins.\n\n(CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests))\n\nA headline is not a trade. Big news means big wicks: widen stops or stay out.",
   "alerts_report": "Nothing rang. 0 alert(s) waiting.",
-  "finished": "2026-12-06T09:22:22Z"
+  "finished": "2026-12-06T09:24:02Z"
 }

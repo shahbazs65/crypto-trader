@@ -1,30 +1,35 @@
 {
-  "created": "2026-12-06T09:22:21Z",
+  "created": "2026-12-06T09:24:01Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
     "BTW",
     "HYPE",
-    "MUSTOCK",
+    "AAVE",
     "QNT"
   ],
   "items": [],
   "movers": [
     {
       "symbol": "ETHUSDT",
-      "change_pct": 8.33,
-      "last": 1394.62
+      "change_pct": 8.39,
+      "last": 1395.35
     },
     {
       "symbol": "SOLUSDT",
-      "change_pct": 8.94,
-      "last": 58.96
+      "change_pct": 8.88,
+      "last": 58.93
     },
     {
       "symbol": "HYPEUSDT",
-      "change_pct": 6.78,
-      "last": 60.465
+      "change_pct": 6.77,
+      "last": 60.464
+    },
+    {
+      "symbol": "AAVEUSDT",
+      "change_pct": 8.33,
+      "last": 78.48
     }
   ],
   "errors": [
