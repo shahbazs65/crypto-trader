@@ -27,6 +27,8 @@ main{padding:14px;max-width:760px;margin:0 auto}
 .tile{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:10px}
 .tile small{display:block;color:var(--mute);font-size:12px}.tile b{font-size:19px}
 .badge{font-size:11px;font-weight:700;padding:3px 8px;border-radius:6px}
+.a-TRADE{background:#12301b;color:var(--green)}.a-WAIT{background:#2d2a10;color:var(--amber)}.a-SKIP{background:#222a35;color:var(--mute)}
+ol{margin:6px 0 0 18px;padding:0}
 .b-long{background:#12301b;color:var(--green)}.b-short{background:#3a1715;color:var(--red)}
 .b-EDGE{background:#12301b;color:var(--green)}.b-SLIGHT{background:#2d2a10;color:var(--amber)}.b-COIN,.b-UNCLEAR{background:#222a35;color:var(--mute)}.b-NEGATIVE{background:#3a1715;color:var(--red)}
 .row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
@@ -45,10 +47,14 @@ button{background:var(--blue);color:#04101f;border:0;border-radius:10px;padding:
 <main>
   <div class="card"><h2>Auto Paper status</h2><div id="status" class="mute">Loading...</div></div>
   <div class="card"><h2>Results</h2><div class="grid" id="stats"></div></div>
+  <div class="card"><h2>Signals right now</h2><div id="signals" class="mute">-</div></div>
+  <div class="card"><h2>Waiting for trigger (pending)</h2><div id="pending" class="mute">None.</div>
+    <div class="mute" style="font-size:12px;margin-top:6px">Good setups that have not broken out yet. If price crosses the trigger within 4 hours, a paper trade opens by itself.</div></div>
   <div class="card" id="bestcard"><h2>Latest scan</h2><div id="best" class="mute">-</div></div>
   <div class="card"><h2>Open paper trades</h2><div id="pos" class="mute">None.</div></div>
   <div class="card"><h2>Closed trades</h2><div id="closed" class="mute">None yet.</div></div>
   <div class="card"><h2>Other ideas from the last scan</h2><div id="others" class="mute">-</div></div>
+  <div class="card"><h2>Get a notification on iPhone</h2><div id="notify" class="mute">-</div></div>
   <div class="card"><details><summary>Full report of the last run</summary><pre id="out"></pre></details></div>
   <button onclick="load()">Refresh</button>
   <p class="mute" style="font-size:12px;text-align:center;margin-top:14px">Runs by itself on GitHub every 15 minutes. Paper trades only: fake money, real prices. Nothing here can place a real order.</p>
@@ -90,6 +96,24 @@ async function load(){
     $("others").innerHTML=rest.length?rest.map(i=>`<div class=it><div class=row><b>${i.symbol}</b><span class="badge b-${i.side}">${i.side}</span><span class=mute>${esc(i.setup)}</span>${vb(i.verdict)}</div>
       <div class=mute style="font-size:12px">${i.verdict?`win ${i.win_pct}% | ${(+i.expectancy_R).toFixed(2)}R`:esc((i.notes||[]).join("; ")||i.status)}</div></div>`).join(""):"None.";}
 }
+function signals(ap){
+  const ideas=(ap&&ap.ideas)||[];
+  if(!ideas.length){$("signals").innerHTML="No setups in the last scan.";return}
+  const order={TRADE:0,WAIT:1,SKIP:2};
+  $("signals").innerHTML=ideas.slice().sort((a,b)=>order[a.action||"SKIP"]-order[b.action||"SKIP"]).map(i=>{const p=i.plan||{},o=i.order||{},act=i.action||"SKIP";
+    const steps=act=="TRADE"?`<details><summary>How to place it on MEXC (real money, only after paper results are good)</summary><ol>
+      <li>MEXC app > Futures > ${i.symbol}</li><li>Isolated, leverage ${o.leverage||3}x</li><li>${act=="TRADE"?"Limit":"Stop"} ${i.side=="long"?"Buy/Long":"Sell/Short"} at ${fmt(p.entry)}, quantity ${o.contracts!=null?o.contracts+" contracts":o.qty}</li>
+      <li>TP ${fmt(p.target)} / SL ${fmt(p.stop)}</li></ol></details>`:"";
+    return `<div class=it><div class=row><span class="badge a-${act}">${act=="TRADE"?"TRADE NOW":act}</span><b>${i.symbol}</b><span class="badge b-${i.side}">${i.side}</span><span class=mute style="font-size:12px">${esc(i.setup)}</span>${vb(i.verdict)}</div>
+      <div style="font-size:13px" class="${act=="SKIP"?"mute":""}">${esc(i.action_text||"")}</div>
+      ${act!="SKIP"&&p.entry?`<div class=kv><div><small>${act=="WAIT"?"Trigger":"Entry"}</small>${fmt(p.entry)}</div><div><small>Stop</small><span class=down>${fmt(p.stop)}</span></div><div><small>Target</small><span class=up>${fmt(p.target)}</span></div><div><small>Win odds</small>${i.win_pct}%</div><div><small>Max loss</small>${usd(o.max_loss_usdt)}</div><div><small>If target</small>${usd(o.reward_usdt)}</div></div>`:""}${steps}</div>`}).join("");
+  const pd=(ap&&ap.pending)||[];
+  $("pending").innerHTML=pd.length?pd.map(x=>`<div class=it><div class=row><b>${x.symbol}</b><span class="badge b-${x.side}">${x.side}</span>${vb(x.verdict)}</div>
+    <div style="font-size:13px">opens if price goes ${x.side=="long"?"above":"below"} <b>${fmt(x.trigger)}</b> | stop ${fmt(x.plan.stop)} | target ${fmt(x.plan.target)} | expires ${new Date(x.expires_ms).toLocaleTimeString()}</div></div>`).join(""):"None.";
+}
+const _load=load; load=async function(){await _load();
+  const ap=await get("trader/autopilot.json"), cfg=await get("trader/config.json"); signals(ap);
+  $("notify").innerHTML=cfg&&cfg.ntfy_topic?`<ol><li>Install the free <b>ntfy</b> app from the App Store.</li><li>Tap <b>+</b>, topic name: <b style="user-select:all">${esc(cfg.ntfy_topic)}</b>, Subscribe.</li><li>You get a notification when a paper trade opens or hits its stop/target.</li></ol>`:"Available after the next run.";};
 load(); setInterval(load,60000);
 </script>
 </body>

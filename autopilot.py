@@ -130,6 +130,26 @@ def build_idea(h, cfg, ex, mk, interval, state, day, replays):
     return idea
 
 
+def label(idea):
+    """Plain action for the phone page: TRADE / WAIT / SKIP."""
+    v = idea.get("verdict")
+    ok_odds = v in ("EDGE", "SLIGHT EDGE")
+    rk = (idea.get("risk") or {})
+    if idea["status"] == "too-late":
+        return "SKIP", "price already ran past the level; do not chase"
+    if idea["status"] == "skip":
+        return "SKIP", "; ".join(idea.get("notes") or ["not tradable"])
+    if not ok_odds:
+        return "SKIP", "odds too low (%s, win %s%%)" % (v, idea.get("win_pct"))
+    if rk.get("verdict") != "PASS":
+        return "SKIP", "risk: " + ((rk.get("fails") or ["failed"])[0])
+    if idea["status"] == "waiting":
+        p = idea["plan"]
+        return "WAIT", "good odds; enter only if price goes %s %s" % ("above" if idea["side"] == "long" else "below",
+                                                                     cc.fmt_price(p["entry"]))
+    return "TRADE", "passed every check"
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     cc.add_market_args(p)
@@ -155,6 +175,58 @@ def main(argv=None):
     doc["positions_report"] = sub("crypto-broker", "ticket.py", ["positions"])
     say("  " + doc["positions_report"].replace("\n", "\n  "))
     state = cc.read_json("trader/state/broker.json", default={"events": [], "positions": []})
+
+    pend = cc.read_json("trader/state/pending.json", default={"orders": []})
+    keep = []
+    now_ms = cc.ms_of(now)
+    for pd in pend.get("orders", []):
+        sym, long = pd["symbol"], pd["side"] == "long"
+        if now_ms > pd["expires_ms"]:
+            say("  pending %s expired (trigger %s never hit)" % (sym, cc.fmt_price(pd["trigger"])))
+            continue
+        if any(x["symbol"] == sym for x in state.get("positions", [])):
+            continue
+        try:
+            live = cc.last_price(ex, mk, sym)
+        except cc.CoreError:
+            keep.append(pd)
+            continue
+        ran = (live / pd["trigger"] - 1) * 100 * (1 if long else -1)
+        if ran < 0:
+            keep.append(pd)
+            continue
+        if ran > CHASE:
+            say("  pending %s: price jumped %.1f%% past the trigger; dropped (no chasing)" % (sym, ran))
+            continue
+        if not (a.auto_paper and cfg.get("paper", True)):
+            keep.append(pd)
+            continue
+        shift = live - pd["trigger"]          # filled a little past the trigger: move stop/target with it
+        plan = dict(pd["plan"], entry=live, stop=pd["plan"]["stop"] + shift, target=pd["plan"]["target"] + shift)
+        if (long and not plan["stop"] < live < plan["target"]) or (not long and not plan["target"] < live < plan["stop"]):
+            continue
+        try:
+            rules = cc.symbol_rules(ex, mk, sym)
+            o = budget.size_trade(plan, cfg, rules, cc.fee_pct(cfg, ex, mk), None, None, plan.get("leverage"), "market")
+            res, _ = risk.check([o], cfg, state, day, {sym: live})
+        except cc.CoreError as e:
+            say("  pending %s: %s" % (sym, e))
+            continue
+        if res[0]["verdict"] != "PASS":
+            say("  pending %s triggered but risk said no: %s" % (sym, res[0]["fails"][0]))
+            continue
+        st = broker.load_state()
+        st["events"].append({"time": cc.iso(), "day": day, "kind": "approved", "fp": cc.fingerprint(o),
+                             "symbol": sym, "reply": "AUTO PAPER (pending trigger hit)"})
+        pos = broker.open_position(st, o, live, o["qty"], "paper", cc.utc_now())
+        pos["auto"] = True
+        broker.save_state(st)
+        state = st
+        doc.setdefault("auto_opened_list", []).append(sym)
+        say("  -> AUTO PAPER trade opened: %s %s at %s (trigger hit)" % (sym, pd["side"], cc.fmt_price(live)))
+        cc.notify(cfg, "Paper trade opened: %s %s" % (sym, pd["side"].upper()),
+                  "Entry %s, stop %s, target %s" % (cc.fmt_price(live), cc.fmt_price(plan["stop"]), cc.fmt_price(plan["target"])))
+    doc["pending"] = keep
 
     say("\n[2/6] Scanning the top %d pairs (%s candles)..." % (a.top, a.interval))
     rows = cc.universe(ex, mk, a.top, 5_000_000)
@@ -191,6 +263,18 @@ def main(argv=None):
         tag = idea.get("verdict") or idea["status"].upper()
         say("  %-12s %-5s %-9s %-12s %s" % (idea["symbol"], idea["side"], idea["setup"], tag,
                                           "win %.0f%%, %+.2fR" % (idea["win_pct"], idea["expectancy_R"]) if "win_pct" in idea else "; ".join(idea["notes"])))
+
+    for i in doc["ideas"]:
+        i["action"], i["action_text"] = label(i)
+    for i in doc["ideas"]:
+        if i["action"] == "WAIT" and not any(p["symbol"] == i["symbol"] for p in keep):
+            keep.append({"symbol": i["symbol"], "side": i["side"], "trigger": i["plan"]["entry"], "plan": i["plan"],
+                         "verdict": i["verdict"], "win_pct": i["win_pct"], "created": cc.iso(),
+                         "expires_ms": now_ms + 4 * 3600 * 1000})
+            say("  + %s added to pending: paper trade opens if price goes %s %s (next 4 h)"
+                % (i["symbol"], "above" if i["side"] == "long" else "below", cc.fmt_price(i["plan"]["entry"])))
+    cc.write_json("trader/state/pending.json", {"orders": keep})
+    doc["pending"] = keep
 
     good = [i for i in doc["ideas"] if i.get("risk", {}).get("verdict") == "PASS" and i["status"] == "ok"
             and i.get("verdict") in ("EDGE", "SLIGHT EDGE")]
@@ -232,6 +316,9 @@ def main(argv=None):
                     broker.save_state(st)
                     doc["auto_opened"] = o["symbol"]
                     say("  -> AUTO PAPER trade opened at %s (fake money, real prices)." % cc.fmt_price(live))
+                    cc.notify(cfg, "Paper trade opened: %s %s" % (o["symbol"], b["side"].upper()),
+                              "Entry %s, stop %s, target %s" % (cc.fmt_price(live), cc.fmt_price(pl["stop"]),
+                                                                cc.fmt_price(pl["target"])))
         else:
             say("  -> Ticket 1 is READY. It waits for YOUR yes (dashboard or: ticket.py approve --index 1 --reply \"yes\").")
     else:

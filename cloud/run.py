@@ -17,6 +17,9 @@ if not os.path.exists(cc.CONFIG_PATH):
     shutil.copy("trader/config.default.json", cc.CONFIG_PATH)
 cfg = cc.read_json(cc.CONFIG_PATH)
 cfg.update({"paper": True, "auto_paper": True, "phone_access": False})
+if not cfg.get("ntfy_topic"):
+    import secrets
+    cfg["ntfy_topic"] = "ct-" + secrets.token_hex(6)   # phone alerts: subscribe to this in the ntfy app
 
 # GitHub's computers are in the USA, where Binance answers 451. Use Binance if it answers, else MEXC.
 reach = {}
