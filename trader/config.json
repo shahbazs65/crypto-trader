@@ -1,0 +1,27 @@
+{
+  "_help": "Edit these to match you. exchange: binance or mexc. market: futures or spot. account_usdt: money you trade with.",
+  "exchange": "binance",
+  "market": "futures",
+  "account_usdt": 100.0,
+  "risk_per_trade_pct": 1.0,
+  "daily_loss_limit_pct": 3.0,
+  "max_leverage": 5,
+  "default_leverage": 3,
+  "max_open_positions": 3,
+  "max_margin_pct": 30.0,
+  "min_reward_risk": 1.5,
+  "max_losses_in_a_row": 3,
+  "taker_fee_pct": null,
+  "maintenance_margin_pct": 0.5,
+  "tz_offset_hours": 5,
+  "paper": true,
+  "ntfy_topic": "",
+  "watchlist": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "SOLUSDT"
+  ],
+  "auto_paper": true,
+  "auto_every_min": 15,
+  "phone_access": false
+}
