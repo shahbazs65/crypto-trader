@@ -1,0 +1,13 @@
+{
+  "verdicts": [
+    {
+      "day": "2026-12-07",
+      "time": "2026-12-07T07:57:42Z",
+      "fingerprint": "mexc|futures|BTCUSDT|SELL|LIMIT|0.0018|47861.4|48377.2|46829.8|3.0",
+      "verdict": "PASS",
+      "symbol": "BTCUSDT",
+      "fails": [],
+      "source": "autopilot"
+    }
+  ]
+}

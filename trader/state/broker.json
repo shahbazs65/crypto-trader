@@ -1,0 +1,43 @@
+{
+  "events": [
+    {
+      "time": "2026-12-07T07:57:43Z",
+      "day": "2026-12-07",
+      "kind": "approved",
+      "fp": "mexc|futures|BTCUSDT|SELL|LIMIT|0.0018|47861.4|48377.2|46829.8|3.0",
+      "symbol": "BTCUSDT",
+      "reply": "AUTO PAPER (no real money)"
+    },
+    {
+      "time": "2026-12-07T07:57:43Z",
+      "day": "2026-12-07",
+      "kind": "opened",
+      "fp": "mexc|futures|BTCUSDT|SELL|LIMIT|0.0018|47861.4|48377.2|46829.8|3.0",
+      "symbol": "BTCUSDT",
+      "side": "short",
+      "qty": 0.0018,
+      "price": 47861.4,
+      "mode": "paper"
+    }
+  ],
+  "positions": [
+    {
+      "id": "BTCUSDT-2",
+      "symbol": "BTCUSDT",
+      "exchange": "mexc",
+      "market": "futures",
+      "side": "short",
+      "qty": 0.0018,
+      "entry": 47861.4,
+      "stop": 48377.2,
+      "target": 46829.8,
+      "leverage": 3.0,
+      "fee_pct": 0.02,
+      "mode": "paper",
+      "opened": "2026-12-07T07:57:43Z",
+      "opened_ms": 1796630263342,
+      "fp": "mexc|futures|BTCUSDT|SELL|LIMIT|0.0018|47861.4|48377.2|46829.8|3.0",
+      "auto": true
+    }
+  ]
+}
