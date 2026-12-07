@@ -18,26 +18,21 @@
       "qty": 0.0018,
       "price": 47861.4,
       "mode": "paper"
-    }
-  ],
-  "positions": [
+    },
     {
-      "id": "BTCUSDT-2",
+      "time": "2026-12-07T21:21:05Z",
+      "day": "2026-12-07",
+      "kind": "closed",
       "symbol": "BTCUSDT",
-      "exchange": "mexc",
-      "market": "futures",
       "side": "short",
       "qty": 0.0018,
       "entry": 47861.4,
-      "stop": 48377.2,
-      "target": 46829.8,
-      "leverage": 3.0,
-      "fee_pct": 0.02,
+      "price": 48377.2,
+      "pnl_usdt": -0.9631,
       "mode": "paper",
-      "opened": "2026-12-07T07:57:43Z",
-      "opened_ms": 1796630263342,
-      "fp": "mexc|futures|BTCUSDT|SELL|LIMIT|0.0018|47861.4|48377.2|46829.8|3.0",
-      "auto": true
+      "reason": "stop",
+      "id": "BTCUSDT-2"
     }
-  ]
+  ],
+  "positions": []
 }
