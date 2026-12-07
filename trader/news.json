@@ -1,15 +1,49 @@
 {
-  "created": "2026-12-06T18:02:41Z",
+  "created": "2026-12-07T00:09:55Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "POWER",
-    "SILVER",
-    "ADA",
-    "BNB"
+    "BLESS",
+    "AVAAI"
   ],
   "items": [
+    {
+      "source": "Cointelegraph",
+      "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+      "link": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Cryptographers have however questioned the assumptions behind the Ethereum Foundation’s latest security warning.",
+      "time": "2026-12-06T23:49:31Z",
+      "coins": [
+        "ETH"
+      ],
+      "hot": [],
+      "id": "3cca1ca1a89578f2"
+    },
+    {
+      "source": "The Block",
+      "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
+      "link": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
+      "summary": "Saylor says Bitcoin's cryptography remains secure against quantum threats and backs an optional \"Quantum Transition,\" while hinting at more BTC buys.",
+      "time": "2026-12-06T22:39:01Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "400d20e94308a07c"
+    },
+    {
+      "source": "The Block",
+      "title": "Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer comfortably safe’",
+      "link": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
+      "summary": "Buterin said \"whisper networks\" point to elliptic curves, the math behind most crypto signatures, having been \"significantly weakened.\"",
+      "time": "2026-12-06T20:13:40Z",
+      "coins": [
+        "ETH"
+      ],
+      "hot": [],
+      "id": "ee2d2bc764cbe86b"
+    },
     {
       "source": "The Block",
       "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
@@ -59,25 +93,13 @@
       ],
       "hot": [],
       "id": "043a2bf5f6f78168"
-    },
-    {
-      "source": "Decrypt",
-      "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
-      "link": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
-      "summary": "The AI firms say their discoveries don't affect post-quantum standards, as Bitcoin holders lock in a record $9 billion in losses in two days.",
-      "time": "2026-12-06T11:37:58Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "c76f82cf29ba145d"
     }
   ],
   "movers": [
     {
-      "symbol": "POWERUSDT",
-      "change_pct": 23.48,
-      "last": 0.16786
+      "symbol": "AVAAIUSDT",
+      "change_pct": -20.53,
+      "last": 0.007134
     }
   ],
   "errors": [
