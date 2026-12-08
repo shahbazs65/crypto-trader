@@ -1,20 +1,95 @@
 {
-  "created": "2026-12-08T07:11:42Z",
+  "created": "2026-12-08T19:30:02Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
+    "EWY",
     "PEPE",
-    "HYPE",
-    "SNXX"
+    "TAO"
   ],
   "items": [
+    {
+      "source": "The Block",
+      "title": "Solana on track to ‘smash’ its post-quantum security deadlines, Anza CEO says",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-ceo-says-451564",
+      "summary": "Anza CEO Brennan Watt said Solana's 2027 deadlines for quantum-resistant upgrades may be conservative.",
+      "time": "2026-12-08T18:56:21Z",
+      "coins": [
+        "SOL"
+      ],
+      "hot": [
+        "upgrade"
+      ],
+      "id": "a6c949ec4b232a8a"
+    },
+    {
+      "source": "The Block",
+      "title": "Solana-based prediction markets platform Proto raises $5 million to offer up to 10x leverage",
+      "link": "https://www.theblock.co/news/deals/2026-12-08-solana-prediction-markets-platform-proto-10x-leverage-funding-451576",
+      "summary": "Proto's initial markets focus on company metrics such as Nvidia's data center revenue and SpaceX's Starlink revenue.",
+      "time": "2026-12-08T18:09:18Z",
+      "coins": [
+        "SOL"
+      ],
+      "hot": [],
+      "id": "7530bbfb64b17b81"
+    },
+    {
+      "source": "The Block",
+      "title": "SEC closed an inquiry into Trump-backed World Liberty Financial weeks after inauguration, report finds",
+      "link": "https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566",
+      "summary": "The SEC closed an inquiry into World Liberty Financial just a few weeks after President Donald Trump was inaugurated for his second term.",
+      "time": "2026-12-08T17:21:09Z",
+      "coins": [],
+      "hot": [
+        "sec"
+      ],
+      "id": "2cec187a571a8653"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
+      "link": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Thin crypto liquidity could amplify volatility as traders await the Fed’s rate decision and guidance, Talos warned.",
+      "time": "2026-12-08T17:01:59Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "818ef68b4c464b41"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
+      "link": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "BlackRock, Fidelity Digital Assets and Coinbase are backing a quantum-resistant way to spend Bitcoin. Who gets to spend the coins that never move to it?",
+      "time": "2026-12-08T15:43:28Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "ccc5dcc692059e81"
+    },
+    {
+      "source": "The Block",
+      "title": "Ethena to lend USDT against bitcoin, ether and gold as Tether plans investment",
+      "link": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491",
+      "summary": "Tether plans to invest in Ethena as the DeFi protocol prepares a USDT-backed lending business for institutional borrowers.",
+      "time": "2026-12-08T14:43:16Z",
+      "coins": [
+        "BTC",
+        "ETH"
+      ],
+      "hot": [],
+      "id": "16fa77879ac8014f"
+    },
     {
       "source": "Cointelegraph",
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "time": "2026-12-08T06:00:00Z",
+      "time": "2026-12-08T14:18:07Z",
       "coins": [
         "BTC"
       ],
@@ -23,179 +98,112 @@
     },
     {
       "source": "Cointelegraph",
-      "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
-      "link": "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "BlackRock’s Bitcoin ETF delivered $2.04 billion in BTC through in-kind redemptions. A future redemption could come due halfway through a move to quantum-resistant addresses.",
-      "time": "2026-12-08T05:57:10Z",
+      "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+      "link": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "CoinMarketCap’s Alice Liu says higher rates could squeeze AI companies and weigh on gold as she watches for buyers to return to Bitcoin ETFs.",
+      "time": "2026-12-08T13:30:00Z",
       "coins": [
         "BTC"
       ],
       "hot": [
-        "etf",
-        "upgrade"
+        "etf"
       ],
-      "id": "eb064c44289064fb"
+      "id": "09aad9f7e715322c"
     },
     {
       "source": "The Block",
-      "title": "Musk says bitcoin holders needn’t panic over quantum threats, BlackRock and others back Bitcoin’s security push, and more",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-08-musk-says-bitcoin-holders-neednt-panic-over-quantum-threats-blackrock-and-others-back-bitcoins-security-push-and-more-451174",
-      "summary": "In today's newsletter, Elon Musk says Bitcoin has 'plenty of time' to address cryptographic threats; BlackRock, Coinbase and Strategy back Bitcoin's quantum security push; and more.",
-      "time": "2026-12-08T05:40:00Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "82da24a294ca7981"
-    },
-    {
-      "source": "The Block",
-      "title": "Bitcoin developers detail post-quantum upgrade as industry giants pledge support for security efforts",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186",
-      "summary": "The design would be built around the SHRINCS signature scheme, with the P-521 elliptic curve as an option to ease adoption.",
-      "time": "2026-12-08T05:11:37Z",
+      "title": "Analysts split on bitcoin outlook as year-end rally hopes meet warnings of further losses",
+      "link": "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245",
+      "summary": "Bitcoin holders' net paper losses hit a record $177 billion, according to Glassnode, ahead of the Fed rate decision and U.S. inflation data.",
+      "time": "2026-12-08T13:10:21Z",
       "coins": [
         "BTC"
       ],
       "hot": [
-        "upgrade"
+        "fed"
       ],
-      "id": "aa9f5062ab444ed1"
+      "id": "f3cc9dae172eee08"
     },
     {
       "source": "Cointelegraph",
-      "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
-      "link": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "The proposal would introduce two new signature schemes and introduce a “tripwire” that disables one of them should its related elliptic curve also be broken.",
-      "time": "2026-12-08T04:57:35Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "6955c1526b34c446"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
-      "link": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Chainalysis said the crypto mixer is experiencing its largest and most sustained outflows since it was sanctioned by the US Treasury in 2022.",
-      "time": "2026-12-08T00:57:41Z",
+      "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
+      "link": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Partners can now integrate EURqi into their systems as Qivalis tests issuance and redemption ahead of public listings planned for early 2027.",
+      "time": "2026-12-08T12:33:11Z",
       "coins": [
         "ETH"
       ],
-      "hot": [],
-      "id": "70381af399f2e052"
-    },
-    {
-      "source": "Decrypt",
-      "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
-      "link": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
-      "summary": "An early miner could move more than $1 billion in Bitcoin, according to Galaxy, as separate research shows only 9.7% of recently reactivated dormant coins reached identified cryptocurrency exchange wallets.",
-      "time": "2026-12-07T22:31:03Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "05c6dadd2a682a4c"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin treasury firms split on strategy amid market downturn",
-      "link": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Strive and Strategy bought more Bitcoin, while Smarter Web sold BTC to repay debt and Metaplanet scrapped its year-end accumulation target.",
-      "time": "2026-12-07T22:18:21Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "619ed3ca759800be"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
-      "link": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Heavy ETF outflows and weak demand cloud Bitcoin’s recovery as investors await the Fed’s final interest rate decision of the year.",
-      "time": "2026-12-07T21:21:48Z",
-      "coins": [
-        "BTC"
-      ],
       "hot": [
-        "etf",
-        "fed"
+        "listing"
       ],
-      "id": "a8f88e5d259aede4"
+      "id": "e4f9aa669f9c020a"
     },
     {
       "source": "The Block",
-      "title": "TD Cowen says crypto slump, unlike 2008 financial crisis, puts no pressure on Congress to pass Clarity Act",
-      "link": "https://www.theblock.co/news/regulation/2026-12-07-td-cowen-crypto-slump-2008-financial-crisis-clarity-act-451159",
-      "summary": "The recent slump in crypto prices is unlikely to put pressure on Congress to pass the Clarity Act, according to investment bank TD Cowen.",
-      "time": "2026-12-07T20:41:02Z",
-      "coins": [],
-      "hot": [
-        "ban"
-      ],
-      "id": "3b0dd53541f37a8c"
-    },
-    {
-      "source": "Decrypt",
-      "title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
-      "link": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
-      "summary": "Binance has moved more than 340,000 BTC into fresh addresses and pledged at least $10 million to help the crypto industry prepare for future threats from AI and quantum computing.",
-      "time": "2026-12-07T20:33:41Z",
+      "title": "Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion",
+      "link": "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236",
+      "summary": "Ionic Digital sold its entire remaining bitcoin treasury for $175 million to fund a shift toward AI data center infrastructure.",
+      "time": "2026-12-08T10:31:52Z",
       "coins": [
         "BTC"
       ],
       "hot": [],
-      "id": "12f8846de669c780"
+      "id": "eb62f5e91250bbcd"
     },
     {
       "source": "Cointelegraph",
-      "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
-      "link": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Nine Bitcoin Security Consortium members have pledged resources to help implement post-quantum signatures on the Bitcoin network.",
-      "time": "2026-12-07T19:56:18Z",
+      "title": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
+      "link": "https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Bram Cohen estimates his design could cut signature size from 5,777 to 3,429 bytes without increasing the cost of signing or verification.",
+      "time": "2026-12-08T10:03:06Z",
       "coins": [
         "BTC"
       ],
       "hot": [],
-      "id": "2328f5bfc3d8481e"
+      "id": "77e889e00695b735"
     },
     {
-      "source": "Decrypt",
-      "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
-      "link": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
-      "summary": "Hackers threatened to leak the food giant's internal data unless it pays $80 million in Bitcoin or Monero, in an attack attributed to the same group blamed for last month's Holcim hack.",
-      "time": "2026-12-07T19:33:43Z",
+      "source": "Cointelegraph",
+      "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
+      "link": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "US Bitcoin ETFs took in a net $214 million on Monday as inflows to Fidelity’s fund outweighed $120 million in withdrawals from BlackRock’s IBIT.",
+      "time": "2026-12-08T08:31:57Z",
       "coins": [
         "BTC"
       ],
       "hot": [
-        "hack"
+        "etf"
       ],
-      "id": "8d2f759798896a10"
+      "id": "f30e89b9d67c28d4"
     },
     {
-      "source": "The Block",
-      "title": "Bitcoin treasury firm Empery Digital sells remaining BTC to prioritize AI investments",
-      "link": "https://www.theblock.co/news/business/2026-12-07-bitcoin-treasury-firm-empery-digital-sells-remaining-btc-451139",
-      "summary": "Empery Digital sold its remaining bitcoin last week to fund current and potential AI data center investments.",
-      "time": "2026-12-07T19:33:03Z",
+      "source": "Cointelegraph",
+      "title": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
+      "link": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Ionic Digital sold its Bitcoin at an average price of $58,446 per BTC and plans to use the net proceeds to ramp up data center development throughout 2027.",
+      "time": "2026-12-08T07:43:49Z",
       "coins": [
         "BTC"
       ],
       "hot": [],
-      "id": "f7b2ca8b56b30967"
-    }
-  ],
-  "movers": [
+      "id": "7209b4e3257df254"
+    },
     {
-      "symbol": "SNXXUSDT",
-      "change_pct": 6.03,
-      "last": 17.78
+      "source": "The Block",
+      "title": "Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts",
+      "link": "https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216",
+      "summary": "Analysts say the miner moved the bitcoin from legacy addresses to new ones to protect holdings against quantum threats.",
+      "time": "2026-12-08T07:38:25Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "170d79ee29ad1376"
     }
   ],
+  "movers": [],
   "errors": [
-    "CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests)"
+    "CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests)",
+    "Decrypt: Could not read https://decrypt.co/feed (The read operation timed out)"
   ]
 }
