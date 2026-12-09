@@ -1,3 +1,72 @@
 {
-  "orders": []
+  "orders": [
+    {
+      "symbol": "DRAMUSDT",
+      "side": "long",
+      "trigger": 41.63,
+      "plan": {
+        "side": "long",
+        "entry": 41.63,
+        "stop": 41.26,
+        "target": 42.37,
+        "risk_pct": 0.887,
+        "reward_pct": 1.774,
+        "reward_risk": 2.0,
+        "reward_risk_after_fees": 1.87,
+        "breakeven_winrate_pct": 34.8,
+        "fee_pct_per_side": 0.02,
+        "atr": 0.24616918771514454,
+        "leverage": 3.0,
+        "liquidation_est": 27.961483333333337,
+        "liq_distance_pct": 32.83,
+        "stop_to_liq_ratio": 37.02,
+        "symbol": "DRAMUSDT",
+        "exchange": "mexc",
+        "market": "futures",
+        "interval": "15m",
+        "stop_rule": "atr:1.5",
+        "target_rule": "r:2",
+        "created": "2026-12-09T18:10:03Z",
+        "warnings": []
+      },
+      "verdict": "SLIGHT EDGE",
+      "win_pct": 37.4,
+      "created": "2026-12-09T18:10:12Z",
+      "expires_ms": 1796854188937
+    },
+    {
+      "symbol": "ANTHROPICUSDT",
+      "side": "long",
+      "trigger": 120.13,
+      "plan": {
+        "side": "long",
+        "entry": 120.13,
+        "stop": 118.43,
+        "target": 123.52,
+        "risk_pct": 1.412,
+        "reward_pct": 2.825,
+        "reward_risk": 2.0,
+        "reward_risk_after_fees": 1.92,
+        "breakeven_winrate_pct": 34.3,
+        "fee_pct_per_side": 0.02,
+        "atr": 1.1311996074840924,
+        "leverage": 3.0,
+        "liquidation_est": 80.68731666666667,
+        "liq_distance_pct": 32.83,
+        "stop_to_liq_ratio": 23.25,
+        "symbol": "ANTHROPICUSDT",
+        "exchange": "mexc",
+        "market": "futures",
+        "interval": "15m",
+        "stop_rule": "atr:1.5",
+        "target_rule": "r:2",
+        "created": "2026-12-09T18:10:11Z",
+        "warnings": []
+      },
+      "verdict": "SLIGHT EDGE",
+      "win_pct": 37.1,
+      "created": "2026-12-09T18:10:12Z",
+      "expires_ms": 1796854188937
+    }
+  ]
 }
