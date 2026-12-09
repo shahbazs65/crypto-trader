@@ -1,14 +1,143 @@
 {
-  "created": "2026-12-08T19:30:02Z",
+  "created": "2026-12-09T04:16:38Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "EWY",
-    "PEPE",
-    "TAO"
+    "BTW",
+    "SOXS",
+    "STRK",
+    "DOGE"
   ],
   "items": [
+    {
+      "source": "The Block",
+      "title": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin",
+      "link": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545",
+      "summary": "The video game retailer liquidated its entire bitcoin treasury during the quarter ended Oct. 31, selling roughly 3,858 BTC for $328.7 million.",
+      "time": "2026-12-09T04:14:28Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [
+        "liquidated"
+      ],
+      "id": "a9c2a09041aa9457"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims",
+      "link": "https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Megaport acquired Latitude.sh, a major infrastructure provider for Solana validators, in November 2025 in a deal worth up to $300 million.",
+      "time": "2026-12-09T03:20:41Z",
+      "coins": [
+        "SOL"
+      ],
+      "hot": [
+        "acquire"
+      ],
+      "id": "a50abe88e520b189"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
+      "link": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "GameStop CEO Ryan Cohen previously described Bitcoin as a hedge against inflation and global money printing.",
+      "time": "2026-12-08T23:35:03Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "bf47b2f0fbf2a12f"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "time": "2026-12-08T22:34:51Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "043a2bf5f6f78168"
+    },
+    {
+      "source": "The Block",
+      "title": "Strategy says Bitcoin quantum upgrade could take until mid-2027 as dormant coins pose challenge: Mizuho",
+      "link": "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618",
+      "summary": "Strategy CEO told Mizuho a Bitcoin quantum fix could be agreed in weeks, but migrating exchanges and wallets may take until Q2 2027 at best.",
+      "time": "2026-12-08T22:16:53Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [
+        "upgrade"
+      ],
+      "id": "70378e80ebdf709a"
+    },
+    {
+      "source": "The Block",
+      "title": "Circle defeats medtech company’s bid to recover $1 million in USDC lost to a typo",
+      "link": "https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619",
+      "summary": "The USDC remains untouched at an Ethereum address that CelaCare claims nobody controls.",
+      "time": "2026-12-08T22:04:15Z",
+      "coins": [
+        "ETH"
+      ],
+      "hot": [],
+      "id": "e2e13c5385cb6b94"
+    },
+    {
+      "source": "Decrypt",
+      "title": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
+      "link": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
+      "summary": "Matthew Prince reignited the debate over Bitcoin’s cryptographic security, drawing criticism from industry figures over his vague warnings and prompting a Community Note questioning the evidence behind his latest claim.",
+      "time": "2026-12-08T21:46:03Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "332d4c3468b53823"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Nexo eyes 2 crypto exchange deals before year-end as funding tightens",
+      "link": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "The crypto lender is looking to buy businesses with established users and infrastructure as Bitcoin’s downturn squeezes the industry.",
+      "time": "2026-12-08T21:19:13Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "16bbfb11b5daee6c"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
+      "link": "https://decrypt.co/384846/bitcoin-developers-plan-b-quantum-computers-break-future-security",
+      "summary": "A group of developers wants to give Bitcoin wallets a backup way to spend coins if their proposed new security system eventually fails. Existing holdings are a separate problem, though.",
+      "time": "2026-12-08T20:36:02Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "f4ed1bd2a7fae230"
+    },
+    {
+      "source": "Decrypt",
+      "title": "The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
+      "link": "https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect",
+      "summary": "Markets are almost certain the Fed will raise interest rates on Wednesday, despite Donald Trump’s demands for a cut. For Bitcoin traders, the bigger concern is what happens in 2027.",
+      "time": "2026-12-08T19:16:03Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [
+        "fed"
+      ],
+      "id": "f70e40288036ae02"
+    },
     {
       "source": "The Block",
       "title": "Solana on track to ‘smash’ its post-quantum security deadlines, Anza CEO says",
@@ -36,6 +165,19 @@
       "id": "7530bbfb64b17b81"
     },
     {
+      "source": "Decrypt",
+      "title": "ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
+      "link": "https://decrypt.co/384815/eth-hype-btc-silver-nvda-most-traded-perps-on-decrypt",
+      "summary": "Cryptography fears sent Bitcoin to its lowest level since January 2024, while traders cashed swings in silver and scandal-hit Nvidia",
+      "time": "2026-12-08T17:54:43Z",
+      "coins": [
+        "BTC",
+        "ETH"
+      ],
+      "hot": [],
+      "id": "111a0ecb302fadfb"
+    },
+    {
       "source": "The Block",
       "title": "SEC closed an inquiry into Trump-backed World Liberty Financial weeks after inauguration, report finds",
       "link": "https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566",
@@ -60,150 +202,26 @@
       "id": "818ef68b4c464b41"
     },
     {
-      "source": "Cointelegraph",
-      "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
-      "link": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "BlackRock, Fidelity Digital Assets and Coinbase are backing a quantum-resistant way to spend Bitcoin. Who gets to spend the coins that never move to it?",
-      "time": "2026-12-08T15:43:28Z",
+      "source": "Decrypt",
+      "title": "Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
+      "link": "https://decrypt.co/384824/bitcoin-holders-underwater-btc-below-long-term-price-trend",
+      "summary": "Bitcoin holders are sitting on record paper losses as the cryptocurrency trades below its 200-week exponential moving average for the second time this year, following a failed summer recovery attempt.",
+      "time": "2026-12-08T16:17:19Z",
       "coins": [
         "BTC"
       ],
       "hot": [],
-      "id": "ccc5dcc692059e81"
-    },
-    {
-      "source": "The Block",
-      "title": "Ethena to lend USDT against bitcoin, ether and gold as Tether plans investment",
-      "link": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491",
-      "summary": "Tether plans to invest in Ethena as the DeFi protocol prepares a USDT-backed lending business for institutional borrowers.",
-      "time": "2026-12-08T14:43:16Z",
-      "coins": [
-        "BTC",
-        "ETH"
-      ],
-      "hot": [],
-      "id": "16fa77879ac8014f"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "time": "2026-12-08T14:18:07Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "043a2bf5f6f78168"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
-      "link": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "CoinMarketCap’s Alice Liu says higher rates could squeeze AI companies and weigh on gold as she watches for buyers to return to Bitcoin ETFs.",
-      "time": "2026-12-08T13:30:00Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [
-        "etf"
-      ],
-      "id": "09aad9f7e715322c"
-    },
-    {
-      "source": "The Block",
-      "title": "Analysts split on bitcoin outlook as year-end rally hopes meet warnings of further losses",
-      "link": "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245",
-      "summary": "Bitcoin holders' net paper losses hit a record $177 billion, according to Glassnode, ahead of the Fed rate decision and U.S. inflation data.",
-      "time": "2026-12-08T13:10:21Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [
-        "fed"
-      ],
-      "id": "f3cc9dae172eee08"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
-      "link": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Partners can now integrate EURqi into their systems as Qivalis tests issuance and redemption ahead of public listings planned for early 2027.",
-      "time": "2026-12-08T12:33:11Z",
-      "coins": [
-        "ETH"
-      ],
-      "hot": [
-        "listing"
-      ],
-      "id": "e4f9aa669f9c020a"
-    },
-    {
-      "source": "The Block",
-      "title": "Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion",
-      "link": "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236",
-      "summary": "Ionic Digital sold its entire remaining bitcoin treasury for $175 million to fund a shift toward AI data center infrastructure.",
-      "time": "2026-12-08T10:31:52Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "eb62f5e91250bbcd"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
-      "link": "https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Bram Cohen estimates his design could cut signature size from 5,777 to 3,429 bytes without increasing the cost of signing or verification.",
-      "time": "2026-12-08T10:03:06Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "77e889e00695b735"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
-      "link": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "US Bitcoin ETFs took in a net $214 million on Monday as inflows to Fidelity’s fund outweighed $120 million in withdrawals from BlackRock’s IBIT.",
-      "time": "2026-12-08T08:31:57Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [
-        "etf"
-      ],
-      "id": "f30e89b9d67c28d4"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
-      "link": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Ionic Digital sold its Bitcoin at an average price of $58,446 per BTC and plans to use the net proceeds to ramp up data center development throughout 2027.",
-      "time": "2026-12-08T07:43:49Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "7209b4e3257df254"
-    },
-    {
-      "source": "The Block",
-      "title": "Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts",
-      "link": "https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216",
-      "summary": "Analysts say the miner moved the bitcoin from legacy addresses to new ones to protect holdings against quantum threats.",
-      "time": "2026-12-08T07:38:25Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "170d79ee29ad1376"
+      "id": "ae4ea39c097d5c99"
     }
   ],
-  "movers": [],
+  "movers": [
+    {
+      "symbol": "STRKUSDT",
+      "change_pct": -8.09,
+      "last": 0.0478
+    }
+  ],
   "errors": [
-    "CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests)",
-    "Decrypt: Could not read https://decrypt.co/feed (The read operation timed out)"
+    "CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests)"
   ]
 }

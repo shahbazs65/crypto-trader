@@ -1,38 +1,3 @@
 {
-  "orders": [
-    {
-      "symbol": "EWYUSDT",
-      "side": "long",
-      "trigger": 146.79,
-      "plan": {
-        "side": "long",
-        "entry": 146.79,
-        "stop": 146.01,
-        "target": 148.35,
-        "risk_pct": 0.533,
-        "reward_pct": 1.066,
-        "reward_risk": 2.0,
-        "reward_risk_after_fees": 1.79,
-        "breakeven_winrate_pct": 35.8,
-        "fee_pct_per_side": 0.02,
-        "atr": 0.5215428210708584,
-        "leverage": 3.0,
-        "liquidation_est": 98.59395,
-        "liq_distance_pct": 32.83,
-        "stop_to_liq_ratio": 61.61,
-        "symbol": "EWYUSDT",
-        "exchange": "mexc",
-        "market": "futures",
-        "interval": "15m",
-        "stop_rule": "atr:1.5",
-        "target_rule": "r:2",
-        "created": "2026-12-08T19:29:59Z",
-        "warnings": []
-      },
-      "verdict": "SLIGHT EDGE",
-      "win_pct": 38.3,
-      "created": "2026-12-08T19:30:02Z",
-      "expires_ms": 1796772581307
-    }
-  ]
+  "orders": []
 }
