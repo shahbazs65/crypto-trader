@@ -1,33 +1,47 @@
 {
-  "created": "2026-12-11T00:40:50Z",
+  "created": "2026-12-11T15:47:55Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "EWY",
-    "PEPE",
-    "SNXX",
-    "ANTHROPIC"
+    "MUU",
+    "WLD",
+    "TQQQ",
+    "TAO"
   ],
   "items": [
     {
-      "source": "Cointelegraph",
-      "title": "Ledger users warned of potential Bitcoin Taproot security flaw",
-      "link": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied.",
-      "time": "2026-12-11T00:11:47Z",
+      "source": "The Block",
+      "title": "TD Cowen cuts year-end 2027 bitcoin forecast to $104,000, lowers crypto treasury stock targets after quantum selloff",
+      "link": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733",
+      "summary": "TD Cowen cut five crypto treasury stock targets and lowered its end of 2027 bitcoin forecast to about $104,000.",
+      "time": "2026-12-11T15:39:24Z",
       "coins": [
         "BTC"
       ],
       "hot": [],
-      "id": "444c26c38a530467"
+      "id": "eae58aec0f20a95f"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
+      "link": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
+      "summary": "Bitcoin fell further Friday as the dollar neared resistance, with CoinShares saying quantum fears may have deepened the crypto selloff.",
+      "time": "2026-12-11T15:03:37Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [
+        "fed"
+      ],
+      "id": "35ddfb0aa0461c94"
     },
     {
       "source": "Cointelegraph",
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "time": "2026-12-10T21:51:43Z",
+      "time": "2026-12-11T13:38:21Z",
       "coins": [
         "BTC"
       ],
@@ -35,287 +49,110 @@
       "id": "043a2bf5f6f78168"
     },
     {
-      "source": "Cointelegraph",
-      "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
-      "link": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Coinbase joins exchanges Binance and Bybit in outlining security upgrades to mitigate emerging cryptographic threats amid advances in AI.",
-      "time": "2026-12-10T21:29:16Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [
-        "upgrade"
-      ],
-      "id": "ad96dad222cc80ed"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Ethereum weighs greater power for large validators to counter quantum threats",
-      "link": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Ethereum’s proposed quantum-resistant upgrade would rely on fewer validators, with major staking entities such as Lido and Bitmine potentially playing a key role.",
-      "time": "2026-12-10T20:52:35Z",
+      "source": "Decrypt",
+      "title": "Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
+      "link": "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
+      "summary": "Coinbase shared new details on its post-quantum plans, and Ethereum devs are sacrificing roadmap features to push post-quantum faster.",
+      "time": "2026-12-11T13:33:44Z",
       "coins": [
         "ETH"
       ],
-      "hot": [
-        "upgrade"
-      ],
-      "id": "a349e083c0bdbf01"
+      "hot": [],
+      "id": "1df069ff6170538d"
     },
     {
       "source": "The Block",
-      "title": "Nestlé confirms data breach as hackers demand $80 million in bitcoin, monero",
-      "link": "https://www.theblock.co/news/business/2026-12-10-nestle-confirms-data-breach-hackers-demand-80-million-bitcoin-monero-454288",
-      "summary": "Nestlé said employee, consumer and partner data was accessed but business operations are unaffected.",
-      "time": "2026-12-10T20:40:56Z",
+      "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
+      "link": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
+      "summary": "Ledger urged users who sent bitcoin from Taproot addresses using Bitcoin app versions below 2.6.0 to move funds today.",
+      "time": "2026-12-11T13:14:57Z",
       "coins": [
         "BTC"
-      ],
-      "hot": [
-        "hack"
-      ],
-      "id": "287de944efa69ea8"
-    },
-    {
-      "source": "Decrypt",
-      "title": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
-      "link": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
-      "summary": "The exchange is moving customers’ funds to single-use wallets, targeting January 19 for Bitcoin and the end of February for 85% of its assets, ahead of wider blockchain security upgrades.",
-      "time": "2026-12-10T19:46:03Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [
-        "upgrade"
-      ],
-      "id": "3a04aafe1e137d7b"
-    },
-    {
-      "source": "Decrypt",
-      "title": "Anthropic Finds AI Models Can Learn Bad Behavior Before Safety Training Even Begins",
-      "link": "https://decrypt.co/384973/anthropic-ai-models-learn-bad-behavior-before-safety-training",
-      "summary": "Researchers at Anthropic found that some undesirable AI behaviors originate in training data and can survive subsequent safety training, but removing problematic material doesn't consistently make AI agents safer overall.",
-      "time": "2026-12-10T19:16:03Z",
-      "coins": [
-        "ANTHROPIC"
       ],
       "hot": [],
-      "id": "d5a17edc44609176"
+      "id": "c7476e92a5c815e5"
     },
     {
       "source": "Cointelegraph",
-      "title": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
-      "link": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "The crypto security firm plans to unveil its Bitcoin integration proposal within a week, but the technology could leave some of the network’s oldest wallets vulnerable.",
-      "time": "2026-12-10T19:01:26Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "c8a3d3fa2792858a"
-    },
-    {
-      "source": "The Block",
-      "title": "Bitcoin long liquidations near $10 billion in Q4, second-highest on record",
-      "link": "https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274",
-      "summary": "Bitcoin long liquidations have more than tripled from the previous quarter, with three weeks still remaining in Q4.",
-      "time": "2026-12-10T18:57:02Z",
+      "title": "Ledger says Bitcoin Taproot flaw was patched in November",
+      "link": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds.",
+      "time": "2026-12-11T11:52:08Z",
       "coins": [
         "BTC"
       ],
       "hot": [
-        "liquidation"
+        "stolen"
       ],
-      "id": "20f9141ad081eefd"
+      "id": "55d078421e123389"
     },
     {
       "source": "The Block",
-      "title": "Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252",
-      "summary": "Ethereum core devs will drop non-critical upgrades from the H* fork to speed up Orbit, a post-quantum consensus design, Vitalik Buterin said.",
-      "time": "2026-12-10T18:41:19Z",
+      "title": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years",
+      "link": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
+      "summary": "Three Ethereum addresses moved over 90,000 ETH worth around $133 million after more than 10 years of dormancy.",
+      "time": "2026-12-11T11:45:59Z",
       "coins": [
         "ETH"
       ],
-      "hot": [
-        "upgrade"
-      ],
-      "id": "97801fe88c861933"
-    },
-    {
-      "source": "Decrypt",
-      "title": "The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
-      "link": "https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat",
-      "summary": "The retiring \"Bitcoin Senator\" Cynthia Lummis wants to stop a single asset manager from deciding which coins ETF holders keep if a quantum-driven fork splits Bitcoin—but she's nearly out of time to pass it.",
-      "time": "2026-12-10T18:36:04Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [
-        "etf"
-      ],
-      "id": "a1cee2bb72ccd55b"
-    },
-    {
-      "source": "Decrypt",
-      "title": "Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
-      "link": "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation",
-      "summary": "Bitcoin, stocks, and other risk assets fell Thursday as November's inflation figures reinforced expectations that the Federal Reserve will continue raising interest rates in 2027, despite some relief at the pump.",
-      "time": "2026-12-10T17:46:30Z",
-      "coins": [
-        "BTC"
-      ],
       "hot": [],
-      "id": "710c5a492815bdc0"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "US inflation holds at 3.7%, offers little relief for battered crypto markets",
-      "link": "https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "US consumer prices fell 0.1% in November, but persistent inflation and the prospect of further Fed rate hikes in 2027 could weigh on crypto markets.",
-      "time": "2026-12-10T17:30:39Z",
-      "coins": [],
-      "hot": [
-        "fed"
-      ],
-      "id": "eac2248c9dfdf275"
-    },
-    {
-      "source": "The Block",
-      "title": "Bitcoin Core developer may sell bitcoin held since 2011 unless security migration advances by March",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-10-bitcoin-core-developer-may-sell-bitcoin-held-since-2011-unless-security-migration-advances-by-march-454244",
-      "summary": "Matt Corallo may sell longtime bitcoin holdings if too few coins have migrated to stronger cryptography by March.",
-      "time": "2026-12-10T17:15:02Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "5f9ae281a3af2f58"
+      "id": "cd93bd8aa8fa6290"
     },
     {
       "source": "Decrypt",
-      "title": "Anthropic CEO Admitted to Approving Book Piracy, Publishers Claim in $3 Billion Lawsuit",
-      "link": "https://decrypt.co/384949/anthropic-ceo-book-piracy-3-billion-lawsuit",
-      "summary": "Music publishers allege Dario Amodei personally authorized downloading pirated material containing copyrighted musical compositions, with potential damages exceeding $107 million for the torrenting claims alone.",
-      "time": "2026-12-10T17:06:15Z",
-      "coins": [
-        "ANTHROPIC"
-      ],
-      "hot": [
-        "lawsuit"
-      ],
-      "id": "1ccd04e11c67a9dc"
-    },
-    {
-      "source": "The Block",
-      "title": "Tokenized Treasuries Now Pay More Yield Than Aave",
-      "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-10-tokenized-treasuries-pay-more-yield-than-aave-451595",
-      "summary": "The Tokenization Pipeline Didn’t Blink Bitcoin had its largest one-day drop since 2022 last week and dropped below $50K for the first time since 2024. In the same five days, a UK bank, a coalition of U.S. banks and Wall Street’s central securities depository all moved their tokenization plans forwar",
-      "time": "2026-12-10T17:00:00Z",
+      "title": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
+      "link": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
+      "summary": "Baltimore says Bitstop and Express BTM failed to stop scams at their kiosks, as cities and states move to curb or ban crypto ATMs.",
+      "time": "2026-12-11T11:35:15Z",
       "coins": [
         "BTC"
       ],
       "hot": [
         "ban"
       ],
-      "id": "910a3f52114c4812"
+      "id": "4dffbcc873802e18"
     },
     {
-      "source": "The Block",
-      "title": "Strategy and Strive executives say Bitcoin’s quantum threat is overblown: StoneX",
-      "link": "https://www.theblock.co/news/markets/2026-12-10-strategy-strive-executives-bitcoin-quantum-threat-overblown-stonex-454239",
-      "summary": "Strategy's Michael Saylor and Phong Le and Strive's Jeff Walton said markets have overreacted to Bitcoin's quantum risks.",
-      "time": "2026-12-10T16:58:31Z",
+      "source": "Decrypt",
+      "title": "Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
+      "link": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw",
+      "summary": "Older versions of Ledger's Bitcoin app may expose keys of heavily used Taproot addresses, with Galaxy putting exposure at 1,211 BTC.",
+      "time": "2026-12-11T10:01:56Z",
       "coins": [
         "BTC"
       ],
       "hot": [],
-      "id": "21bfab1d634e524d"
+      "id": "5bd9fe3f9af5e3b0"
     },
     {
       "source": "Cointelegraph",
-      "title": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
-      "link": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Bitcoin erased its pre-Fed rally to $51,000 as mounting macroeconomic concerns fueled a broader sell-off across risk assets.",
-      "time": "2026-12-10T16:45:07Z",
+      "title": "Bitcoin extends losses as AI financing fears hit Asian stocks",
+      "link": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Bitcoin slipped below $47,000 as South Korean chipmakers led regional stock losses amid growing concerns over funding for AI infrastructure projects.",
+      "time": "2026-12-11T07:58:36Z",
       "coins": [
         "BTC"
       ],
-      "hot": [
-        "fed"
-      ],
-      "id": "def845c198cb559b"
+      "hot": [],
+      "id": "a7b42771118fdb2d"
     },
     {
       "source": "The Block",
-      "title": "Bitwise CIO sees path to new crypto highs as bitcoin Christmas crash bets fall",
-      "link": "https://www.theblock.co/news/markets/2026-12-10-bitwise-sees-path-new-crypto-highs-bitcoin-christmas-crash-bets-ease-453364",
-      "summary": "Matt Hougan sees new crypto highs after successful security upgrades, while Derive traders have cut their bets on Christmas losses.",
-      "time": "2026-12-10T15:01:13Z",
+      "title": "Bitcoin long liquidations near $10 billion in Q4, dormant BTC whale moves $28 million after 15 years, and more",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665",
+      "summary": "In today's newsletter, bitcoin long liquidations near $10 billion in Q4; a dormant bitcoin whale moves $28 million after more than 15 years; and more.",
+      "time": "2026-12-11T05:35:00Z",
       "coins": [
         "BTC"
       ],
       "hot": [
-        "upgrade"
+        "liquidation",
+        "whale"
       ],
-      "id": "0d89b395fd29f6e7"
-    },
-    {
-      "source": "Decrypt",
-      "title": "Morning Minute: The Fed Hikes, Provides Forward Guidance",
-      "link": "https://decrypt.co/384934/morning-minute-the-fed-hikes-provides-forward-guidance",
-      "summary": "Warsh and the Fed hiked rates 25 bps at FOMC yesterday, but the bigger news was their forward-looking dot plot.",
-      "time": "2026-12-10T14:11:40Z",
-      "coins": [],
-      "hot": [
-        "fed"
-      ],
-      "id": "70380bf86c6a9964"
-    },
-    {
-      "source": "Decrypt",
-      "title": "Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
-      "link": "https://decrypt.co/384944/another-24m-of-irish-drug-dealers-lost-bitcoin-moves-to-coinbase",
-      "summary": "Another 500 BTC wallet linked to Clifton Collins sent its coins to Coinbase on Wednesday, the sixth to move this year, Arkham data shows.",
-      "time": "2026-12-10T14:02:20Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "83f5f0517a49cdda"
-    },
-    {
-      "source": "Decrypt",
-      "title": "OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
-      "link": "https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc",
-      "summary": "An early miner's wallet sent 568 BTC to a new address, as long-dormant coins continue to stir amid converns over Bitcoin's cryptography.",
-      "time": "2026-12-10T13:34:20Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "87f0a52d8cb3e308"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
-      "link": "https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "The Ethereum Kernel identifies what it takes to keep the network running, how much that work costs and what funders should pay for first.",
-      "time": "2026-12-10T13:20:33Z",
-      "coins": [
-        "ETH"
-      ],
-      "hot": [],
-      "id": "c7565dfdef13b644"
+      "id": "dfeb208d6dc0df99"
     }
   ],
-  "movers": [
-    {
-      "symbol": "SNXXUSDT",
-      "change_pct": -11.31,
-      "last": 14.18
-    }
-  ],
+  "movers": [],
   "errors": [
     "CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests)"
   ]
