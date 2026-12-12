@@ -1,70 +1,70 @@
 {
-  "created": "2026-12-12T07:56:32Z",
+  "created": "2026-12-12T23:34:38Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
+    "ADA",
     "ZEC",
-    "HYPE",
-    "KORU"
+    "ANTHROPIC"
   ],
   "items": [
     {
       "source": "The Block",
-      "title": "Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
-      "summary": "In today's newsletter, Ledger confirms Bitcoin app flaw; BitGo CEO says bitcoin would recover 'pretty fast' from a Satoshi coin dump; and more.",
-      "time": "2026-12-12T05:40:00Z",
+      "title": "Bitcoin cryptographer says moving to new signature cryptography ‘has to be Bitcoin’s top priority’",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
+      "summary": "Tim Ruffing said the new attack OpenAI and Anthropic found could potentially carry a big one-time cost, after which breaking each key could be cheap.",
+      "time": "2026-12-12T21:12:07Z",
+      "coins": [
+        "BTC",
+        "ANTHROPIC"
+      ],
+      "hot": [],
+      "id": "33d552150978d9d8"
+    },
+    {
+      "source": "The Block",
+      "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
+      "link": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+      "summary": "Bitcoin and Hyperliquid funds were the only two of 15 categories to post weekly inflows, and U.S. spot crypto ETFs took in about $493.3 million combined.",
+      "time": "2026-12-12T19:01:02Z",
       "coins": [
         "BTC"
       ],
-      "hot": [],
-      "id": "c4be1165f9b942d5"
+      "hot": [
+        "etf"
+      ],
+      "id": "9a5c8539ef646977"
+    },
+    {
+      "source": "The Block",
+      "title": "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
+      "link": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
+      "summary": "About 40 minutes after the attack began, the attacker's wallet posted an onchain message bragging about the exploit: \"gg no re see you on x.com.\"",
+      "time": "2026-12-12T16:12:33Z",
+      "coins": [
+        "SOL"
+      ],
+      "hot": [
+        "exploit",
+        "hack"
+      ],
+      "id": "96e3d7f792770e12"
     },
     {
       "source": "Cointelegraph",
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "time": "2026-12-11T21:57:21Z",
+      "time": "2026-12-12T13:19:00Z",
       "coins": [
         "BTC"
       ],
       "hot": [],
       "id": "043a2bf5f6f78168"
-    },
-    {
-      "source": "The Block",
-      "title": "Fed’s Waller says ‘DeFi crypto bros’ can’t escape the need for trust",
-      "link": "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916",
-      "summary": "Fed Gov. Waller said tokenized assets still depend on trust, laws and governance, and called CBDCs \"a solution searching for a problem.\"",
-      "time": "2026-12-11T20:16:59Z",
-      "coins": [],
-      "hot": [
-        "fed"
-      ],
-      "id": "1780cf8c15a18b50"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Ledger finds 7 more apps affected by private key vulnerability",
-      "link": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Ledger has expanded its security updates to seven more applications, including Kaspa and Qtum, following the disclosure of a Bitcoin Taproot vulnerability.",
-      "time": "2026-12-11T19:59:39Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "4f4a4d9699cdd7e5"
     }
   ],
-  "movers": [
-    {
-      "symbol": "ZECUSDT",
-      "change_pct": 5.29,
-      "last": 742.39
-    }
-  ],
+  "movers": [],
   "errors": [
     "CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests)"
   ]
