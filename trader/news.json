@@ -1,47 +1,32 @@
 {
-  "created": "2026-12-11T15:47:55Z",
+  "created": "2026-12-12T07:56:32Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "MUU",
-    "WLD",
-    "TQQQ",
-    "TAO"
+    "ZEC",
+    "HYPE",
+    "KORU"
   ],
   "items": [
     {
       "source": "The Block",
-      "title": "TD Cowen cuts year-end 2027 bitcoin forecast to $104,000, lowers crypto treasury stock targets after quantum selloff",
-      "link": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733",
-      "summary": "TD Cowen cut five crypto treasury stock targets and lowered its end of 2027 bitcoin forecast to about $104,000.",
-      "time": "2026-12-11T15:39:24Z",
+      "title": "Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
+      "summary": "In today's newsletter, Ledger confirms Bitcoin app flaw; BitGo CEO says bitcoin would recover 'pretty fast' from a Satoshi coin dump; and more.",
+      "time": "2026-12-12T05:40:00Z",
       "coins": [
         "BTC"
       ],
       "hot": [],
-      "id": "eae58aec0f20a95f"
-    },
-    {
-      "source": "Decrypt",
-      "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
-      "link": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
-      "summary": "Bitcoin fell further Friday as the dollar neared resistance, with CoinShares saying quantum fears may have deepened the crypto selloff.",
-      "time": "2026-12-11T15:03:37Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [
-        "fed"
-      ],
-      "id": "35ddfb0aa0461c94"
+      "id": "c4be1165f9b942d5"
     },
     {
       "source": "Cointelegraph",
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "time": "2026-12-11T13:38:21Z",
+      "time": "2026-12-11T21:57:21Z",
       "coins": [
         "BTC"
       ],
@@ -49,110 +34,37 @@
       "id": "043a2bf5f6f78168"
     },
     {
-      "source": "Decrypt",
-      "title": "Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
-      "link": "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
-      "summary": "Coinbase shared new details on its post-quantum plans, and Ethereum devs are sacrificing roadmap features to push post-quantum faster.",
-      "time": "2026-12-11T13:33:44Z",
-      "coins": [
-        "ETH"
-      ],
-      "hot": [],
-      "id": "1df069ff6170538d"
-    },
-    {
       "source": "The Block",
-      "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
-      "link": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
-      "summary": "Ledger urged users who sent bitcoin from Taproot addresses using Bitcoin app versions below 2.6.0 to move funds today.",
-      "time": "2026-12-11T13:14:57Z",
-      "coins": [
-        "BTC"
+      "title": "Fed’s Waller says ‘DeFi crypto bros’ can’t escape the need for trust",
+      "link": "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916",
+      "summary": "Fed Gov. Waller said tokenized assets still depend on trust, laws and governance, and called CBDCs \"a solution searching for a problem.\"",
+      "time": "2026-12-11T20:16:59Z",
+      "coins": [],
+      "hot": [
+        "fed"
       ],
-      "hot": [],
-      "id": "c7476e92a5c815e5"
+      "id": "1780cf8c15a18b50"
     },
     {
       "source": "Cointelegraph",
-      "title": "Ledger says Bitcoin Taproot flaw was patched in November",
-      "link": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds.",
-      "time": "2026-12-11T11:52:08Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [
-        "stolen"
-      ],
-      "id": "55d078421e123389"
-    },
-    {
-      "source": "The Block",
-      "title": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years",
-      "link": "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704",
-      "summary": "Three Ethereum addresses moved over 90,000 ETH worth around $133 million after more than 10 years of dormancy.",
-      "time": "2026-12-11T11:45:59Z",
-      "coins": [
-        "ETH"
-      ],
-      "hot": [],
-      "id": "cd93bd8aa8fa6290"
-    },
-    {
-      "source": "Decrypt",
-      "title": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
-      "link": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
-      "summary": "Baltimore says Bitstop and Express BTM failed to stop scams at their kiosks, as cities and states move to curb or ban crypto ATMs.",
-      "time": "2026-12-11T11:35:15Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [
-        "ban"
-      ],
-      "id": "4dffbcc873802e18"
-    },
-    {
-      "source": "Decrypt",
-      "title": "Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
-      "link": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw",
-      "summary": "Older versions of Ledger's Bitcoin app may expose keys of heavily used Taproot addresses, with Galaxy putting exposure at 1,211 BTC.",
-      "time": "2026-12-11T10:01:56Z",
+      "title": "Ledger finds 7 more apps affected by private key vulnerability",
+      "link": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Ledger has expanded its security updates to seven more applications, including Kaspa and Qtum, following the disclosure of a Bitcoin Taproot vulnerability.",
+      "time": "2026-12-11T19:59:39Z",
       "coins": [
         "BTC"
       ],
       "hot": [],
-      "id": "5bd9fe3f9af5e3b0"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin extends losses as AI financing fears hit Asian stocks",
-      "link": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Bitcoin slipped below $47,000 as South Korean chipmakers led regional stock losses amid growing concerns over funding for AI infrastructure projects.",
-      "time": "2026-12-11T07:58:36Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "a7b42771118fdb2d"
-    },
-    {
-      "source": "The Block",
-      "title": "Bitcoin long liquidations near $10 billion in Q4, dormant BTC whale moves $28 million after 15 years, and more",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665",
-      "summary": "In today's newsletter, bitcoin long liquidations near $10 billion in Q4; a dormant bitcoin whale moves $28 million after more than 15 years; and more.",
-      "time": "2026-12-11T05:35:00Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [
-        "liquidation",
-        "whale"
-      ],
-      "id": "dfeb208d6dc0df99"
+      "id": "4f4a4d9699cdd7e5"
     }
   ],
-  "movers": [],
+  "movers": [
+    {
+      "symbol": "ZECUSDT",
+      "change_pct": 5.29,
+      "last": 742.39
+    }
+  ],
   "errors": [
     "CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests)"
   ]
