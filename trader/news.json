@@ -1,67 +1,28 @@
 {
-  "created": "2026-12-12T23:34:38Z",
+  "created": "2026-12-13T10:17:32Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "ADA",
-    "ZEC",
-    "ANTHROPIC"
+    "BTW",
+    "LTC",
+    "BLESS"
   ],
   "items": [
     {
-      "source": "The Block",
-      "title": "Bitcoin cryptographer says moving to new signature cryptography ‘has to be Bitcoin’s top priority’",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
-      "summary": "Tim Ruffing said the new attack OpenAI and Anthropic found could potentially carry a big one-time cost, after which breaking each key could be cheap.",
-      "time": "2026-12-12T21:12:07Z",
-      "coins": [
-        "BTC",
-        "ANTHROPIC"
-      ],
-      "hot": [],
-      "id": "33d552150978d9d8"
-    },
-    {
-      "source": "The Block",
-      "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
-      "link": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
-      "summary": "Bitcoin and Hyperliquid funds were the only two of 15 categories to post weekly inflows, and U.S. spot crypto ETFs took in about $493.3 million combined.",
-      "time": "2026-12-12T19:01:02Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [
-        "etf"
-      ],
-      "id": "9a5c8539ef646977"
-    },
-    {
-      "source": "The Block",
-      "title": "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
-      "link": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
-      "summary": "About 40 minutes after the attack began, the attacker's wallet posted an onchain message bragging about the exploit: \"gg no re see you on x.com.\"",
-      "time": "2026-12-12T16:12:33Z",
+      "source": "Cointelegraph",
+      "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+      "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.",
+      "time": "2026-12-13T07:07:00Z",
       "coins": [
         "SOL"
       ],
       "hot": [
         "exploit",
-        "hack"
+        "stolen"
       ],
-      "id": "96e3d7f792770e12"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "time": "2026-12-12T13:19:00Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "043a2bf5f6f78168"
+      "id": "1e415b9d56cb3153"
     }
   ],
   "movers": [],
