@@ -1,28 +1,75 @@
 {
-  "created": "2026-12-13T10:17:32Z",
+  "created": "2026-12-14T02:04:34Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "BTW",
-    "LTC",
-    "BLESS"
+    "NVIDIA",
+    "UNI",
+    "BNB"
   ],
   "items": [
     {
       "source": "Cointelegraph",
-      "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
-      "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.",
-      "time": "2026-12-13T07:07:00Z",
+      "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
+      "link": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "The only other time Bitcoin recorded nine consecutive weeks of losses was in 2022, when it went on to shed another 40% in less than two weeks.",
+      "time": "2026-12-14T00:02:43Z",
       "coins": [
-        "SOL"
+        "BTC"
       ],
-      "hot": [
-        "exploit",
-        "stolen"
+      "hot": [],
+      "id": "6d7cc9b07977dba0"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
+      "link": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin’s most important contributors stressed the need for speed and P-521.",
+      "time": "2026-12-13T23:16:27Z",
+      "coins": [
+        "BTC",
+        "ETH"
       ],
-      "id": "1e415b9d56cb3153"
+      "hot": [],
+      "id": "84022f4228e4cf67"
+    },
+    {
+      "source": "The Block",
+      "title": "Saylor hints at another bitcoin buy as Strategy’s STRC buybacks top $2 billion this quarter",
+      "link": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068",
+      "summary": "Nearly 92% of the money Strategy raised selling common stock in the week ending Dec. 6 went toward STRC buybacks.",
+      "time": "2026-12-13T19:49:19Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "cc7ac009ee2eba5e"
+    },
+    {
+      "source": "Decrypt",
+      "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
+      "link": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
+      "summary": "Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them.",
+      "time": "2026-12-13T15:01:03Z",
+      "coins": [
+        "BTC",
+        "ETH"
+      ],
+      "hot": [],
+      "id": "9458fc752e200ccb"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "time": "2026-12-13T14:25:00Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "043a2bf5f6f78168"
     }
   ],
   "movers": [],
