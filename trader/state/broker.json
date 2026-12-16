@@ -32,7 +32,45 @@
       "mode": "paper",
       "reason": "stop",
       "id": "BTCUSDT-2"
+    },
+    {
+      "time": "2026-12-16T06:42:38Z",
+      "day": "2026-12-16",
+      "kind": "approved",
+      "fp": "mexc|futures|NEARUSDT|SELL|LIMIT|38.0|2.281|2.306|2.231|3.0",
+      "symbol": "NEARUSDT",
+      "reply": "AUTO PAPER (no real money)"
+    },
+    {
+      "time": "2026-12-16T06:42:38Z",
+      "day": "2026-12-16",
+      "kind": "opened",
+      "fp": "mexc|futures|NEARUSDT|SELL|LIMIT|38.0|2.281|2.306|2.231|3.0",
+      "symbol": "NEARUSDT",
+      "side": "short",
+      "qty": 38.0,
+      "price": 2.282,
+      "mode": "paper"
     }
   ],
-  "positions": []
+  "positions": [
+    {
+      "id": "NEARUSDT-5",
+      "symbol": "NEARUSDT",
+      "exchange": "mexc",
+      "market": "futures",
+      "side": "short",
+      "qty": 38.0,
+      "entry": 2.282,
+      "stop": 2.306,
+      "target": 2.231,
+      "leverage": 3.0,
+      "fee_pct": 0.02,
+      "mode": "paper",
+      "opened": "2026-12-16T06:42:38Z",
+      "opened_ms": 1797403358546,
+      "fp": "mexc|futures|NEARUSDT|SELL|LIMIT|38.0|2.281|2.306|2.231|3.0",
+      "auto": true
+    }
+  ]
 }

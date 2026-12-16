@@ -1,11 +1,11 @@
 {
   "verdicts": [
     {
-      "day": "2026-12-07",
-      "time": "2026-12-07T07:57:42Z",
-      "fingerprint": "mexc|futures|BTCUSDT|SELL|LIMIT|0.0018|47861.4|48377.2|46829.8|3.0",
+      "day": "2026-12-16",
+      "time": "2026-12-16T06:42:38Z",
+      "fingerprint": "mexc|futures|NEARUSDT|SELL|LIMIT|38.0|2.281|2.306|2.231|3.0",
       "verdict": "PASS",
-      "symbol": "BTCUSDT",
+      "symbol": "NEARUSDT",
       "fails": [],
       "source": "autopilot"
     }
