@@ -1,15 +1,167 @@
 {
-  "created": "2026-12-16T06:42:38Z",
+  "created": "2026-12-16T17:37:02Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "LTC",
-    "NEAR",
-    "TAO",
-    "TQQQ"
+    "STRK",
+    "LINK",
+    "WLD"
   ],
   "items": [
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
+      "link": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.",
+      "time": "2026-12-16T16:24:15Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [
+        "etf"
+      ],
+      "id": "1c58a9df9c609394"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+      "link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
+      "summary": "Bitcoin is back near its December lows as ETF withdrawals mount and traders brace for rate hikes. A break below support could put $40,000 within reach before the year ends.",
+      "time": "2026-12-16T16:18:09Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [
+        "etf"
+      ],
+      "id": "339c95f7225fffa5"
+    },
+    {
+      "source": "The Block",
+      "title": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
+      "link": "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
+      "summary": "Bitcoin trades below $44,000 as four days of spot ETF outflows nearly erase last week's $809 million in net inflows.",
+      "time": "2026-12-16T15:15:50Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [
+        "etf"
+      ],
+      "id": "08b85fe1e07b5588"
+    },
+    {
+      "source": "The Block",
+      "title": "AI-generated research claims new theoretical advance in breaking cryptography used by Bitcoin, but method remains impractical",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792",
+      "summary": "Research generated largely by OpenAI's Codex claimed a theoretical advance in breaking elliptic curve cryptography used by Bitcoin.",
+      "time": "2026-12-16T13:55:46Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "9dd17da030a77827"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "time": "2026-12-16T13:44:09Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "043a2bf5f6f78168"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
+      "link": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Ethereum’s staking exit queue reaches 1.52 million ETH as Figment says the Glamsterdam upgrade could cut exit waits from 26 days to about a week.",
+      "time": "2026-12-16T13:15:00Z",
+      "coins": [
+        "ETH"
+      ],
+      "hot": [
+        "upgrade"
+      ],
+      "id": "ef329f4d73a436a1"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+      "link": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "A proposed classical algorithm offers no practical shortcut to recovering Bitcoin private keys but could challenge long-standing security assumptions.",
+      "time": "2026-12-16T13:05:34Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "35e98de25e1ab8a5"
+    },
+    {
+      "source": "Decrypt",
+      "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+      "link": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
+      "summary": "The exchange is adding Coinbase-issued tokens tied to 11 iShares funds—spanning Treasuries, gold and international equities—letting eligible non-U.S. investors trade diversified exposure permissionlessly.",
+      "time": "2026-12-16T13:01:02Z",
+      "coins": [],
+      "hot": [
+        "etf",
+        "sued"
+      ],
+      "id": "74940cfdad511517"
+    },
+    {
+      "source": "The Block",
+      "title": "Coinbase launches tokens tracking BlackRock’s IBIT and 10 other iShares ETFs on Base",
+      "link": "https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714",
+      "summary": "Coinbase launches tokens tracking 11 BlackRock iShares ETFs, including IBIT, IVV, SOXX, and IAU, offering eligible non-U.S. investors 24/7 trading on Base.",
+      "time": "2026-12-16T13:00:00Z",
+      "coins": [],
+      "hot": [
+        "etf"
+      ],
+      "id": "f15937dbc2ed09fe"
+    },
+    {
+      "source": "The Block",
+      "title": "Curve Finance integrates Chainlink into Block Oracle to work alongside LayerZero",
+      "link": "https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755",
+      "summary": "The project opted for a 2-of-3 setup, including the Curve Emergency DAO, to resolve disagreements between Chainlink and LayerZero.",
+      "time": "2026-12-16T11:00:00Z",
+      "coins": [
+        "LINK"
+      ],
+      "hot": [],
+      "id": "4ee739d2d07a6cc2"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+      "link": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026.",
+      "time": "2026-12-16T10:05:34Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "f9b45183924af22e"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+      "link": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.",
+      "time": "2026-12-16T08:43:09Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "98f63db51beba924"
+    },
     {
       "source": "The Block",
       "title": "Ark Invest buys Coinbase and Circle shares as both hit fresh 52-week lows",
@@ -21,18 +173,6 @@
         "etf"
       ],
       "id": "fd1c0a212c037b77"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "time": "2026-12-16T05:54:59Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "043a2bf5f6f78168"
     },
     {
       "source": "The Block",
@@ -47,89 +187,13 @@
         "ban"
       ],
       "id": "ef1f5f87b1887351"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
-      "link": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Migrating to specialized post-quantum wallets carries risks, including the possibility of users locking themselves out of their accounts.",
-      "time": "2026-12-16T01:55:33Z",
-      "coins": [
-        "ETH"
-      ],
-      "hot": [],
-      "id": "9a961977a4965b7c"
-    },
-    {
-      "source": "The Block",
-      "title": "The quantum sell-off and what’s next for crypto liquid funds",
-      "link": "https://www.theblock.co/newsletters/the-funding/2026-12-15-quantum-sell-off-whats-next-for-crypto-liquid-funds-455072",
-      "summary": "The quantum sell-off sent bitcoin down nearly 30% in three days. I asked crypto liquid fund managers how they're positioned, how they see the risk and what they're watching next.",
-      "time": "2026-12-16T01:25:00Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "8cb76642d3d25ee6"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
-      "link": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "The record movement of early Bitcoin holdings comes amid a broader migration of coins to addresses with reduced exposure to potential cryptographic attacks.",
-      "time": "2026-12-15T22:02:20Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "f6d8480fe2aaa9a6"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "WisdomTree secures SEC relief for tokenized ETF shares",
-      "link": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "The regulatory relief could open new trading and settlement channels for the $16 trillion US ETF industry without requiring issuers to create separate funds.",
-      "time": "2026-12-15T21:47:40Z",
-      "coins": [],
-      "hot": [
-        "etf",
-        "sec"
-      ],
-      "id": "d16454cf421a3253"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
-      "link": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "The Glamsterdam upgrade could increase daily withdrawal capacity more than fivefold, as analysts weigh the potential impact on Ether’s price.",
-      "time": "2026-12-15T19:10:43Z",
-      "coins": [
-        "ETH"
-      ],
-      "hot": [
-        "upgrade"
-      ],
-      "id": "c4c71fae01ea326f"
-    },
-    {
-      "source": "Decrypt",
-      "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
-      "link": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
-      "summary": "The first-of-its-kind no-action letter lets a single 1940 Act fund issue shares in both conventional and tokenized form, convertible one-for-one, with the token serving as the actual fund share.",
-      "time": "2026-12-15T18:46:03Z",
-      "coins": [],
-      "hot": [
-        "etf",
-        "sec"
-      ],
-      "id": "018dffd95b3eb00f"
     }
   ],
   "movers": [
     {
-      "symbol": "LTCUSDT",
-      "change_pct": 7.2,
-      "last": 42.1
+      "symbol": "WLDUSDT",
+      "change_pct": 5.56,
+      "last": 0.1953
     }
   ],
   "errors": [

@@ -51,25 +51,58 @@
       "qty": 38.0,
       "price": 2.282,
       "mode": "paper"
+    },
+    {
+      "time": "2026-12-16T17:36:51Z",
+      "day": "2026-12-16",
+      "kind": "closed",
+      "symbol": "NEARUSDT",
+      "side": "short",
+      "qty": 38.0,
+      "entry": 2.282,
+      "price": 2.231,
+      "pnl_usdt": 1.9037,
+      "mode": "paper",
+      "reason": "target",
+      "id": "NEARUSDT-5"
+    },
+    {
+      "time": "2026-12-16T17:37:02Z",
+      "day": "2026-12-16",
+      "kind": "approved",
+      "fp": "mexc|futures|STRKUSDT|SELL|LIMIT|1397.0|0.03881|0.03951|0.03741|3.0",
+      "symbol": "STRKUSDT",
+      "reply": "AUTO PAPER (no real money)"
+    },
+    {
+      "time": "2026-12-16T17:37:02Z",
+      "day": "2026-12-16",
+      "kind": "opened",
+      "fp": "mexc|futures|STRKUSDT|SELL|LIMIT|1397.0|0.03881|0.03951|0.03741|3.0",
+      "symbol": "STRKUSDT",
+      "side": "short",
+      "qty": 1397.0,
+      "price": 0.03878,
+      "mode": "paper"
     }
   ],
   "positions": [
     {
-      "id": "NEARUSDT-5",
-      "symbol": "NEARUSDT",
+      "id": "STRKUSDT-8",
+      "symbol": "STRKUSDT",
       "exchange": "mexc",
       "market": "futures",
       "side": "short",
-      "qty": 38.0,
-      "entry": 2.282,
-      "stop": 2.306,
-      "target": 2.231,
+      "qty": 1397.0,
+      "entry": 0.03878,
+      "stop": 0.03951,
+      "target": 0.03741,
       "leverage": 3.0,
       "fee_pct": 0.02,
       "mode": "paper",
-      "opened": "2026-12-16T06:42:38Z",
-      "opened_ms": 1797403358546,
-      "fp": "mexc|futures|NEARUSDT|SELL|LIMIT|38.0|2.281|2.306|2.231|3.0",
+      "opened": "2026-12-16T17:37:02Z",
+      "opened_ms": 1797442622419,
+      "fp": "mexc|futures|STRKUSDT|SELL|LIMIT|1397.0|0.03881|0.03951|0.03741|3.0",
       "auto": true
     }
   ]

@@ -8,6 +8,15 @@
       "symbol": "NEARUSDT",
       "fails": [],
       "source": "autopilot"
+    },
+    {
+      "day": "2026-12-16",
+      "time": "2026-12-16T17:37:02Z",
+      "fingerprint": "mexc|futures|STRKUSDT|SELL|LIMIT|1397.0|0.03881|0.03951|0.03741|3.0",
+      "verdict": "PASS",
+      "symbol": "STRKUSDT",
+      "fails": [],
+      "source": "autopilot"
     }
   ]
 }

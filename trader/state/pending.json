@@ -1,38 +1,3 @@
 {
-  "orders": [
-    {
-      "symbol": "LTCUSDT",
-      "side": "long",
-      "trigger": 42.89,
-      "plan": {
-        "side": "long",
-        "entry": 42.89,
-        "stop": 42.31,
-        "target": 44.05,
-        "risk_pct": 1.347,
-        "reward_pct": 2.694,
-        "reward_risk": 2.0,
-        "reward_risk_after_fees": 1.91,
-        "breakeven_winrate_pct": 34.3,
-        "fee_pct_per_side": 0.02,
-        "atr": 0.38519691194803846,
-        "leverage": 3.0,
-        "liquidation_est": 28.807783333333337,
-        "liq_distance_pct": 32.83,
-        "stop_to_liq_ratio": 24.37,
-        "symbol": "LTCUSDT",
-        "exchange": "mexc",
-        "market": "futures",
-        "interval": "15m",
-        "stop_rule": "atr:1.5",
-        "target_rule": "r:2",
-        "created": "2026-12-16T06:42:37Z",
-        "warnings": []
-      },
-      "verdict": "EDGE",
-      "win_pct": 41.0,
-      "created": "2026-12-16T06:42:38Z",
-      "expires_ms": 1797417736449
-    }
-  ]
+  "orders": []
 }

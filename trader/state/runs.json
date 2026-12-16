@@ -137,6 +137,12 @@
       "exchange": "mexc",
       "ok": true,
       "opened": true
+    },
+    {
+      "time": "2026-12-16T17:36:51Z",
+      "exchange": "mexc",
+      "ok": true,
+      "opened": true
     }
   ]
 }
