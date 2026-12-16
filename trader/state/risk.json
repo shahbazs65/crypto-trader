@@ -17,6 +17,15 @@
       "symbol": "STRKUSDT",
       "fails": [],
       "source": "autopilot"
+    },
+    {
+      "day": "2026-12-16",
+      "time": "2026-12-16T23:34:28Z",
+      "fingerprint": "mexc|futures|NVIDIAUSDT|SELL|LIMIT|0.72|124.86|126.0|122.58|3.0",
+      "verdict": "PASS",
+      "symbol": "NVIDIAUSDT",
+      "fails": [],
+      "source": "autopilot"
     }
   ]
 }

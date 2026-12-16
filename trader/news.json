@@ -1,14 +1,114 @@
 {
-  "created": "2026-12-16T17:37:02Z",
+  "created": "2026-12-16T23:34:29Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "STRK",
-    "LINK",
-    "WLD"
+    "NVIDIA",
+    "SOXL",
+    "BNB",
+    "DRAM"
   ],
   "items": [
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "time": "2026-12-16T22:18:37Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "043a2bf5f6f78168"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
+      "link": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
+      "time": "2026-12-16T21:44:46Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "d86f1d9e49885e6a"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+      "link": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
+      "summary": "A Tsinghua researcher says GPT-6.3 Astra found a new way to attack the mathematics behind Bitcoin's signatures without quantum computers. The method is still slower than existing attacks on Bitcoin.",
+      "time": "2026-12-16T20:36:03Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "70249fbb304e72e7"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
+      "link": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
+      "summary": "The ARK Innovation ETF added about $16.2 million of Coinbase and Circle on Tuesday, funded by trimming Nvidia, as both crypto-linked stocks hit fresh one-year lows.",
+      "time": "2026-12-16T19:17:12Z",
+      "coins": [
+        "NVIDIA"
+      ],
+      "hot": [
+        "etf"
+      ],
+      "id": "076194341ebbe43a"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
+      "link": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.",
+      "time": "2026-12-16T18:54:11Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "2a3d316b0f9f3a79"
+    },
+    {
+      "source": "Decrypt",
+      "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
+      "link": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
+      "summary": "The Justice Department's emergency communications system reportedly fell victim to a growing wave of AI-assisted cyberattacks that has already compromised government and corporate servers across dozens of countries.",
+      "time": "2026-12-16T18:19:29Z",
+      "coins": [],
+      "hot": [
+        "exploit",
+        "hack"
+      ],
+      "id": "c2a49da9fa7c0c3f"
+    },
+    {
+      "source": "The Block",
+      "title": "Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant",
+      "link": "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839",
+      "summary": "Most of the drop came from Binance and Upbit, which moved over 700,000 BTC to addresses with hidden public keys, CryptoQuant said.",
+      "time": "2026-12-16T18:12:13Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "4a515f96ba1d5854"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Nvidia’s Jensen Huang Admits to More Affairs as Legal Troubles Mount",
+      "link": "https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount",
+      "summary": "The Nvidia CEO reportedly disclosed additional relationships with foreign nationals during classified testimony, as New York authorities investigate what the chipmaker’s board knew about his affairs and controversial business dealings.",
+      "time": "2026-12-16T17:15:02Z",
+      "coins": [
+        "NVIDIA"
+      ],
+      "hot": [],
+      "id": "42b8ef91d22d25d6"
+    },
     {
       "source": "Cointelegraph",
       "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
@@ -65,18 +165,6 @@
     },
     {
       "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "time": "2026-12-16T13:44:09Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "043a2bf5f6f78168"
-    },
-    {
-      "source": "Cointelegraph",
       "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
       "link": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "summary": "Ethereum’s staking exit queue reaches 1.52 million ETH as Figment says the Glamsterdam upgrade could cut exit waits from 26 days to about a week.",
@@ -125,75 +213,13 @@
         "etf"
       ],
       "id": "f15937dbc2ed09fe"
-    },
-    {
-      "source": "The Block",
-      "title": "Curve Finance integrates Chainlink into Block Oracle to work alongside LayerZero",
-      "link": "https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755",
-      "summary": "The project opted for a 2-of-3 setup, including the Curve Emergency DAO, to resolve disagreements between Chainlink and LayerZero.",
-      "time": "2026-12-16T11:00:00Z",
-      "coins": [
-        "LINK"
-      ],
-      "hot": [],
-      "id": "4ee739d2d07a6cc2"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
-      "link": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026.",
-      "time": "2026-12-16T10:05:34Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "f9b45183924af22e"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
-      "link": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.",
-      "time": "2026-12-16T08:43:09Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "98f63db51beba924"
-    },
-    {
-      "source": "The Block",
-      "title": "Ark Invest buys Coinbase and Circle shares as both hit fresh 52-week lows",
-      "link": "https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746",
-      "summary": "Cathie Wood-led Ark Invest bought $8.1 million in Coinbase shares and $8.1 million in Circle shares through its ARKK ETF on Tuesday.",
-      "time": "2026-12-16T06:34:54Z",
-      "coins": [],
-      "hot": [
-        "etf"
-      ],
-      "id": "fd1c0a212c037b77"
-    },
-    {
-      "source": "The Block",
-      "title": "Bitcoin losses point to worst bear market since 2015, senators scrutinize WLFI’s bank charter, and more",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-455704",
-      "summary": "In today's newsletter, share of bitcoin supply held at a loss hits 11-year high; senators step up scrutiny of World Liberty Financial's bank charter; and more.",
-      "time": "2026-12-16T05:40:00Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [
-        "ban"
-      ],
-      "id": "ef1f5f87b1887351"
     }
   ],
   "movers": [
     {
-      "symbol": "WLDUSDT",
-      "change_pct": 5.56,
-      "last": 0.1953
+      "symbol": "SOXLUSDT",
+      "change_pct": 8.52,
+      "last": 36.8
     }
   ],
   "errors": [
