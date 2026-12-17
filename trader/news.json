@@ -1,15 +1,119 @@
 {
-  "created": "2026-12-17T16:55:44Z",
+  "created": "2026-12-17T20:52:41Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "MUU",
-    "KORU",
-    "DRAM",
-    "EWY"
+    "PEPE",
+    "TAO",
+    "ANTHROPIC",
+    "QNT"
   ],
   "items": [
+    {
+      "source": "The Block",
+      "title": "JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears",
+      "link": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
+      "summary": "Several of JPMorgan's bitcoin positioning and flow indicators have moved into \"extreme bearish territory\" amid concerns over the threat quantum computing could pose to Bitcoin.",
+      "time": "2026-12-17T20:22:00Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "a2bfbe9fae636991"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+      "link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
+      "summary": "The Brazilian exchange has cleared Bitcoin, Ethereum, and USDT to leave the platform, with 188 of 220 currencies unrestricted.",
+      "time": "2026-12-17T20:05:41Z",
+      "coins": [
+        "BTC",
+        "ETH"
+      ],
+      "hot": [
+        "hack"
+      ],
+      "id": "4ff29bfe564f990e"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+      "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.",
+      "time": "2026-12-17T20:05:06Z",
+      "coins": [
+        "ETH",
+        "SOL"
+      ],
+      "hot": [],
+      "id": "3b7c24e26d2c858c"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Russia, Brazil move to close gaps in crypto regulation",
+      "link": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Russian lawmakers approved a stablecoin tax exemption, while Brazil’s Senate passed a bill to shield customers’ crypto assets from corporate creditors.",
+      "time": "2026-12-17T18:45:33Z",
+      "coins": [],
+      "hot": [
+        "approved"
+      ],
+      "id": "f9efb070d84e1a7e"
+    },
+    {
+      "source": "The Block",
+      "title": "Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla",
+      "link": "https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969",
+      "summary": "Ondo Perps is using Chainlink Data Streams to price 16 perpetual markets on U.S. stocks and ETFs with 24/5 coverage.",
+      "time": "2026-12-17T18:05:02Z",
+      "coins": [],
+      "hot": [
+        "etf"
+      ],
+      "id": "4aac5b37b4cabb7e"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
+      "link": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
+      "summary": "Bitcoin just posted its best day in weeks. Crypto traders are still too scared to notice, and the trend indicators say they might have a point.",
+      "time": "2026-12-17T18:01:58Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "1f0af53859252867"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+      "link": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.",
+      "time": "2026-12-17T17:35:38Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [
+        "etf"
+      ],
+      "id": "77700f0b0c467916"
+    },
+    {
+      "source": "The Block",
+      "title": "Bitcoin Fell 32%. Tokenized Assets Grew 65%",
+      "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688",
+      "summary": "The SEC Sets a Two-Year Course for Tokenized Markets The SEC’s top markets official laid out a two-year plan for tokenized securities last week. Jamie Selway, director of the Division of Trading and Markets, told a Dec 9 policy summit that his agenda centers on two parts of the market. He advocated ",
+      "time": "2026-12-17T17:00:00Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [
+        "sec"
+      ],
+      "id": "517aaad79e5fc442"
+    },
     {
       "source": "The Block",
       "title": "Ethereum earns top score in S&P Global blockchain risk report, Base ranks last",
@@ -124,56 +228,6 @@
       ],
       "hot": [],
       "id": "51283ddd750b1c82"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
-      "link": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
-      "time": "2026-12-17T08:17:35Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "b7d96543eeb3b0b7"
-    },
-    {
-      "source": "The Block",
-      "title": "Solana’s Anatoly Yakovenko says Q1 target for post-quantum finality ‘pretty easy’",
-      "link": "https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887",
-      "summary": "However, achieving post-quantum chain liveness on Solana would take longer, as it requires a full upgrade of the underlying cryptography.",
-      "time": "2026-12-17T07:16:27Z",
-      "coins": [
-        "SOL"
-      ],
-      "hot": [
-        "upgrade"
-      ],
-      "id": "a4f9e22bb4ff6771"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
-      "link": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Drake also revealed that a team of seven Ethereum Foundation experts had discovered a “much more devastating attack” on elliptic curve cryptography that it has yet to disclose publicly.",
-      "time": "2026-12-17T05:14:29Z",
-      "coins": [
-        "ETH"
-      ],
-      "hot": [],
-      "id": "02cb649976a9a8c4"
-    },
-    {
-      "source": "The Block",
-      "title": "Nebraska sues Crypto.com and Underdog prediction markets over sports contracts",
-      "link": "https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872",
-      "summary": "Nebraska sued OG.com, operated by Crypto.com, and Underdog, seeking injunctions to stop what the state calls illegal online sports betting.",
-      "time": "2026-12-17T05:09:21Z",
-      "coins": [],
-      "hot": [
-        "sued"
-      ],
-      "id": "18148638c03e3380"
     }
   ],
   "movers": [],

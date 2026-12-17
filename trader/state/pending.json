@@ -1,3 +1,38 @@
 {
-  "orders": []
+  "orders": [
+    {
+      "symbol": "PEPEUSDT",
+      "side": "long",
+      "trigger": 3.931e-06,
+      "plan": {
+        "side": "long",
+        "entry": 3.931e-06,
+        "stop": 3.8822e-06,
+        "target": 4.0286e-06,
+        "risk_pct": 1.241,
+        "reward_pct": 2.483,
+        "reward_risk": 2.0,
+        "reward_risk_after_fees": 1.91,
+        "breakeven_winrate_pct": 34.4,
+        "fee_pct_per_side": 0.02,
+        "atr": 3.252947765611615e-08,
+        "leverage": 3.0,
+        "liquidation_est": 2.640321666666667e-06,
+        "liq_distance_pct": 32.83,
+        "stop_to_liq_ratio": 26.45,
+        "symbol": "PEPEUSDT",
+        "exchange": "mexc",
+        "market": "futures",
+        "interval": "15m",
+        "stop_rule": "atr:1.5",
+        "target_rule": "r:2",
+        "created": "2026-12-17T20:52:40Z",
+        "warnings": []
+      },
+      "verdict": "SLIGHT EDGE",
+      "win_pct": 35.6,
+      "created": "2026-12-17T20:52:41Z",
+      "expires_ms": 1797555149050
+    }
+  ]
 }
