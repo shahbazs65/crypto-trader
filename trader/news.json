@@ -1,15 +1,130 @@
 {
-  "created": "2026-12-17T10:32:03Z",
+  "created": "2026-12-17T16:55:44Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "ENA",
-    "TAO",
+    "MUU",
+    "KORU",
     "DRAM",
-    "WLD"
+    "EWY"
   ],
   "items": [
+    {
+      "source": "The Block",
+      "title": "Ethereum earns top score in S&P Global blockchain risk report, Base ranks last",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
+      "summary": "S&amp;P Global gave Ethereum its strongest blockchain risk rating, ahead of Solana, Arbitrum and Base.",
+      "time": "2026-12-17T16:28:17Z",
+      "coins": [
+        "ETH",
+        "SOL"
+      ],
+      "hot": [],
+      "id": "e5b7c994bd199568"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
+      "link": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+      "summary": "Justin Drake said Binance was moving into “bunker mode” and urged Tornado Cash users to withdraw within days as AI accelerates research into breaking the cryptography that protects crypto wallets.",
+      "time": "2026-12-17T16:26:58Z",
+      "coins": [
+        "BTC",
+        "ETH"
+      ],
+      "hot": [],
+      "id": "d4b3cc583055a309"
+    },
+    {
+      "source": "The Block",
+      "title": "Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million",
+      "link": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
+      "summary": "Bitcoin rose 6.3% over the past 24 hours to climb back above $45,500, with at least $500 million in crypto derivative liquidations.",
+      "time": "2026-12-17T16:20:22Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [
+        "liquidation"
+      ],
+      "id": "3eb60bbfaec1e068"
+    },
+    {
+      "source": "The Block",
+      "title": "CleanSpark sells 7,442 BTC and secures 585 MW in Texas from ERCOT",
+      "link": "https://www.theblock.co/news/business/2026-12-17-cleanspark-ercot-585-mw-sells-7442-btc-455953",
+      "summary": "CleanSpark has sold about 7,442 BTC for $372M and received final ERCOT classifications for 585 MW across its Sealy and Brazoria campuses.",
+      "time": "2026-12-17T16:01:35Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "d16138edb5839383"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
+      "link": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
+      "summary": "Yet Bitcoin is up 4% overnight despite new cryptography findings and continued outflows. Is it finally time for the Santa Rally?",
+      "time": "2026-12-17T15:27:34Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "3807ad6c48f532dd"
+    },
+    {
+      "source": "The Block",
+      "title": "Ethereum Foundation researchers found a ‘much more devastating’ attack on elliptic curve cryptography, Justin Drake says",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926",
+      "summary": "Justin Drake said seven Ethereum Foundation researchers had identified a \"much more devastating attack\" on elliptic curve cryptography.",
+      "time": "2026-12-17T13:31:40Z",
+      "coins": [
+        "ETH"
+      ],
+      "hot": [],
+      "id": "204799bf70ab8fe6"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "time": "2026-12-17T13:20:38Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "043a2bf5f6f78168"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+      "link": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027.",
+      "time": "2026-12-17T13:13:17Z",
+      "coins": [
+        "BTC",
+        "ETH"
+      ],
+      "hot": [
+        "etf"
+      ],
+      "id": "e86a9f2c6ef0008c"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
+      "link": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions.",
+      "time": "2026-12-17T11:39:11Z",
+      "coins": [
+        "SOL"
+      ],
+      "hot": [],
+      "id": "51283ddd750b1c82"
+    },
     {
       "source": "Cointelegraph",
       "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
@@ -38,18 +153,6 @@
     },
     {
       "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "time": "2026-12-17T06:00:00Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "043a2bf5f6f78168"
-    },
-    {
-      "source": "Cointelegraph",
       "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
       "link": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "summary": "Drake also revealed that a team of seven Ethereum Foundation experts had discovered a “much more devastating attack” on elliptic curve cryptography that it has yet to disclose publicly.",
@@ -71,57 +174,9 @@
         "sued"
       ],
       "id": "18148638c03e3380"
-    },
-    {
-      "source": "The Block",
-      "title": "BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
-      "summary": "In today's newsletter, bitcoin's quantum-exposed supply falls by 919,000 BTC, per CryptoQuant; AI research claims a theoretical but impractical way to break Bitcoin's cryptography; and more.",
-      "time": "2026-12-17T04:35:00Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "b9b961aadfef660f"
     }
   ],
-  "movers": [
-    {
-      "symbol": "BTCUSDT",
-      "change_pct": 6.47,
-      "last": 45598.0
-    },
-    {
-      "symbol": "ETHUSDT",
-      "change_pct": 8.27,
-      "last": 1423.19
-    },
-    {
-      "symbol": "SOLUSDT",
-      "change_pct": 6.63,
-      "last": 57.21
-    },
-    {
-      "symbol": "ENAUSDT",
-      "change_pct": 12.92,
-      "last": 0.11106
-    },
-    {
-      "symbol": "TAOUSDT",
-      "change_pct": 9.29,
-      "last": 161.13
-    },
-    {
-      "symbol": "DRAMUSDT",
-      "change_pct": 5.54,
-      "last": 42.42
-    },
-    {
-      "symbol": "WLDUSDT",
-      "change_pct": 12.81,
-      "last": 0.2087
-    }
-  ],
+  "movers": [],
   "errors": [
     "CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests)"
   ]

@@ -150,26 +150,21 @@
       "qty": 640.0,
       "price": 0.11106,
       "mode": "paper"
-    }
-  ],
-  "positions": [
+    },
     {
-      "id": "ENAUSDT-14",
+      "time": "2026-12-17T16:55:31Z",
+      "day": "2026-12-17",
+      "kind": "closed",
       "symbol": "ENAUSDT",
-      "exchange": "mexc",
-      "market": "futures",
       "side": "long",
       "qty": 640.0,
       "entry": 0.11106,
-      "stop": 0.10956,
-      "target": 0.11405,
-      "leverage": 3.0,
-      "fee_pct": 0.02,
+      "price": 0.11405,
+      "pnl_usdt": 1.8848,
       "mode": "paper",
-      "opened": "2026-12-17T10:32:02Z",
-      "opened_ms": 1797503522979,
-      "fp": "mexc|futures|ENAUSDT|BUY|LIMIT|640.0|0.11106|0.10956|0.11405|3.0",
-      "auto": true
+      "reason": "target",
+      "id": "ENAUSDT-14"
     }
-  ]
+  ],
+  "positions": []
 }
