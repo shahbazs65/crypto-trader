@@ -103,6 +103,20 @@
       "qty": 0.72,
       "price": 124.86,
       "mode": "paper"
+    },
+    {
+      "time": "2026-12-17T03:31:13Z",
+      "day": "2026-12-17",
+      "kind": "closed",
+      "symbol": "NVIDIAUSDT",
+      "side": "short",
+      "qty": 0.72,
+      "entry": 124.86,
+      "price": 126.0,
+      "pnl_usdt": -0.8569,
+      "mode": "paper",
+      "reason": "stop",
+      "id": "NVIDIAUSDT-10"
     }
   ],
   "positions": [
@@ -122,24 +136,6 @@
       "opened": "2026-12-16T17:37:02Z",
       "opened_ms": 1797442622419,
       "fp": "mexc|futures|STRKUSDT|SELL|LIMIT|1397.0|0.03881|0.03951|0.03741|3.0",
-      "auto": true
-    },
-    {
-      "id": "NVIDIAUSDT-10",
-      "symbol": "NVIDIAUSDT",
-      "exchange": "mexc",
-      "market": "futures",
-      "side": "short",
-      "qty": 0.72,
-      "entry": 124.86,
-      "stop": 126.0,
-      "target": 122.58,
-      "leverage": 3.0,
-      "fee_pct": 0.02,
-      "mode": "paper",
-      "opened": "2026-12-16T23:34:29Z",
-      "opened_ms": 1797464069192,
-      "fp": "mexc|futures|NVIDIAUSDT|SELL|LIMIT|0.72|124.86|126.0|122.58|3.0",
       "auto": true
     }
   ]
