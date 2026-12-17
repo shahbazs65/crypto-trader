@@ -1,20 +1,47 @@
 {
-  "created": "2026-12-17T03:31:27Z",
+  "created": "2026-12-17T10:32:03Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "LIT",
-    "TESLA",
-    "DOGE"
+    "ENA",
+    "TAO",
+    "DRAM",
+    "WLD"
   ],
   "items": [
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+      "link": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Bitcoin rose alongside technology stocks, but the Crypto Fear & Greed Index remained in “extreme fear” ahead of the ECB’s rate decision.",
+      "time": "2026-12-17T08:17:35Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "b7d96543eeb3b0b7"
+    },
+    {
+      "source": "The Block",
+      "title": "Solana’s Anatoly Yakovenko says Q1 target for post-quantum finality ‘pretty easy’",
+      "link": "https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887",
+      "summary": "However, achieving post-quantum chain liveness on Solana would take longer, as it requires a full upgrade of the underlying cryptography.",
+      "time": "2026-12-17T07:16:27Z",
+      "coins": [
+        "SOL"
+      ],
+      "hot": [
+        "upgrade"
+      ],
+      "id": "a4f9e22bb4ff6771"
+    },
     {
       "source": "Cointelegraph",
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "time": "2026-12-16T22:18:37Z",
+      "time": "2026-12-17T06:00:00Z",
       "coins": [
         "BTC"
       ],
@@ -23,116 +50,76 @@
     },
     {
       "source": "Cointelegraph",
-      "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
-      "link": "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Bitcoin miners have secured about $150 billion in AI-related contracts, but growing competition could reshape the economics of those deals.",
-      "time": "2026-12-16T21:44:46Z",
+      "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
+      "link": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Drake also revealed that a team of seven Ethereum Foundation experts had discovered a “much more devastating attack” on elliptic curve cryptography that it has yet to disclose publicly.",
+      "time": "2026-12-17T05:14:29Z",
       "coins": [
-        "BTC"
+        "ETH"
       ],
       "hot": [],
-      "id": "d86f1d9e49885e6a"
-    },
-    {
-      "source": "Decrypt",
-      "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
-      "link": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
-      "summary": "A Tsinghua researcher says GPT-6.3 Astra found a new way to attack the mathematics behind Bitcoin's signatures without quantum computers. The method is still slower than existing attacks on Bitcoin.",
-      "time": "2026-12-16T20:36:03Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "70249fbb304e72e7"
-    },
-    {
-      "source": "Decrypt",
-      "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
-      "link": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
-      "summary": "The ARK Innovation ETF added about $16.2 million of Coinbase and Circle on Tuesday, funded by trimming Nvidia, as both crypto-linked stocks hit fresh one-year lows.",
-      "time": "2026-12-16T19:17:12Z",
-      "coins": [],
-      "hot": [
-        "etf"
-      ],
-      "id": "076194341ebbe43a"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
-      "link": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "The proposed unsecured notes would fund margin lending and general corporate purposes as Gemini’s shares have fallen nearly 90% this year.",
-      "time": "2026-12-16T18:54:11Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "2a3d316b0f9f3a79"
-    },
-    {
-      "source": "Decrypt",
-      "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
-      "link": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
-      "summary": "The Justice Department's emergency communications system reportedly fell victim to a growing wave of AI-assisted cyberattacks that has already compromised government and corporate servers across dozens of countries.",
-      "time": "2026-12-16T18:19:29Z",
-      "coins": [],
-      "hot": [
-        "exploit",
-        "hack"
-      ],
-      "id": "c2a49da9fa7c0c3f"
+      "id": "02cb649976a9a8c4"
     },
     {
       "source": "The Block",
-      "title": "Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant",
-      "link": "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839",
-      "summary": "Most of the drop came from Binance and Upbit, which moved over 700,000 BTC to addresses with hidden public keys, CryptoQuant said.",
-      "time": "2026-12-16T18:12:13Z",
+      "title": "Nebraska sues Crypto.com and Underdog prediction markets over sports contracts",
+      "link": "https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872",
+      "summary": "Nebraska sued OG.com, operated by Crypto.com, and Underdog, seeking injunctions to stop what the state calls illegal online sports betting.",
+      "time": "2026-12-17T05:09:21Z",
+      "coins": [],
+      "hot": [
+        "sued"
+      ],
+      "id": "18148638c03e3380"
+    },
+    {
+      "source": "The Block",
+      "title": "BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
+      "summary": "In today's newsletter, bitcoin's quantum-exposed supply falls by 919,000 BTC, per CryptoQuant; AI research claims a theoretical but impractical way to break Bitcoin's cryptography; and more.",
+      "time": "2026-12-17T04:35:00Z",
       "coins": [
         "BTC"
       ],
       "hot": [],
-      "id": "4a515f96ba1d5854"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
-      "link": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Investors are bracing for potential interest rate hikes in the UK and Japan this week, alongside renewed US-China trade tensions heading into 2027.",
-      "time": "2026-12-16T16:24:15Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [
-        "etf"
-      ],
-      "id": "1c58a9df9c609394"
-    },
-    {
-      "source": "Decrypt",
-      "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-      "link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
-      "summary": "Bitcoin is back near its December lows as ETF withdrawals mount and traders brace for rate hikes. A break below support could put $40,000 within reach before the year ends.",
-      "time": "2026-12-16T16:18:09Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [
-        "etf"
-      ],
-      "id": "339c95f7225fffa5"
+      "id": "b9b961aadfef660f"
     }
   ],
   "movers": [
     {
-      "symbol": "ETHUSDT",
-      "change_pct": 6.12,
-      "last": 1395.02
+      "symbol": "BTCUSDT",
+      "change_pct": 6.47,
+      "last": 45598.0
     },
     {
-      "symbol": "LITUSDT",
-      "change_pct": 18.67,
-      "last": 2.4825
+      "symbol": "ETHUSDT",
+      "change_pct": 8.27,
+      "last": 1423.19
+    },
+    {
+      "symbol": "SOLUSDT",
+      "change_pct": 6.63,
+      "last": 57.21
+    },
+    {
+      "symbol": "ENAUSDT",
+      "change_pct": 12.92,
+      "last": 0.11106
+    },
+    {
+      "symbol": "TAOUSDT",
+      "change_pct": 9.29,
+      "last": 161.13
+    },
+    {
+      "symbol": "DRAMUSDT",
+      "change_pct": 5.54,
+      "last": 42.42
+    },
+    {
+      "symbol": "WLDUSDT",
+      "change_pct": 12.81,
+      "last": 0.2087
     }
   ],
   "errors": [

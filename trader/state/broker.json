@@ -117,25 +117,58 @@
       "mode": "paper",
       "reason": "stop",
       "id": "NVIDIAUSDT-10"
+    },
+    {
+      "time": "2026-12-17T10:31:51Z",
+      "day": "2026-12-17",
+      "kind": "closed",
+      "symbol": "STRKUSDT",
+      "side": "short",
+      "qty": 1397.0,
+      "entry": 0.03878,
+      "price": 0.03951,
+      "pnl_usdt": -1.0417,
+      "mode": "paper",
+      "reason": "stop",
+      "id": "STRKUSDT-8"
+    },
+    {
+      "time": "2026-12-17T10:32:02Z",
+      "day": "2026-12-17",
+      "kind": "approved",
+      "fp": "mexc|futures|ENAUSDT|BUY|LIMIT|640.0|0.11106|0.10956|0.11405|3.0",
+      "symbol": "ENAUSDT",
+      "reply": "AUTO PAPER (no real money)"
+    },
+    {
+      "time": "2026-12-17T10:32:02Z",
+      "day": "2026-12-17",
+      "kind": "opened",
+      "fp": "mexc|futures|ENAUSDT|BUY|LIMIT|640.0|0.11106|0.10956|0.11405|3.0",
+      "symbol": "ENAUSDT",
+      "side": "long",
+      "qty": 640.0,
+      "price": 0.11106,
+      "mode": "paper"
     }
   ],
   "positions": [
     {
-      "id": "STRKUSDT-8",
-      "symbol": "STRKUSDT",
+      "id": "ENAUSDT-14",
+      "symbol": "ENAUSDT",
       "exchange": "mexc",
       "market": "futures",
-      "side": "short",
-      "qty": 1397.0,
-      "entry": 0.03878,
-      "stop": 0.03951,
-      "target": 0.03741,
+      "side": "long",
+      "qty": 640.0,
+      "entry": 0.11106,
+      "stop": 0.10956,
+      "target": 0.11405,
       "leverage": 3.0,
       "fee_pct": 0.02,
       "mode": "paper",
-      "opened": "2026-12-16T17:37:02Z",
-      "opened_ms": 1797442622419,
-      "fp": "mexc|futures|STRKUSDT|SELL|LIMIT|1397.0|0.03881|0.03951|0.03741|3.0",
+      "opened": "2026-12-17T10:32:02Z",
+      "opened_ms": 1797503522979,
+      "fp": "mexc|futures|ENAUSDT|BUY|LIMIT|640.0|0.11106|0.10956|0.11405|3.0",
       "auto": true
     }
   ]

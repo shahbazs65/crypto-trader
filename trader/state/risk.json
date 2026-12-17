@@ -1,29 +1,11 @@
 {
   "verdicts": [
     {
-      "day": "2026-12-16",
-      "time": "2026-12-16T06:42:38Z",
-      "fingerprint": "mexc|futures|NEARUSDT|SELL|LIMIT|38.0|2.281|2.306|2.231|3.0",
+      "day": "2026-12-17",
+      "time": "2026-12-17T10:32:02Z",
+      "fingerprint": "mexc|futures|ENAUSDT|BUY|LIMIT|640.0|0.11106|0.10956|0.11405|3.0",
       "verdict": "PASS",
-      "symbol": "NEARUSDT",
-      "fails": [],
-      "source": "autopilot"
-    },
-    {
-      "day": "2026-12-16",
-      "time": "2026-12-16T17:37:02Z",
-      "fingerprint": "mexc|futures|STRKUSDT|SELL|LIMIT|1397.0|0.03881|0.03951|0.03741|3.0",
-      "verdict": "PASS",
-      "symbol": "STRKUSDT",
-      "fails": [],
-      "source": "autopilot"
-    },
-    {
-      "day": "2026-12-16",
-      "time": "2026-12-16T23:34:28Z",
-      "fingerprint": "mexc|futures|NVIDIAUSDT|SELL|LIMIT|0.72|124.86|126.0|122.58|3.0",
-      "verdict": "PASS",
-      "symbol": "NVIDIAUSDT",
+      "symbol": "ENAUSDT",
       "fails": [],
       "source": "autopilot"
     }
