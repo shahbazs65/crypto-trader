@@ -1,15 +1,51 @@
 {
-  "created": "2026-12-18T20:44:05Z",
+  "created": "2026-12-18T23:55:23Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "MUU",
-    "BTW",
-    "SNXX",
-    "WLD"
+    "ANTHROPIC",
+    "UNI",
+    "PEPE",
+    "BTW"
   ],
   "items": [
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "time": "2026-12-18T21:58:56Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "043a2bf5f6f78168"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
+      "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallets.",
+      "time": "2026-12-18T21:31:21Z",
+      "coins": [],
+      "hot": [
+        "upgrade"
+      ],
+      "id": "1aa78b8ed8906818"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+      "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
+      "time": "2026-12-18T21:09:22Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "1e475403ede579a3"
+    },
     {
       "source": "Decrypt",
       "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
@@ -61,18 +97,6 @@
       "id": "22887545355e223e"
     },
     {
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "time": "2026-12-18T14:43:56Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "043a2bf5f6f78168"
-    },
-    {
       "source": "The Block",
       "title": "Standard Chartered sticks with bullish Arbitrum outlook despite crypto selloff",
       "link": "https://www.theblock.co/news/markets/2026-12-18-standard-chartered-sticks-with-bullish-arbitrum-outlook-despite-crypto-selloff-456108",
@@ -83,6 +107,18 @@
       ],
       "hot": [],
       "id": "7afde620551d0ec5"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
+      "link": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
+      "summary": "The AI discoveries are branching into biology, but this round won’t be taking scientists’ jobs—in fact the opposite.",
+      "time": "2026-12-18T13:07:43Z",
+      "coins": [
+        "ANTHROPIC"
+      ],
+      "hot": [],
+      "id": "719e087891e268cf"
     },
     {
       "source": "Decrypt",
@@ -109,61 +145,23 @@
         "liquidation"
       ],
       "id": "2213cd53362c9fb9"
-    },
-    {
-      "source": "Decrypt",
-      "title": "Bitcoin Developers Drop 'Tripwire' in Revised Quantum-Era Upgrade Plan Dubbed 'Waystone'",
-      "link": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
-      "summary": "Pieter Wuille said the revised proposal prioritizes easy adoption of stronger cryptography, after pushback on plans to disable it in future.",
-      "time": "2026-12-18T11:40:30Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [
-        "upgrade"
-      ],
-      "id": "4cf266a36a417c3a"
-    },
-    {
-      "source": "The Block",
-      "title": "Four dormant Bitcoin addresses move nearly $92 million in BTC for the first time in over a decade",
-      "link": "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093",
-      "summary": "Four dormant Bitcoin addresses moved nearly $92 million worth of BTC originally received in 2011 and 2016.",
-      "time": "2026-12-18T10:42:08Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "46b4e0862c4e38ba"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
-      "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks.",
-      "time": "2026-12-18T09:54:19Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "686ff019cb487e36"
     }
   ],
   "movers": [
     {
-      "symbol": "MUUUSDT",
-      "change_pct": 8.0,
-      "last": 15.12
+      "symbol": "ANTHROPICUSDT",
+      "change_pct": 7.51,
+      "last": 153.28
     },
     {
-      "symbol": "SNXXUSDT",
-      "change_pct": 7.9,
-      "last": 16.11
+      "symbol": "UNIUSDT",
+      "change_pct": 5.33,
+      "last": 4.362
     },
     {
-      "symbol": "WLDUSDT",
-      "change_pct": 5.59,
-      "last": 0.234
+      "symbol": "BTWUSDT",
+      "change_pct": 5.23,
+      "last": 3.6253
     }
   ],
   "errors": [

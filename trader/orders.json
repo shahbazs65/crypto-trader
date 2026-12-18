@@ -1,34 +1,36 @@
 {
-  "created": "2026-12-17T10:32:02Z",
+  "created": "2026-12-18T23:55:22Z",
   "source": "autopilot",
   "orders": [
     {
       "exchange": "mexc",
       "market": "futures",
-      "symbol": "ENAUSDT",
+      "symbol": "PEPEUSDT",
       "side": "BUY",
       "position": "long",
       "type": "LIMIT",
-      "qty": 640.0,
-      "price": 0.11106,
-      "entry_ref": 0.11106,
-      "stop_loss": 0.10956,
-      "take_profit": 0.11405,
+      "qty": 20000000.0,
+      "price": 3.9569e-06,
+      "entry_ref": 3.9569e-06,
+      "stop_loss": 3.9167e-06,
+      "take_profit": 4.0372e-06,
       "leverage": 3.0,
       "margin_mode": "isolated",
-      "notional_usdt": 71.08,
-      "margin_usdt": 23.69,
-      "max_loss_usdt": 0.99,
-      "max_loss_pct_of_account": 0.99,
-      "reward_usdt": 1.89,
-      "reward_risk_after_fees": 1.91,
-      "liquidation_est": 0.07459530000000002,
+      "notional_usdt": 79.14,
+      "margin_usdt": 26.38,
+      "max_loss_usdt": 0.84,
+      "max_loss_pct_of_account": 0.84,
+      "reward_usdt": 1.57,
+      "reward_risk_after_fees": 1.89,
+      "liquidation_est": 2.657717833333334e-06,
       "fee_pct_per_side": 0.02,
       "account_usdt": 100.0,
-      "notes": [],
-      "created": "2026-12-17T10:32:02Z",
-      "contracts": 64,
-      "contract_size": 10.0
+      "notes": [
+        "size capped so margin stays under 30% of the account ($30.00)"
+      ],
+      "created": "2026-12-18T23:55:13Z",
+      "contracts": 2,
+      "contract_size": 10000000.0
     }
   ]
 }

@@ -1,3 +1,38 @@
 {
-  "orders": []
+  "orders": [
+    {
+      "symbol": "ANTHROPICUSDT",
+      "side": "long",
+      "trigger": 155.2,
+      "plan": {
+        "side": "long",
+        "entry": 155.2,
+        "stop": 152.72,
+        "target": 160.17,
+        "risk_pct": 1.6,
+        "reward_pct": 3.199,
+        "reward_risk": 2.0,
+        "reward_risk_after_fees": 1.93,
+        "breakeven_winrate_pct": 34.2,
+        "fee_pct_per_side": 0.02,
+        "atr": 1.6550535490656697,
+        "leverage": 3.0,
+        "liquidation_est": 104.24266666666666,
+        "liq_distance_pct": 32.83,
+        "stop_to_liq_ratio": 20.53,
+        "symbol": "ANTHROPICUSDT",
+        "exchange": "mexc",
+        "market": "futures",
+        "interval": "15m",
+        "stop_rule": "atr:1.5",
+        "target_rule": "r:2",
+        "created": "2026-12-18T23:55:21Z",
+        "warnings": []
+      },
+      "verdict": "EDGE",
+      "win_pct": 36.1,
+      "created": "2026-12-18T23:55:22Z",
+      "expires_ms": 1797652503026
+    }
+  ]
 }
