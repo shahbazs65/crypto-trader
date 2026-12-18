@@ -1,15 +1,64 @@
 {
-  "created": "2026-12-17T20:52:41Z",
+  "created": "2026-12-18T00:00:12Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "PEPE",
-    "TAO",
-    "ANTHROPIC",
-    "QNT"
+    "DOGE",
+    "AVAX",
+    "AAVE"
   ],
   "items": [
+    {
+      "source": "Decrypt",
+      "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
+      "link": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach",
+      "summary": "Ledger says a breach at its product reviews provider may have exposed which hardware wallet customers bought and when, giving scammers a convincing way to impersonate the company’s support staff.",
+      "time": "2026-12-17T22:59:41Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "0eef05ff37579c99"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+      "link": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
+      "summary": "Prosecutors say the Cash App maker willfully gutted its anti-money-laundering controls, letting fraud, trafficking proceeds and illicit Bitcoin flows move through the app for years.",
+      "time": "2026-12-17T22:41:13Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "e662493a4196cdf3"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "time": "2026-12-17T21:59:21Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "043a2bf5f6f78168"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+      "link": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades.",
+      "time": "2026-12-17T21:44:08Z",
+      "coins": [
+        "ETH"
+      ],
+      "hot": [
+        "upgrade"
+      ],
+      "id": "af77b1259622f7bf"
+    },
     {
       "source": "The Block",
       "title": "JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears",
@@ -180,6 +229,18 @@
     },
     {
       "source": "The Block",
+      "title": "Avalanche unveils Quill to bring post-quantum security to multisig wallets",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-17-avalanche-unveils-quill-bring-post-quantum-security-multisig-wallets-455835",
+      "summary": "Avalanche's Quill enable existing smart contract wallets to use quantum-resistant signatures.",
+      "time": "2026-12-17T14:00:00Z",
+      "coins": [
+        "AVAX"
+      ],
+      "hot": [],
+      "id": "94facd5c596aa657"
+    },
+    {
+      "source": "The Block",
       "title": "Ethereum Foundation researchers found a ‘much more devastating’ attack on elliptic curve cryptography, Justin Drake says",
       "link": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926",
       "summary": "Justin Drake said seven Ethereum Foundation researchers had identified a \"much more devastating attack\" on elliptic curve cryptography.",
@@ -189,18 +250,6 @@
       ],
       "hot": [],
       "id": "204799bf70ab8fe6"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "time": "2026-12-17T13:20:38Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "043a2bf5f6f78168"
     },
     {
       "source": "Cointelegraph",
@@ -216,18 +265,6 @@
         "etf"
       ],
       "id": "e86a9f2c6ef0008c"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
-      "link": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "The proposal would let validators use quantum-resistant signatures to prove block finality without changing how users sign transactions.",
-      "time": "2026-12-17T11:39:11Z",
-      "coins": [
-        "SOL"
-      ],
-      "hot": [],
-      "id": "51283ddd750b1c82"
     }
   ],
   "movers": [],
