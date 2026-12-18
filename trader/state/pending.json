@@ -1,38 +1,3 @@
 {
-  "orders": [
-    {
-      "symbol": "MUUUSDT",
-      "side": "long",
-      "trigger": 15.67,
-      "plan": {
-        "side": "long",
-        "entry": 15.67,
-        "stop": 15.43,
-        "target": 16.16,
-        "risk_pct": 1.549,
-        "reward_pct": 3.098,
-        "reward_risk": 2.0,
-        "reward_risk_after_fees": 1.92,
-        "breakeven_winrate_pct": 34.2,
-        "fee_pct_per_side": 0.02,
-        "atr": 0.16183767031713667,
-        "leverage": 3.0,
-        "liquidation_est": 10.525016666666668,
-        "liq_distance_pct": 32.83,
-        "stop_to_liq_ratio": 21.19,
-        "symbol": "MUUUSDT",
-        "exchange": "mexc",
-        "market": "futures",
-        "interval": "15m",
-        "stop_rule": "atr:1.5",
-        "target_rule": "r:2",
-        "created": "2026-12-18T10:42:42Z",
-        "warnings": []
-      },
-      "verdict": "SLIGHT EDGE",
-      "win_pct": 40.6,
-      "created": "2026-12-18T10:42:50Z",
-      "expires_ms": 1797604951150
-    }
-  ]
+  "orders": []
 }
