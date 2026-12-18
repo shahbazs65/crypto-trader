@@ -1,14 +1,28 @@
 {
-  "created": "2026-12-18T00:00:12Z",
+  "created": "2026-12-18T04:27:55Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "DOGE",
-    "AVAX",
-    "AAVE"
+    "MUU",
+    "WLD",
+    "BNB"
   ],
   "items": [
+    {
+      "source": "Cointelegraph",
+      "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+      "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Prosecutors said Block failed to adequately address the money laundering risks associated with Bitcoin transactions despite knowing criminals were exploiting the platform.",
+      "time": "2026-12-18T00:18:02Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [
+        "exploit"
+      ],
+      "id": "d1a0e4b346e51544"
+    },
     {
       "source": "Decrypt",
       "title": "Ledger Customer Data Exposed Again, This Time Through Bitcoin Wallet Maker’s Reviews Vendor",
@@ -175,99 +189,15 @@
       ],
       "hot": [],
       "id": "e5b7c994bd199568"
-    },
-    {
-      "source": "Decrypt",
-      "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
-      "link": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
-      "summary": "Justin Drake said Binance was moving into “bunker mode” and urged Tornado Cash users to withdraw within days as AI accelerates research into breaking the cryptography that protects crypto wallets.",
-      "time": "2026-12-17T16:26:58Z",
-      "coins": [
-        "BTC",
-        "ETH"
-      ],
-      "hot": [],
-      "id": "d4b3cc583055a309"
-    },
-    {
-      "source": "The Block",
-      "title": "Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million",
-      "link": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
-      "summary": "Bitcoin rose 6.3% over the past 24 hours to climb back above $45,500, with at least $500 million in crypto derivative liquidations.",
-      "time": "2026-12-17T16:20:22Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [
-        "liquidation"
-      ],
-      "id": "3eb60bbfaec1e068"
-    },
-    {
-      "source": "The Block",
-      "title": "CleanSpark sells 7,442 BTC and secures 585 MW in Texas from ERCOT",
-      "link": "https://www.theblock.co/news/business/2026-12-17-cleanspark-ercot-585-mw-sells-7442-btc-455953",
-      "summary": "CleanSpark has sold about 7,442 BTC for $372M and received final ERCOT classifications for 585 MW across its Sealy and Brazoria campuses.",
-      "time": "2026-12-17T16:01:35Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "d16138edb5839383"
-    },
-    {
-      "source": "Decrypt",
-      "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
-      "link": "https://decrypt.co/385273/morning-minute-ai-bitcoin-cryptography",
-      "summary": "Yet Bitcoin is up 4% overnight despite new cryptography findings and continued outflows. Is it finally time for the Santa Rally?",
-      "time": "2026-12-17T15:27:34Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "3807ad6c48f532dd"
-    },
-    {
-      "source": "The Block",
-      "title": "Avalanche unveils Quill to bring post-quantum security to multisig wallets",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-17-avalanche-unveils-quill-bring-post-quantum-security-multisig-wallets-455835",
-      "summary": "Avalanche's Quill enable existing smart contract wallets to use quantum-resistant signatures.",
-      "time": "2026-12-17T14:00:00Z",
-      "coins": [
-        "AVAX"
-      ],
-      "hot": [],
-      "id": "94facd5c596aa657"
-    },
-    {
-      "source": "The Block",
-      "title": "Ethereum Foundation researchers found a ‘much more devastating’ attack on elliptic curve cryptography, Justin Drake says",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926",
-      "summary": "Justin Drake said seven Ethereum Foundation researchers had identified a \"much more devastating attack\" on elliptic curve cryptography.",
-      "time": "2026-12-17T13:31:40Z",
-      "coins": [
-        "ETH"
-      ],
-      "hot": [],
-      "id": "204799bf70ab8fe6"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
-      "link": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Bitcoin and Ether ETFs suffered heavy withdrawals in 2026 as demand for newer crypto funds persisted, though further product closures are expected in 2027.",
-      "time": "2026-12-17T13:13:17Z",
-      "coins": [
-        "BTC",
-        "ETH"
-      ],
-      "hot": [
-        "etf"
-      ],
-      "id": "e86a9f2c6ef0008c"
     }
   ],
-  "movers": [],
+  "movers": [
+    {
+      "symbol": "MUUUSDT",
+      "change_pct": -6.94,
+      "last": 15.14
+    }
+  ],
   "errors": [
     "CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests)"
   ]

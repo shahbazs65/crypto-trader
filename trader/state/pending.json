@@ -1,38 +1,38 @@
 {
   "orders": [
     {
-      "symbol": "PEPEUSDT",
+      "symbol": "MUUUSDT",
       "side": "long",
-      "trigger": 3.931e-06,
+      "trigger": 15.22,
       "plan": {
         "side": "long",
-        "entry": 3.931e-06,
-        "stop": 3.8822e-06,
-        "target": 4.0286e-06,
-        "risk_pct": 1.241,
-        "reward_pct": 2.483,
+        "entry": 15.22,
+        "stop": 14.9,
+        "target": 15.85,
+        "risk_pct": 2.072,
+        "reward_pct": 4.145,
         "reward_risk": 2.0,
-        "reward_risk_after_fees": 1.91,
-        "breakeven_winrate_pct": 34.4,
+        "reward_risk_after_fees": 1.94,
+        "breakeven_winrate_pct": 34.0,
         "fee_pct_per_side": 0.02,
-        "atr": 3.252947765611615e-08,
+        "atr": 0.2102672195926843,
         "leverage": 3.0,
-        "liquidation_est": 2.640321666666667e-06,
+        "liquidation_est": 10.222766666666669,
         "liq_distance_pct": 32.83,
-        "stop_to_liq_ratio": 26.45,
-        "symbol": "PEPEUSDT",
+        "stop_to_liq_ratio": 15.84,
+        "symbol": "MUUUSDT",
         "exchange": "mexc",
         "market": "futures",
         "interval": "15m",
         "stop_rule": "atr:1.5",
         "target_rule": "r:2",
-        "created": "2026-12-17T20:52:40Z",
+        "created": "2026-12-18T04:27:50Z",
         "warnings": []
       },
       "verdict": "SLIGHT EDGE",
-      "win_pct": 35.6,
-      "created": "2026-12-17T20:52:41Z",
-      "expires_ms": 1797555149050
+      "win_pct": 37.6,
+      "created": "2026-12-18T04:27:55Z",
+      "expires_ms": 1797582453534
     }
   ]
 }
