@@ -1,15 +1,65 @@
 {
-  "created": "2026-12-18T16:30:05Z",
+  "created": "2026-12-18T20:44:05Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "HYPE",
-    "SPX500",
-    "SUI",
-    "SPY"
+    "MUU",
+    "BTW",
+    "SNXX",
+    "WLD"
   ],
   "items": [
+    {
+      "source": "Decrypt",
+      "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
+      "link": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
+      "summary": "One drunken typo became a philosophy for Bitcoin investors. Thirteen years later, the strategy has paid off handsomely for early hodlers.",
+      "time": "2026-12-18T19:36:02Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "70a2b735fb423966"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+      "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
+      "time": "2026-12-18T17:40:44Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "69d8e734d905050b"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
+      "link": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
+      "summary": "The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders, but there's no evidence the whale actually sold them.",
+      "time": "2026-12-18T17:08:44Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [
+        "whale"
+      ],
+      "id": "b3010038e9e54d7b"
+    },
+    {
+      "source": "The Block",
+      "title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
+      "summary": "Ethereum developers dropped 20 Hegotá proposals to prioritize the network's post-quantum migration.",
+      "time": "2026-12-18T16:53:55Z",
+      "coins": [
+        "ETH"
+      ],
+      "hot": [],
+      "id": "22887545355e223e"
+    },
     {
       "source": "Cointelegraph",
       "title": "Here’s what happened in crypto today",
@@ -97,65 +147,25 @@
       ],
       "hot": [],
       "id": "686ff019cb487e36"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
-      "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.",
-      "time": "2026-12-18T07:24:15Z",
-      "coins": [
-        "BTC",
-        "ETH"
-      ],
-      "hot": [
-        "etf"
-      ],
-      "id": "3f9c6756d8855f53"
-    },
-    {
-      "source": "The Block",
-      "title": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
-      "summary": "In today's newsletter, JPMorgan says bitcoin positioning turns 'extremely bearish' amid quantum fears; Ethereum's Justin Drake warns of a more devastating cryptographic attack; and more.",
-      "time": "2026-12-18T05:40:00Z",
-      "coins": [
-        "BTC",
-        "ETH"
-      ],
-      "hot": [],
-      "id": "c6ea23553a025385"
-    },
-    {
-      "source": "The Block",
-      "title": "Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053",
-      "summary": "Bitcoin developers released the revised 'Waystone' proposal, removing the Tripwire feature and expected disabling.",
-      "time": "2026-12-18T04:44:13Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [
-        "upgrade"
-      ],
-      "id": "3da5a2017817a512"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
-      "link": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
-      "time": "2026-12-18T04:43:46Z",
-      "coins": [
-        "ETH"
-      ],
-      "hot": [
-        "upgrade"
-      ],
-      "id": "fb7eac308217f417"
     }
   ],
-  "movers": [],
+  "movers": [
+    {
+      "symbol": "MUUUSDT",
+      "change_pct": 8.0,
+      "last": 15.12
+    },
+    {
+      "symbol": "SNXXUSDT",
+      "change_pct": 7.9,
+      "last": 16.11
+    },
+    {
+      "symbol": "WLDUSDT",
+      "change_pct": 5.59,
+      "last": 0.234
+    }
+  ],
   "errors": [
     "CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests)"
   ]
