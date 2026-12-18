@@ -1,14 +1,106 @@
 {
-  "created": "2026-12-18T04:27:55Z",
+  "created": "2026-12-18T10:42:50Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
     "MUU",
-    "WLD",
-    "BNB"
+    "ANTHROPIC",
+    "ZEC"
   ],
   "items": [
+    {
+      "source": "The Block",
+      "title": "Four dormant Bitcoin addresses move nearly $92 million in BTC for the first time in over a decade",
+      "link": "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093",
+      "summary": "Four dormant Bitcoin addresses moved nearly $92 million worth of BTC originally received in 2011 and 2016.",
+      "time": "2026-12-18T10:42:08Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "46b4e0862c4e38ba"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+      "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks.",
+      "time": "2026-12-18T09:54:19Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "686ff019cb487e36"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+      "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded.",
+      "time": "2026-12-18T07:24:15Z",
+      "coins": [
+        "BTC",
+        "ETH"
+      ],
+      "hot": [
+        "etf"
+      ],
+      "id": "3f9c6756d8855f53"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "time": "2026-12-18T06:00:00Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "043a2bf5f6f78168"
+    },
+    {
+      "source": "The Block",
+      "title": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
+      "summary": "In today's newsletter, JPMorgan says bitcoin positioning turns 'extremely bearish' amid quantum fears; Ethereum's Justin Drake warns of a more devastating cryptographic attack; and more.",
+      "time": "2026-12-18T05:40:00Z",
+      "coins": [
+        "BTC",
+        "ETH"
+      ],
+      "hot": [],
+      "id": "c6ea23553a025385"
+    },
+    {
+      "source": "The Block",
+      "title": "Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053",
+      "summary": "Bitcoin developers released the revised 'Waystone' proposal, removing the Tripwire feature and expected disabling.",
+      "time": "2026-12-18T04:44:13Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [
+        "upgrade"
+      ],
+      "id": "3da5a2017817a512"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
+      "link": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Crypto firms have warned that Ethereum developers’ choices for supported quantum-resistant signature schemes could have regulatory compliance and cost implications.",
+      "time": "2026-12-18T04:43:46Z",
+      "coins": [
+        "ETH"
+      ],
+      "hot": [
+        "upgrade"
+      ],
+      "id": "fb7eac308217f417"
+    },
     {
       "source": "Cointelegraph",
       "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
@@ -34,168 +126,13 @@
       ],
       "hot": [],
       "id": "0eef05ff37579c99"
-    },
-    {
-      "source": "Decrypt",
-      "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
-      "link": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
-      "summary": "Prosecutors say the Cash App maker willfully gutted its anti-money-laundering controls, letting fraud, trafficking proceeds and illicit Bitcoin flows move through the app for years.",
-      "time": "2026-12-17T22:41:13Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "e662493a4196cdf3"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "time": "2026-12-17T21:59:21Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "043a2bf5f6f78168"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
-      "link": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "The Ethereum layer-2 network is targeting a first-quarter 2027 rollout of quantum-resistant accounts, with 33 founding members coordinating technical upgrades.",
-      "time": "2026-12-17T21:44:08Z",
-      "coins": [
-        "ETH"
-      ],
-      "hot": [
-        "upgrade"
-      ],
-      "id": "af77b1259622f7bf"
-    },
-    {
-      "source": "The Block",
-      "title": "JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears",
-      "link": "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
-      "summary": "Several of JPMorgan's bitcoin positioning and flow indicators have moved into \"extreme bearish territory\" amid concerns over the threat quantum computing could pose to Bitcoin.",
-      "time": "2026-12-17T20:22:00Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "a2bfbe9fae636991"
-    },
-    {
-      "source": "Decrypt",
-      "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
-      "link": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
-      "summary": "The Brazilian exchange has cleared Bitcoin, Ethereum, and USDT to leave the platform, with 188 of 220 currencies unrestricted.",
-      "time": "2026-12-17T20:05:41Z",
-      "coins": [
-        "BTC",
-        "ETH"
-      ],
-      "hot": [
-        "hack"
-      ],
-      "id": "4ff29bfe564f990e"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
-      "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure.",
-      "time": "2026-12-17T20:05:06Z",
-      "coins": [
-        "ETH",
-        "SOL"
-      ],
-      "hot": [],
-      "id": "3b7c24e26d2c858c"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Russia, Brazil move to close gaps in crypto regulation",
-      "link": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Russian lawmakers approved a stablecoin tax exemption, while Brazil’s Senate passed a bill to shield customers’ crypto assets from corporate creditors.",
-      "time": "2026-12-17T18:45:33Z",
-      "coins": [],
-      "hot": [
-        "approved"
-      ],
-      "id": "f9efb070d84e1a7e"
-    },
-    {
-      "source": "The Block",
-      "title": "Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla",
-      "link": "https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969",
-      "summary": "Ondo Perps is using Chainlink Data Streams to price 16 perpetual markets on U.S. stocks and ETFs with 24/5 coverage.",
-      "time": "2026-12-17T18:05:02Z",
-      "coins": [],
-      "hot": [
-        "etf"
-      ],
-      "id": "4aac5b37b4cabb7e"
-    },
-    {
-      "source": "Decrypt",
-      "title": "Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?",
-      "link": "https://decrypt.co/385303/bitcoin-bounces-fear-index-double-bottom-forming",
-      "summary": "Bitcoin just posted its best day in weeks. Crypto traders are still too scared to notice, and the trend indicators say they might have a point.",
-      "time": "2026-12-17T18:01:58Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "1f0af53859252867"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
-      "link": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Bitcoin jumped nearly 5% on Thursday despite tighter monetary policy in Europe and over $1 billion in ETF outflows across five trading sessions.",
-      "time": "2026-12-17T17:35:38Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [
-        "etf"
-      ],
-      "id": "77700f0b0c467916"
-    },
-    {
-      "source": "The Block",
-      "title": "Bitcoin Fell 32%. Tokenized Assets Grew 65%",
-      "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688",
-      "summary": "The SEC Sets a Two-Year Course for Tokenized Markets The SEC’s top markets official laid out a two-year plan for tokenized securities last week. Jamie Selway, director of the Division of Trading and Markets, told a Dec 9 policy summit that his agenda centers on two parts of the market. He advocated ",
-      "time": "2026-12-17T17:00:00Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [
-        "sec"
-      ],
-      "id": "517aaad79e5fc442"
-    },
-    {
-      "source": "The Block",
-      "title": "Ethereum earns top score in S&P Global blockchain risk report, Base ranks last",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
-      "summary": "S&amp;P Global gave Ethereum its strongest blockchain risk rating, ahead of Solana, Arbitrum and Base.",
-      "time": "2026-12-17T16:28:17Z",
-      "coins": [
-        "ETH",
-        "SOL"
-      ],
-      "hot": [],
-      "id": "e5b7c994bd199568"
     }
   ],
   "movers": [
     {
-      "symbol": "MUUUSDT",
-      "change_pct": -6.94,
-      "last": 15.14
+      "symbol": "ANTHROPICUSDT",
+      "change_pct": 6.0,
+      "last": 140.98
     }
   ],
   "errors": [
