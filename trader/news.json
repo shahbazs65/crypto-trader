@@ -1,44 +1,45 @@
 {
-  "created": "2026-12-19T14:51:44Z",
+  "created": "2026-12-19T18:58:02Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "UNI",
-    "ZEC",
-    "QNT",
-    "BNB"
+    "ARB"
   ],
   "items": [
     {
       "source": "The Block",
-      "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
-      "summary": "In today's newsletter, Bitcoin developers revise quantum upgrade proposal after community pushback; dormant bitcoin addresses move $92 million after more than a decade; and more.",
-      "time": "2026-12-19T05:30:00Z",
+      "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
+      "link": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+      "summary": "Gala appears to have tried to stop the attack by pausing its Ethereum bridge, only for the attacker to switch it back on and drain it.",
+      "time": "2026-12-19T18:32:21Z",
       "coins": [
-        "BTC"
+        "ETH"
+      ],
+      "hot": [
+        "exploit",
+        "hack"
+      ],
+      "id": "c5122c5d5b5e353c"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+      "link": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+      "summary": "Ethereum scaling networks Base and Arbitrum are pushing for quantum-resistant upgrades. Here's how the networks are approaching it.",
+      "time": "2026-12-19T15:01:03Z",
+      "coins": [
+        "ETH",
+        "ARB"
       ],
       "hot": [
         "upgrade"
       ],
-      "id": "de289ad7650da89b"
+      "id": "7559e333d6f3412b"
     }
   ],
-  "movers": [
-    {
-      "symbol": "SOLUSDT",
-      "change_pct": 7.21,
-      "last": 60.36
-    },
-    {
-      "symbol": "UNIUSDT",
-      "change_pct": 7.92,
-      "last": 4.469
-    }
-  ],
+  "movers": [],
   "errors": [
-    "CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests)",
-    "Decrypt: Could not read https://decrypt.co/feed (The read operation timed out)"
+    "CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests)"
   ]
 }
