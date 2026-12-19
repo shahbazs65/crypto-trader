@@ -1,3 +1,38 @@
 {
-  "orders": []
+  "orders": [
+    {
+      "symbol": "UNIUSDT",
+      "side": "long",
+      "trigger": 4.502,
+      "plan": {
+        "side": "long",
+        "entry": 4.502,
+        "stop": 4.466,
+        "target": 4.574,
+        "risk_pct": 0.8,
+        "reward_pct": 1.6,
+        "reward_risk": 2.0,
+        "reward_risk_after_fees": 1.86,
+        "breakeven_winrate_pct": 35.0,
+        "fee_pct_per_side": 0.02,
+        "atr": 0.024015591832833093,
+        "leverage": 3.0,
+        "liquidation_est": 3.0238433333333337,
+        "liq_distance_pct": 32.83,
+        "stop_to_liq_ratio": 41.03,
+        "symbol": "UNIUSDT",
+        "exchange": "mexc",
+        "market": "futures",
+        "interval": "15m",
+        "stop_rule": "atr:1.5",
+        "target_rule": "r:2",
+        "created": "2026-12-19T14:51:42Z",
+        "warnings": []
+      },
+      "verdict": "SLIGHT EDGE",
+      "win_pct": 37.7,
+      "created": "2026-12-19T14:51:44Z",
+      "expires_ms": 1797706286243
+    }
+  ]
 }

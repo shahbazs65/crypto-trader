@@ -216,26 +216,21 @@
       "qty": 261.0,
       "price": 0.0841,
       "mode": "paper"
-    }
-  ],
-  "positions": [
+    },
     {
-      "id": "EDENUSDT-20",
+      "time": "2026-12-19T14:51:26Z",
+      "day": "2026-12-19",
+      "kind": "closed",
       "symbol": "EDENUSDT",
-      "exchange": "mexc",
-      "market": "futures",
       "side": "long",
       "qty": 261.0,
       "entry": 0.0841,
-      "stop": 0.08031,
-      "target": 0.09168,
-      "leverage": 3.0,
-      "fee_pct": 0.02,
+      "price": 0.08031,
+      "pnl_usdt": -0.9978,
       "mode": "paper",
-      "opened": "2026-12-19T08:57:24Z",
-      "opened_ms": 1797670644238,
-      "fp": "mexc|futures|EDENUSDT|BUY|LIMIT|261.0|0.0841|0.08031|0.09168|3.0",
-      "auto": true
+      "reason": "stop",
+      "id": "EDENUSDT-20"
     }
-  ]
+  ],
+  "positions": []
 }

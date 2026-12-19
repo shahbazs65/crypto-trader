@@ -1,12 +1,13 @@
 {
-  "created": "2026-12-19T08:57:24Z",
+  "created": "2026-12-19T14:51:44Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "EDEN",
-    "BTW",
-    "DOGE"
+    "UNI",
+    "ZEC",
+    "QNT",
+    "BNB"
   ],
   "items": [
     {
@@ -22,42 +23,6 @@
         "upgrade"
       ],
       "id": "de289ad7650da89b"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "time": "2026-12-18T21:58:56Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "043a2bf5f6f78168"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
-      "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallets.",
-      "time": "2026-12-18T21:31:21Z",
-      "coins": [],
-      "hot": [
-        "upgrade"
-      ],
-      "id": "1aa78b8ed8906818"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-      "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
-      "time": "2026-12-18T21:09:22Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "1e475403ede579a3"
     }
   ],
   "movers": [
@@ -67,17 +32,13 @@
       "last": 60.36
     },
     {
-      "symbol": "EDENUSDT",
-      "change_pct": -5.83,
-      "last": 0.08412
-    },
-    {
-      "symbol": "DOGEUSDT",
-      "change_pct": 7.23,
-      "last": 0.05024
+      "symbol": "UNIUSDT",
+      "change_pct": 7.92,
+      "last": 4.469
     }
   ],
   "errors": [
-    "CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests)"
+    "CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests)",
+    "Decrypt: Could not read https://decrypt.co/feed (The read operation timed out)"
   ]
 }
