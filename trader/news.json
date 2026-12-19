@@ -1,12 +1,27 @@
 {
-  "created": "2026-12-19T18:58:02Z",
+  "created": "2026-12-19T21:52:14Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "ARB"
+    "HYPE",
+    "INJ",
+    "ZEC",
+    "NVIDIA"
   ],
   "items": [
+    {
+      "source": "The Block",
+      "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
+      "link": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
+      "summary": "The attacks show the limits of security audits in finding novel vulnerabilities in commonly-used decentralized finance protocols.",
+      "time": "2026-12-19T21:47:34Z",
+      "coins": [],
+      "hot": [
+        "exploit"
+      ],
+      "id": "9c8295f1c3f94582"
+    },
     {
       "source": "The Block",
       "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
@@ -29,8 +44,7 @@
       "summary": "Ethereum scaling networks Base and Arbitrum are pushing for quantum-resistant upgrades. Here's how the networks are approaching it.",
       "time": "2026-12-19T15:01:03Z",
       "coins": [
-        "ETH",
-        "ARB"
+        "ETH"
       ],
       "hot": [
         "upgrade"
