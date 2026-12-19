@@ -197,7 +197,45 @@
       "mode": "paper",
       "reason": "target",
       "id": "PEPEUSDT-17"
+    },
+    {
+      "time": "2026-12-19T08:57:24Z",
+      "day": "2026-12-19",
+      "kind": "approved",
+      "fp": "mexc|futures|EDENUSDT|BUY|LIMIT|261.0|0.0841|0.08031|0.09168|3.0",
+      "symbol": "EDENUSDT",
+      "reply": "AUTO PAPER (no real money)"
+    },
+    {
+      "time": "2026-12-19T08:57:24Z",
+      "day": "2026-12-19",
+      "kind": "opened",
+      "fp": "mexc|futures|EDENUSDT|BUY|LIMIT|261.0|0.0841|0.08031|0.09168|3.0",
+      "symbol": "EDENUSDT",
+      "side": "long",
+      "qty": 261.0,
+      "price": 0.0841,
+      "mode": "paper"
     }
   ],
-  "positions": []
+  "positions": [
+    {
+      "id": "EDENUSDT-20",
+      "symbol": "EDENUSDT",
+      "exchange": "mexc",
+      "market": "futures",
+      "side": "long",
+      "qty": 261.0,
+      "entry": 0.0841,
+      "stop": 0.08031,
+      "target": 0.09168,
+      "leverage": 3.0,
+      "fee_pct": 0.02,
+      "mode": "paper",
+      "opened": "2026-12-19T08:57:24Z",
+      "opened_ms": 1797670644238,
+      "fp": "mexc|futures|EDENUSDT|BUY|LIMIT|261.0|0.0841|0.08031|0.09168|3.0",
+      "auto": true
+    }
+  ]
 }
