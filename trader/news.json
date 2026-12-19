@@ -1,13 +1,13 @@
 {
-  "created": "2026-12-18T23:55:23Z",
+  "created": "2026-12-19T03:00:14Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "ANTHROPIC",
-    "UNI",
     "PEPE",
-    "BTW"
+    "BNB",
+    "DOGE",
+    "SPX500"
   ],
   "items": [
     {
@@ -95,73 +95,23 @@
       ],
       "hot": [],
       "id": "22887545355e223e"
-    },
-    {
-      "source": "The Block",
-      "title": "Standard Chartered sticks with bullish Arbitrum outlook despite crypto selloff",
-      "link": "https://www.theblock.co/news/markets/2026-12-18-standard-chartered-sticks-with-bullish-arbitrum-outlook-despite-crypto-selloff-456108",
-      "summary": "Standard Chartered's Geoffrey Kendrick maintained his bullish view on Arbitrum despite recently slashing his bitcoin price forecasts.",
-      "time": "2026-12-18T14:00:00Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "7afde620551d0ec5"
-    },
-    {
-      "source": "Decrypt",
-      "title": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
-      "link": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
-      "summary": "The AI discoveries are branching into biology, but this round won’t be taking scientists’ jobs—in fact the opposite.",
-      "time": "2026-12-18T13:07:43Z",
-      "coins": [
-        "ANTHROPIC"
-      ],
-      "hot": [],
-      "id": "719e087891e268cf"
-    },
-    {
-      "source": "Decrypt",
-      "title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
-      "link": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
-      "summary": "Large buyers are lining up below Bitcoin's recent lows, Glassnode said, and far fewer holders are dumping coins at a loss than two weeks ago.",
-      "time": "2026-12-18T12:55:58Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "b5248c7b5e9f1128"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
-      "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum.",
-      "time": "2026-12-18T12:00:07Z",
-      "coins": [
-        "ETH"
-      ],
-      "hot": [
-        "liquidation"
-      ],
-      "id": "2213cd53362c9fb9"
     }
   ],
   "movers": [
     {
-      "symbol": "ANTHROPICUSDT",
-      "change_pct": 7.51,
-      "last": 153.28
+      "symbol": "SOLUSDT",
+      "change_pct": 5.31,
+      "last": 59.29
     },
     {
-      "symbol": "UNIUSDT",
-      "change_pct": 5.33,
-      "last": 4.362
+      "symbol": "PEPEUSDT",
+      "change_pct": 9.93,
+      "last": 4.1837e-06
     },
     {
-      "symbol": "BTWUSDT",
-      "change_pct": 5.23,
-      "last": 3.6253
+      "symbol": "DOGEUSDT",
+      "change_pct": 5.27,
+      "last": 0.04932
     }
   ],
   "errors": [
