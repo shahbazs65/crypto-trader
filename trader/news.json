@@ -1,11 +1,12 @@
 {
-  "created": "2026-12-20T19:46:10Z",
+  "created": "2026-12-20T22:56:58Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "ENA",
-    "ONDO"
+    "UNI",
+    "ARB",
+    "NVIDIA"
   ],
   "items": [
     {
@@ -57,20 +58,6 @@
       ],
       "hot": [],
       "id": "043a2bf5f6f78168"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
-      "link": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Developers have scheduled two upgrades for the Hegótá fork next year",
-      "time": "2026-12-20T09:05:00Z",
-      "coins": [
-        "ETH"
-      ],
-      "hot": [
-        "upgrade"
-      ],
-      "id": "a29103c3ed700016"
     }
   ],
   "movers": [],
