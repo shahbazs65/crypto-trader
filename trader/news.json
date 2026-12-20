@@ -1,14 +1,39 @@
 {
-  "created": "2026-12-20T15:58:08Z",
+  "created": "2026-12-20T19:46:10Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "INJ",
-    "BTW",
+    "ENA",
     "ONDO"
   ],
   "items": [
+    {
+      "source": "Cointelegraph",
+      "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+      "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review.",
+      "time": "2026-12-20T19:00:00Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "093007218c03b62c"
+    },
+    {
+      "source": "The Block",
+      "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
+      "summary": "Two competing proposals for keeping new Bitcoin wallets safe from cryptographic advances and quantum computers have split Bitcoin developers.",
+      "time": "2026-12-20T18:12:08Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [
+        "upgrade"
+      ],
+      "id": "722b21cd11206fe6"
+    },
     {
       "source": "Cointelegraph",
       "title": "How the fight against financial crime is helping criminals",
@@ -48,18 +73,7 @@
       "id": "a29103c3ed700016"
     }
   ],
-  "movers": [
-    {
-      "symbol": "BTWUSDT",
-      "change_pct": -55.54,
-      "last": 1.545
-    },
-    {
-      "symbol": "ONDOUSDT",
-      "change_pct": -8.33,
-      "last": 0.2034
-    }
-  ],
+  "movers": [],
   "errors": [
     "CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests)"
   ]
