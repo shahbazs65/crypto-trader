@@ -1,15 +1,38 @@
 {
-  "created": "2026-12-20T10:59:31Z",
+  "created": "2026-12-20T15:58:08Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "UNI",
-    "SOXL",
-    "LINK",
-    "BTW"
+    "INJ",
+    "BTW",
+    "ONDO"
   ],
   "items": [
+    {
+      "source": "Cointelegraph",
+      "title": "How the fight against financial crime is helping criminals",
+      "link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re addressing that risk.",
+      "time": "2026-12-20T14:00:00Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "7b1d48122731a07a"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "time": "2026-12-20T12:15:00Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "043a2bf5f6f78168"
+    },
     {
       "source": "Cointelegraph",
       "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
@@ -28,8 +51,13 @@
   "movers": [
     {
       "symbol": "BTWUSDT",
-      "change_pct": -35.16,
-      "last": 2.2536
+      "change_pct": -55.54,
+      "last": 1.545
+    },
+    {
+      "symbol": "ONDOUSDT",
+      "change_pct": -8.33,
+      "last": 0.2034
     }
   ],
   "errors": [
