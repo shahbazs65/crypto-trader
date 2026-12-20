@@ -249,25 +249,58 @@
       "qty": 40.3,
       "price": 1.2243,
       "mode": "paper"
+    },
+    {
+      "time": "2026-12-20T05:25:59Z",
+      "day": "2026-12-20",
+      "kind": "closed",
+      "symbol": "RIVERUSDT",
+      "side": "long",
+      "qty": 40.3,
+      "entry": 1.2243,
+      "price": 1.2004,
+      "pnl_usdt": -0.9827,
+      "mode": "paper",
+      "reason": "stop",
+      "id": "RIVERUSDT-23"
+    },
+    {
+      "time": "2026-12-20T05:26:11Z",
+      "day": "2026-12-20",
+      "kind": "approved",
+      "fp": "mexc|futures|MMTUSDT|BUY|LIMIT|119.0|0.1572|0.1489|0.1738|3.0",
+      "symbol": "MMTUSDT",
+      "reply": "AUTO PAPER (no real money)"
+    },
+    {
+      "time": "2026-12-20T05:26:11Z",
+      "day": "2026-12-20",
+      "kind": "opened",
+      "fp": "mexc|futures|MMTUSDT|BUY|LIMIT|119.0|0.1572|0.1489|0.1738|3.0",
+      "symbol": "MMTUSDT",
+      "side": "long",
+      "qty": 119.0,
+      "price": 0.1573,
+      "mode": "paper"
     }
   ],
   "positions": [
     {
-      "id": "RIVERUSDT-23",
-      "symbol": "RIVERUSDT",
+      "id": "MMTUSDT-26",
+      "symbol": "MMTUSDT",
       "exchange": "mexc",
       "market": "futures",
       "side": "long",
-      "qty": 40.3,
-      "entry": 1.2243,
-      "stop": 1.2004,
-      "target": 1.2732,
+      "qty": 119.0,
+      "entry": 0.1573,
+      "stop": 0.1489,
+      "target": 0.1738,
       "leverage": 3.0,
       "fee_pct": 0.02,
       "mode": "paper",
-      "opened": "2026-12-20T00:16:58Z",
-      "opened_ms": 1797725818555,
-      "fp": "mexc|futures|RIVERUSDT|BUY|LIMIT|40.3|1.2247|1.2004|1.2732|3.0",
+      "opened": "2026-12-20T05:26:11Z",
+      "opened_ms": 1797744371900,
+      "fp": "mexc|futures|MMTUSDT|BUY|LIMIT|119.0|0.1572|0.1489|0.1738|3.0",
       "auto": true
     }
   ]

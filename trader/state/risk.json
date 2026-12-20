@@ -8,6 +8,15 @@
       "symbol": "RIVERUSDT",
       "fails": [],
       "source": "autopilot"
+    },
+    {
+      "day": "2026-12-20",
+      "time": "2026-12-20T05:26:11Z",
+      "fingerprint": "mexc|futures|MMTUSDT|BUY|LIMIT|119.0|0.1572|0.1489|0.1738|3.0",
+      "verdict": "PASS",
+      "symbol": "MMTUSDT",
+      "fails": [],
+      "source": "autopilot"
     }
   ]
 }

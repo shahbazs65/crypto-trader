@@ -1,13 +1,13 @@
 {
-  "created": "2026-12-20T00:16:59Z",
+  "created": "2026-12-20T05:26:12Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "INIT",
-    "RIVER",
-    "ARB",
-    "UNI"
+    "MMT",
+    "TAO",
+    "AVAX",
+    "LTC"
   ],
   "items": [
     {
@@ -36,33 +36,13 @@
         "hack"
       ],
       "id": "c5122c5d5b5e353c"
-    },
-    {
-      "source": "Decrypt",
-      "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
-      "link": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
-      "summary": "Ethereum scaling networks Base and Arbitrum are pushing for quantum-resistant upgrades. Here's how the networks are approaching it.",
-      "time": "2026-12-19T15:01:03Z",
-      "coins": [
-        "ETH",
-        "ARB"
-      ],
-      "hot": [
-        "upgrade"
-      ],
-      "id": "7559e333d6f3412b"
     }
   ],
   "movers": [
     {
-      "symbol": "INITUSDT",
-      "change_pct": -13.51,
-      "last": 0.27336
-    },
-    {
-      "symbol": "RIVERUSDT",
-      "change_pct": 8.53,
-      "last": 1.2243
+      "symbol": "MMTUSDT",
+      "change_pct": -20.43,
+      "last": 0.1573
     }
   ],
   "errors": [
