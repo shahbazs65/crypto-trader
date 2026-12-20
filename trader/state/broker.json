@@ -230,7 +230,45 @@
       "mode": "paper",
       "reason": "stop",
       "id": "EDENUSDT-20"
+    },
+    {
+      "time": "2026-12-20T00:16:58Z",
+      "day": "2026-12-20",
+      "kind": "approved",
+      "fp": "mexc|futures|RIVERUSDT|BUY|LIMIT|40.3|1.2247|1.2004|1.2732|3.0",
+      "symbol": "RIVERUSDT",
+      "reply": "AUTO PAPER (no real money)"
+    },
+    {
+      "time": "2026-12-20T00:16:58Z",
+      "day": "2026-12-20",
+      "kind": "opened",
+      "fp": "mexc|futures|RIVERUSDT|BUY|LIMIT|40.3|1.2247|1.2004|1.2732|3.0",
+      "symbol": "RIVERUSDT",
+      "side": "long",
+      "qty": 40.3,
+      "price": 1.2243,
+      "mode": "paper"
     }
   ],
-  "positions": []
+  "positions": [
+    {
+      "id": "RIVERUSDT-23",
+      "symbol": "RIVERUSDT",
+      "exchange": "mexc",
+      "market": "futures",
+      "side": "long",
+      "qty": 40.3,
+      "entry": 1.2243,
+      "stop": 1.2004,
+      "target": 1.2732,
+      "leverage": 3.0,
+      "fee_pct": 0.02,
+      "mode": "paper",
+      "opened": "2026-12-20T00:16:58Z",
+      "opened_ms": 1797725818555,
+      "fp": "mexc|futures|RIVERUSDT|BUY|LIMIT|40.3|1.2247|1.2004|1.2732|3.0",
+      "auto": true
+    }
+  ]
 }

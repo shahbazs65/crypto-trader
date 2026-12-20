@@ -1,13 +1,13 @@
 {
-  "created": "2026-12-19T21:52:14Z",
+  "created": "2026-12-20T00:16:59Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "HYPE",
-    "INJ",
-    "ZEC",
-    "NVIDIA"
+    "INIT",
+    "RIVER",
+    "ARB",
+    "UNI"
   ],
   "items": [
     {
@@ -44,7 +44,8 @@
       "summary": "Ethereum scaling networks Base and Arbitrum are pushing for quantum-resistant upgrades. Here's how the networks are approaching it.",
       "time": "2026-12-19T15:01:03Z",
       "coins": [
-        "ETH"
+        "ETH",
+        "ARB"
       ],
       "hot": [
         "upgrade"
@@ -52,7 +53,18 @@
       "id": "7559e333d6f3412b"
     }
   ],
-  "movers": [],
+  "movers": [
+    {
+      "symbol": "INITUSDT",
+      "change_pct": -13.51,
+      "last": 0.27336
+    },
+    {
+      "symbol": "RIVERUSDT",
+      "change_pct": 8.53,
+      "last": 1.2243
+    }
+  ],
   "errors": [
     "CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests)"
   ]
