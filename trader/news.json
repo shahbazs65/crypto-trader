@@ -1,48 +1,35 @@
 {
-  "created": "2026-12-20T05:26:12Z",
+  "created": "2026-12-20T10:59:31Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "MMT",
-    "TAO",
-    "AVAX",
-    "LTC"
+    "UNI",
+    "SOXL",
+    "LINK",
+    "BTW"
   ],
   "items": [
     {
-      "source": "The Block",
-      "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
-      "link": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
-      "summary": "The attacks show the limits of security audits in finding novel vulnerabilities in commonly-used decentralized finance protocols.",
-      "time": "2026-12-19T21:47:34Z",
-      "coins": [],
-      "hot": [
-        "exploit"
-      ],
-      "id": "9c8295f1c3f94582"
-    },
-    {
-      "source": "The Block",
-      "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
-      "link": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
-      "summary": "Gala appears to have tried to stop the attack by pausing its Ethereum bridge, only for the attacker to switch it back on and drain it.",
-      "time": "2026-12-19T18:32:21Z",
+      "source": "Cointelegraph",
+      "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+      "link": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Developers have scheduled two upgrades for the Hegótá fork next year",
+      "time": "2026-12-20T09:05:00Z",
       "coins": [
         "ETH"
       ],
       "hot": [
-        "exploit",
-        "hack"
+        "upgrade"
       ],
-      "id": "c5122c5d5b5e353c"
+      "id": "a29103c3ed700016"
     }
   ],
   "movers": [
     {
-      "symbol": "MMTUSDT",
-      "change_pct": -20.43,
-      "last": 0.1573
+      "symbol": "BTWUSDT",
+      "change_pct": -35.16,
+      "last": 2.2536
     }
   ],
   "errors": [

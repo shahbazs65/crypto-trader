@@ -282,26 +282,21 @@
       "qty": 119.0,
       "price": 0.1573,
       "mode": "paper"
-    }
-  ],
-  "positions": [
+    },
     {
-      "id": "MMTUSDT-26",
+      "time": "2026-12-20T10:59:17Z",
+      "day": "2026-12-20",
+      "kind": "closed",
       "symbol": "MMTUSDT",
-      "exchange": "mexc",
-      "market": "futures",
       "side": "long",
       "qty": 119.0,
       "entry": 0.1573,
-      "stop": 0.1489,
-      "target": 0.1738,
-      "leverage": 3.0,
-      "fee_pct": 0.02,
+      "price": 0.1489,
+      "pnl_usdt": -1.0069,
       "mode": "paper",
-      "opened": "2026-12-20T05:26:11Z",
-      "opened_ms": 1797744371900,
-      "fp": "mexc|futures|MMTUSDT|BUY|LIMIT|119.0|0.1572|0.1489|0.1738|3.0",
-      "auto": true
+      "reason": "stop",
+      "id": "MMTUSDT-26"
     }
-  ]
+  ],
+  "positions": []
 }
