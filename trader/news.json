@@ -1,26 +1,73 @@
 {
-  "created": "2026-12-21T17:52:31Z",
+  "created": "2026-12-21T23:54:25Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "SILVER",
-    "INIT",
-    "SOXS",
-    "SKYAI"
+    "DOGE",
+    "LINK",
+    "SHIB"
   ],
   "items": [
     {
       "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "time": "2026-12-21T22:20:25Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "043a2bf5f6f78168"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
+      "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization.",
+      "time": "2026-12-21T19:25:26Z",
+      "coins": [
+        "SOL"
+      ],
+      "hot": [],
+      "id": "fc610a2389823cb7"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Top 10 Best-Performing Crypto Assets of 2026",
+      "link": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
+      "summary": "Bitcoin lost nearly half its value and the median coin in our snapshot fell 65%, but a handful of tokens tied to buybacks, AI, and privacy still posted big gains.",
+      "time": "2026-12-21T19:01:03Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "0937d29aa7057893"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
+      "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.",
+      "time": "2026-12-21T18:26:41Z",
+      "coins": [
+        "ETH"
+      ],
+      "hot": [],
+      "id": "0a5b65d0fc3b5620"
+    },
+    {
+      "source": "Cointelegraph",
       "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
-      "link": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "link": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "summary": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.",
       "time": "2026-12-21T17:42:56Z",
       "coins": [
         "BTC"
       ],
       "hot": [],
-      "id": "16e2c0323462d68a"
+      "id": "72210c65b646d7ab"
     },
     {
       "source": "The Block",
@@ -52,25 +99,16 @@
       "source": "Decrypt",
       "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
       "link": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
-      "summary": "Bitmine now holds 6.1 million ETH, 17 months after launching its treasury strategy. It hasn't said whether its weekly buying will stop.",
+      "summary": "Bitmine now holds 6.1 million ETH and has halted its regular buys, 17 months after launching its treasury strategy.",
       "time": "2026-12-21T14:28:41Z",
       "coins": [
         "ETH"
       ],
-      "hot": [],
-      "id": "705c6bfd0c58bf7c"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "time": "2026-12-21T14:08:40Z",
-      "coins": [
-        "BTC"
+      "hot": [
+        "halt",
+        "halted"
       ],
-      "hot": [],
-      "id": "043a2bf5f6f78168"
+      "id": "705c6bfd0c58bf7c"
     },
     {
       "source": "Decrypt",
@@ -121,59 +159,9 @@
         "upgrade"
       ],
       "id": "4a1da3b3d7879b13"
-    },
-    {
-      "source": "Decrypt",
-      "title": "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
-      "link": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
-      "summary": "\"That phase is over,\" Armstrong said, naming Bitcoin, stablecoins, tokenized stocks, DeFi lending and AI as what \"actually works.\"",
-      "time": "2026-12-21T10:37:09Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "ebb5be877a628cbf"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
-      "link": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day.",
-      "time": "2026-12-21T10:08:20Z",
-      "coins": [
-        "BTC",
-        "ETH"
-      ],
-      "hot": [
-        "etf"
-      ],
-      "id": "caa663e0e79c881e"
-    },
-    {
-      "source": "The Block",
-      "title": "Ethereum OG moves $152 million in ETH after six years of dormancy",
-      "link": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
-      "summary": "The wallet transferred 100,000 ETH, worth roughly $151.7 million, to 20 new addresses, according to Lookonchain.",
-      "time": "2026-12-21T08:26:17Z",
-      "coins": [
-        "ETH"
-      ],
-      "hot": [],
-      "id": "940c93a274129739"
     }
   ],
-  "movers": [
-    {
-      "symbol": "INITUSDT",
-      "change_pct": -13.4,
-      "last": 0.16436
-    },
-    {
-      "symbol": "SKYAIUSDT",
-      "change_pct": -15.66,
-      "last": 0.07613
-    }
-  ],
+  "movers": [],
   "errors": [
     "CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests)"
   ]

@@ -1,3 +1,38 @@
 {
-  "orders": []
+  "orders": [
+    {
+      "symbol": "ETHUSDT",
+      "side": "long",
+      "trigger": 1488.3,
+      "plan": {
+        "side": "long",
+        "entry": 1488.3,
+        "stop": 1478.66,
+        "target": 1507.58,
+        "risk_pct": 0.648,
+        "reward_pct": 1.296,
+        "reward_risk": 2.0,
+        "reward_risk_after_fees": 1.83,
+        "breakeven_winrate_pct": 35.4,
+        "fee_pct_per_side": 0.02,
+        "atr": 6.427421804753306,
+        "leverage": 3.0,
+        "liquidation_est": 999.6415000000001,
+        "liq_distance_pct": 32.83,
+        "stop_to_liq_ratio": 50.68,
+        "symbol": "ETHUSDT",
+        "exchange": "mexc",
+        "market": "futures",
+        "interval": "15m",
+        "stop_rule": "atr:1.5",
+        "target_rule": "r:2",
+        "created": "2026-12-21T23:54:23Z",
+        "warnings": []
+      },
+      "verdict": "SLIGHT EDGE",
+      "win_pct": 39.1,
+      "created": "2026-12-21T23:54:25Z",
+      "expires_ms": 1797911646841
+    }
+  ]
 }
