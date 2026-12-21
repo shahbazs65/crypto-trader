@@ -1,20 +1,71 @@
 {
-  "created": "2026-12-21T08:03:30Z",
+  "created": "2026-12-21T17:52:31Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "NVIDIA",
-    "ADA",
-    "BNB"
+    "SILVER",
+    "INIT",
+    "SOXS",
+    "SKYAI"
   ],
   "items": [
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
+      "link": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.",
+      "time": "2026-12-21T17:42:56Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "16e2c0323462d68a"
+    },
+    {
+      "source": "The Block",
+      "title": "Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more",
+      "link": "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324",
+      "summary": "The largest bitcoin treasury companies continued their buying ways, heading into the year’s shortened holiday trading weeks. Strategy (MSTR) purchased 1,500 BTC for $68.3 million at an average price of $45,551 last week, bringing its total holdings to 855,000 BTC acquired for approximately $64.42 bi",
+      "time": "2026-12-21T15:57:35Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [
+        "acquire"
+      ],
+      "id": "3663a1923b5d7c59"
+    },
+    {
+      "source": "The Block",
+      "title": "Tom Lee’s Bitmine reaches 5% of Ethereum supply goal after 17 months of relentless buying",
+      "link": "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310",
+      "summary": "Bitmine's Ethereum buying campaign reaches its stated limit as its staking operations account for most of its ether holdings.",
+      "time": "2026-12-21T14:40:32Z",
+      "coins": [
+        "ETH"
+      ],
+      "hot": [],
+      "id": "58b89f72e3cf9730"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
+      "link": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
+      "summary": "Bitmine now holds 6.1 million ETH, 17 months after launching its treasury strategy. It hasn't said whether its weekly buying will stop.",
+      "time": "2026-12-21T14:28:41Z",
+      "coins": [
+        "ETH"
+      ],
+      "hot": [],
+      "id": "705c6bfd0c58bf7c"
+    },
     {
       "source": "Cointelegraph",
       "title": "Here’s what happened in crypto today",
       "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "time": "2026-12-21T06:00:00Z",
+      "time": "2026-12-21T14:08:40Z",
       "coins": [
         "BTC"
       ],
@@ -22,19 +73,107 @@
       "id": "043a2bf5f6f78168"
     },
     {
-      "source": "Cointelegraph",
-      "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
-      "link": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily.",
-      "time": "2026-12-21T03:52:03Z",
+      "source": "Decrypt",
+      "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
+      "link": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
+      "summary": "Adam Back ushered in a firestorm of speculation and concern after comments on X about Satoshi moving his coins. What happens if he's right?",
+      "time": "2026-12-21T13:35:36Z",
       "coins": [
         "BTC"
       ],
       "hot": [],
-      "id": "0f6e5f6148266cf3"
+      "id": "b9e68d24cae94b50"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
+      "link": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks.",
+      "time": "2026-12-21T13:28:07Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "963d8a712c3d9fc0"
+    },
+    {
+      "source": "Decrypt",
+      "title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
+      "link": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
+      "summary": "Michael Saylor's firm bought 1,500 BTC and spent $328 million buying back STRC preferred stock, funded by $630 million of MSTR sales.",
+      "time": "2026-12-21T13:27:48Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "7ffab38f70cb9d3b"
+    },
+    {
+      "source": "The Block",
+      "title": "Saylor says cracking Bitcoin keys takes 4 quadrillion years, opposes mandatory post-quantum upgrades",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273",
+      "summary": "The Strategy chairman said Bitcoin can prepare for future quantum advances without forcing holders to move their coins.",
+      "time": "2026-12-21T13:01:10Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [
+        "upgrade"
+      ],
+      "id": "4a1da3b3d7879b13"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
+      "link": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
+      "summary": "\"That phase is over,\" Armstrong said, naming Bitcoin, stablecoins, tokenized stocks, DeFi lending and AI as what \"actually works.\"",
+      "time": "2026-12-21T10:37:09Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "ebb5be877a628cbf"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
+      "link": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day.",
+      "time": "2026-12-21T10:08:20Z",
+      "coins": [
+        "BTC",
+        "ETH"
+      ],
+      "hot": [
+        "etf"
+      ],
+      "id": "caa663e0e79c881e"
+    },
+    {
+      "source": "The Block",
+      "title": "Ethereum OG moves $152 million in ETH after six years of dormancy",
+      "link": "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
+      "summary": "The wallet transferred 100,000 ETH, worth roughly $151.7 million, to 20 new addresses, according to Lookonchain.",
+      "time": "2026-12-21T08:26:17Z",
+      "coins": [
+        "ETH"
+      ],
+      "hot": [],
+      "id": "940c93a274129739"
     }
   ],
-  "movers": [],
+  "movers": [
+    {
+      "symbol": "INITUSDT",
+      "change_pct": -13.4,
+      "last": 0.16436
+    },
+    {
+      "symbol": "SKYAIUSDT",
+      "change_pct": -15.66,
+      "last": 0.07613
+    }
+  ],
   "errors": [
     "CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests)"
   ]
