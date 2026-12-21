@@ -1,12 +1,12 @@
 {
-  "created": "2026-12-20T22:56:58Z",
+  "created": "2026-12-21T01:46:10Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "UNI",
-    "ARB",
-    "NVIDIA"
+    "TESLA",
+    "XRP",
+    "SILVER"
   ],
   "items": [
     {
@@ -46,18 +46,6 @@
       ],
       "hot": [],
       "id": "7b1d48122731a07a"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "time": "2026-12-20T12:15:00Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "043a2bf5f6f78168"
     }
   ],
   "movers": [],
