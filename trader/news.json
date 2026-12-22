@@ -1,15 +1,100 @@
 {
-  "created": "2026-12-22T12:19:01Z",
+  "created": "2026-12-22T19:30:53Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "SKYAI",
-    "DRAM",
-    "HYPE",
-    "TESLA"
+    "TESLA",
+    "ALGO",
+    "DOGE"
   ],
   "items": [
+    {
+      "source": "Decrypt",
+      "title": "Five of the Best-Performing Crypto Stocks of 2026",
+      "link": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
+      "summary": "Despite a brutal crypto winter, several crypto-related companies delivered impressive gains in 2026, driven by multibillion-dollar AI deals, alternative cryptocurrency investments, and new business models beyond traditional Bitcoin mining.",
+      "time": "2026-12-22T19:01:02Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "1f67bca651cf9f4e"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
+      "link": "https://cointelegraph.com/news/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
+      "time": "2026-12-22T17:15:35Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [
+        "etf"
+      ],
+      "id": "0775eb685f0dcfaf"
+    },
+    {
+      "source": "Decrypt",
+      "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
+      "link": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
+      "summary": "Futures and options positions sit at record highs in coin terms, while most Bitcoin is now held at a loss, according to the analytics firm.",
+      "time": "2026-12-22T15:18:13Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "9c6c5f8ca0c97aed"
+    },
+    {
+      "source": "The Block",
+      "title": "Circle backs Variational with $300 million as Omni moves to Arc",
+      "link": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579",
+      "summary": "Circle has committed $300 million to a strategic partnership with derivatives platform Variational, including a $100 million investment in its Series B round.",
+      "time": "2026-12-22T15:07:29Z",
+      "coins": [],
+      "hot": [
+        "partnership"
+      ],
+      "id": "dd498285dc99e35f"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "time": "2026-12-22T13:37:09Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "043a2bf5f6f78168"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?",
+      "link": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
+      "summary": "Tom Lee's Bitmine finally reached his goal of accumulating 5% of the ETH supply. So what is he focused on next?",
+      "time": "2026-12-22T13:06:49Z",
+      "coins": [
+        "ETH"
+      ],
+      "hot": [],
+      "id": "f6d348bde0e47c48"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
+      "link": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Fireblocks CEO Michael Shaulov says Bitcoin investors have a financial incentive to support a chain that opts to freeze vulnerable coins.",
+      "time": "2026-12-22T13:00:00Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "53bbc2dfef6294a3"
+    },
     {
       "source": "Cointelegraph",
       "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
@@ -62,54 +147,9 @@
         "etf"
       ],
       "id": "9c7d95abb08f16ad"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "time": "2026-12-22T06:00:00Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "043a2bf5f6f78168"
-    },
-    {
-      "source": "The Block",
-      "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
-      "summary": "In today's newsletter, Saylor says cracking Bitcoin keys would take 4 quadrillion years; Ethereum OG moves $152 million in ETH after six years; and more.",
-      "time": "2026-12-22T04:45:00Z",
-      "coins": [
-        "BTC",
-        "ETH"
-      ],
-      "hot": [
-        "upgrade"
-      ],
-      "id": "d1f5042e6de0bae9"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
-      "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses.",
-      "time": "2026-12-22T00:25:54Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "40805418a925b2f6"
     }
   ],
-  "movers": [
-    {
-      "symbol": "SKYAIUSDT",
-      "change_pct": 14.0,
-      "last": 0.10291
-    }
-  ],
+  "movers": [],
   "errors": [
     "CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests)"
   ]

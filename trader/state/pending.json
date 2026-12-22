@@ -1,38 +1,38 @@
 {
   "orders": [
     {
-      "symbol": "SKYAIUSDT",
+      "symbol": "TESLAUSDT",
       "side": "long",
-      "trigger": 0.10411,
+      "trigger": 393.33,
       "plan": {
         "side": "long",
-        "entry": 0.10411,
-        "stop": 0.09657,
-        "target": 0.11919,
-        "risk_pct": 7.242,
-        "reward_pct": 14.484,
+        "entry": 393.33,
+        "stop": 391.17,
+        "target": 397.64,
+        "risk_pct": 0.548,
+        "reward_pct": 1.096,
         "reward_risk": 2.0,
-        "reward_risk_after_fees": 1.98,
-        "breakeven_winrate_pct": 33.5,
+        "reward_risk_after_fees": 1.8,
+        "breakeven_winrate_pct": 35.8,
         "fee_pct_per_side": 0.02,
-        "atr": 0.0050266026543620635,
+        "atr": 1.437005377817718,
         "leverage": 3.0,
-        "liquidation_est": 0.06992721666666667,
+        "liquidation_est": 264.18665000000004,
         "liq_distance_pct": 32.83,
-        "stop_to_liq_ratio": 4.53,
-        "symbol": "SKYAIUSDT",
+        "stop_to_liq_ratio": 59.91,
+        "symbol": "TESLAUSDT",
         "exchange": "mexc",
         "market": "futures",
         "interval": "15m",
         "stop_rule": "atr:1.5",
         "target_rule": "r:2",
-        "created": "2026-12-22T12:18:54Z",
+        "created": "2026-12-22T19:30:52Z",
         "warnings": []
       },
       "verdict": "SLIGHT EDGE",
-      "win_pct": 33.2,
-      "created": "2026-12-22T12:19:01Z",
-      "expires_ms": 1797956327145
+      "win_pct": 36.3,
+      "created": "2026-12-22T19:30:53Z",
+      "expires_ms": 1797982242582
     }
   ]
 }
