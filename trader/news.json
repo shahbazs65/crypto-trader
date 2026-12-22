@@ -1,15 +1,80 @@
 {
-  "created": "2026-12-22T04:47:56Z",
+  "created": "2026-12-22T12:19:01Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "PEPE",
-    "AAVE",
-    "SUI",
-    "ENA"
+    "SKYAI",
+    "DRAM",
+    "HYPE",
+    "TESLA"
   ],
   "items": [
+    {
+      "source": "Cointelegraph",
+      "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
+      "link": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "South Korea’s Bitmax plans to convert all its Bitcoin into USDt, citing uncertainty over Bitcoin’s short-term recovery.",
+      "time": "2026-12-22T11:40:44Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "1093943b11f94bd4"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Eclipse announces wind-down 2 years after mainnet launch",
+      "link": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Eclipse users have until Feb. 15 to initiate ETH withdrawals through its bridge, ahead of the network’s March 31 shutdown.",
+      "time": "2026-12-22T10:53:12Z",
+      "coins": [
+        "ETH"
+      ],
+      "hot": [
+        "mainnet"
+      ],
+      "id": "b9fcc94eb9c7c762"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
+      "link": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Bitcoin declined after the US passed a bill limiting China’s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak.",
+      "time": "2026-12-22T10:14:15Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "a9ae26d17c9ea6b4"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
+      "link": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Ether ETFs attracted $119 million over three trading days, after ending an 11-week outflow streak that saw investors withdraw $3.4 billion.",
+      "time": "2026-12-22T09:27:56Z",
+      "coins": [
+        "BTC",
+        "ETH"
+      ],
+      "hot": [
+        "etf"
+      ],
+      "id": "9c7d95abb08f16ad"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "time": "2026-12-22T06:00:00Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "043a2bf5f6f78168"
+    },
     {
       "source": "The Block",
       "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
@@ -36,69 +101,15 @@
       ],
       "hot": [],
       "id": "40805418a925b2f6"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "time": "2026-12-21T22:20:25Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "043a2bf5f6f78168"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
-      "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization.",
-      "time": "2026-12-21T19:25:26Z",
-      "coins": [
-        "SOL"
-      ],
-      "hot": [],
-      "id": "fc610a2389823cb7"
-    },
-    {
-      "source": "Decrypt",
-      "title": "Top 10 Best-Performing Crypto Assets of 2026",
-      "link": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
-      "summary": "Bitcoin lost nearly half its value and the median coin in our snapshot fell 65%, but a handful of tokens tied to buybacks, AI, and privacy still posted big gains.",
-      "time": "2026-12-21T19:01:03Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "0937d29aa7057893"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
-      "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.",
-      "time": "2026-12-21T18:26:41Z",
-      "coins": [
-        "ETH"
-      ],
-      "hot": [],
-      "id": "0a5b65d0fc3b5620"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
-      "link": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.",
-      "time": "2026-12-21T17:42:56Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "72210c65b646d7ab"
     }
   ],
-  "movers": [],
+  "movers": [
+    {
+      "symbol": "SKYAIUSDT",
+      "change_pct": 14.0,
+      "last": 0.10291
+    }
+  ],
   "errors": [
     "CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests)"
   ]
