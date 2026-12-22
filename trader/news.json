@@ -1,14 +1,42 @@
 {
-  "created": "2026-12-21T23:54:25Z",
+  "created": "2026-12-22T04:47:56Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "DOGE",
-    "LINK",
-    "SHIB"
+    "PEPE",
+    "AAVE",
+    "SUI",
+    "ENA"
   ],
   "items": [
+    {
+      "source": "The Block",
+      "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
+      "summary": "In today's newsletter, Saylor says cracking Bitcoin keys would take 4 quadrillion years; Ethereum OG moves $152 million in ETH after six years; and more.",
+      "time": "2026-12-22T04:45:00Z",
+      "coins": [
+        "BTC",
+        "ETH"
+      ],
+      "hot": [
+        "upgrade"
+      ],
+      "id": "d1f5042e6de0bae9"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+      "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses.",
+      "time": "2026-12-22T00:25:54Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "40805418a925b2f6"
+    },
     {
       "source": "Cointelegraph",
       "title": "Here’s what happened in crypto today",
@@ -68,97 +96,6 @@
       ],
       "hot": [],
       "id": "72210c65b646d7ab"
-    },
-    {
-      "source": "The Block",
-      "title": "Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more",
-      "link": "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324",
-      "summary": "The largest bitcoin treasury companies continued their buying ways, heading into the year’s shortened holiday trading weeks. Strategy (MSTR) purchased 1,500 BTC for $68.3 million at an average price of $45,551 last week, bringing its total holdings to 855,000 BTC acquired for approximately $64.42 bi",
-      "time": "2026-12-21T15:57:35Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [
-        "acquire"
-      ],
-      "id": "3663a1923b5d7c59"
-    },
-    {
-      "source": "The Block",
-      "title": "Tom Lee’s Bitmine reaches 5% of Ethereum supply goal after 17 months of relentless buying",
-      "link": "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310",
-      "summary": "Bitmine's Ethereum buying campaign reaches its stated limit as its staking operations account for most of its ether holdings.",
-      "time": "2026-12-21T14:40:32Z",
-      "coins": [
-        "ETH"
-      ],
-      "hot": [],
-      "id": "58b89f72e3cf9730"
-    },
-    {
-      "source": "Decrypt",
-      "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
-      "link": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
-      "summary": "Bitmine now holds 6.1 million ETH and has halted its regular buys, 17 months after launching its treasury strategy.",
-      "time": "2026-12-21T14:28:41Z",
-      "coins": [
-        "ETH"
-      ],
-      "hot": [
-        "halt",
-        "halted"
-      ],
-      "id": "705c6bfd0c58bf7c"
-    },
-    {
-      "source": "Decrypt",
-      "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
-      "link": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
-      "summary": "Adam Back ushered in a firestorm of speculation and concern after comments on X about Satoshi moving his coins. What happens if he's right?",
-      "time": "2026-12-21T13:35:36Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "b9e68d24cae94b50"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
-      "link": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks.",
-      "time": "2026-12-21T13:28:07Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "963d8a712c3d9fc0"
-    },
-    {
-      "source": "Decrypt",
-      "title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
-      "link": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
-      "summary": "Michael Saylor's firm bought 1,500 BTC and spent $328 million buying back STRC preferred stock, funded by $630 million of MSTR sales.",
-      "time": "2026-12-21T13:27:48Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "7ffab38f70cb9d3b"
-    },
-    {
-      "source": "The Block",
-      "title": "Saylor says cracking Bitcoin keys takes 4 quadrillion years, opposes mandatory post-quantum upgrades",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273",
-      "summary": "The Strategy chairman said Bitcoin can prepare for future quantum advances without forcing holders to move their coins.",
-      "time": "2026-12-21T13:01:10Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [
-        "upgrade"
-      ],
-      "id": "4a1da3b3d7879b13"
     }
   ],
   "movers": [],
