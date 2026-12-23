@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-23T04:22:42Z",
+  "time": "2026-12-23T04:34:17Z",
   "exchange": "mexc",
   "reach": {
     "binance": "HTTP 451 from https://fapi.binance.com/fapi/v1/ticker/24hr. This exchange may be blocked on your network or in your country. Try a VPN or the other exchange.",
     "mexc": "ok"
   },
   "ok": true,
-  "output": "AUTOPILOT  MEXC futures  |  23 Dec 09:22 PKT (04:22 UTC)\n\n[1/6] Open positions\n  No open positions.\n\n[2/6] Scanning the top 40 pairs (15m candles)...\n  2 setups on 40 pairs; analysing the best 2.\n\n[3/6] Entry, exit, odds, crowding, size and risk for each...\n  BTWUSDT      long  bounce    NEGATIVE     win 18%, -0.38R\n  TAOUSDT      long  bounce    COIN FLIP    win 33%, +0.05R\n\n[4/6] Best idea\n  No trade passes every check right now. That is a good answer: no edge, no trade.\n\n[5/6] News\n  NEWS for BTC, ETH, SOL, TAO, BTW (last 12 h, new only)\n  \n  No new headlines about your coins.\n  \n  (CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests); Decrypt: Could not read https://decrypt.co/feed (The read operation timed out))\n  \n  A headline is not a trade. Big news means big wicks: widen stops or stay out.\n\n[6/6] Alerts\n  Nothing rang. 0 alert(s) waiting.\n\nSaved trader/autopilot.json. Nothing was ordered: you decide.\n"
+  "output": "AUTOPILOT  MEXC futures  |  23 Dec 09:34 PKT (04:34 UTC)\n\n[1/6] Open positions\n  No open positions.\n\n[2/6] Scanning the top 40 pairs (15m candles)...\n  1 setups on 40 pairs; analysing the best 1.\n\n[3/6] Entry, exit, odds, crowding, size and risk for each...\n  TAOUSDT      long  bounce    COIN FLIP    win 33%, +0.05R\n\n[4/6] Best idea\n  No trade passes every check right now. That is a good answer: no edge, no trade.\n\n[5/6] News\n  NEWS for BTC, ETH, SOL, TAO (last 12 h, new only)\n  \n  No new headlines about your coins.\n  \n  (CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests))\n  \n  A headline is not a trade. Big news means big wicks: widen stops or stay out.\n\n[6/6] Alerts\n  Nothing rang. 0 alert(s) waiting.\n\nSaved trader/autopilot.json. Nothing was ordered: you decide.\n"
 }
