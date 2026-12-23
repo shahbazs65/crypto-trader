@@ -57,6 +57,7 @@ STABLES = {"USDC", "FDUSD", "TUSD", "BUSD", "DAI", "USDP", "USDD", "PYUSD", "EUR
            "AEUR", "GBP", "TRY", "BRL", "USD1", "USDE", "XUSD", "BFUSD", "RLUSD", "USDS"}
 LEVERAGED_WORDS = ("UP", "DOWN", "BULL", "BEAR")
 # MEXC also lists gold, silver, oil, indexes and US stock tokens as USDT futures: not crypto, skip them
+STOCK_NAMES = {"NVIDIA","TESLA","APPLE","MICROSOFT","GOOGLE","ALPHABET","AMAZON","META","NETFLIX","INTEL","AMD","COINBASE","MICROSTRATEGY","PALANTIR","SPACEX","OPENAI","ROBINHOOD"}
 NON_CRYPTO = {"XAU", "XAG", "XPT", "XPD", "PAXG", "XAUT", "USOIL", "UKOIL", "WTI", "BRENT", "NGAS", "COPPER",
               "SPX", "NDX", "NAS100", "US30", "SP500", "DXY", "EUR", "GBP", "JPY", "CHF"}
 LEVERAGED_MAJORS = {"BTC", "ETH", "BNB", "XRP", "ADA", "DOT", "LINK", "LTC", "TRX", "XLM", "EOS", "SXP",
@@ -271,7 +272,7 @@ def tradable(sym):
     if not s.endswith("USDT"):
         return False
     base = s[:-4]
-    if not base or base in STABLES or base in NON_CRYPTO or base.endswith("STOCK"):
+    if not base or base in STABLES or base in NON_CRYPTO or base in STOCK_NAMES or base.endswith("STOCK"):
         return False
     # leveraged tokens: BTCUP, ETHDOWN, BTC3L, ETH5S ... (real coins like SYRUP or JUP stay in)
     if any(base.endswith(w) and base[:-len(w)] in LEVERAGED_MAJORS for w in LEVERAGED_WORDS):
