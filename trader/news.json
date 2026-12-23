@@ -1,12 +1,11 @@
 {
-  "created": "2026-12-22T23:57:31Z",
+  "created": "2026-12-23T04:22:53Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "ARB",
-    "DOGE",
-    "ZEC"
+    "TAO",
+    "BTW"
   ],
   "items": [
     {
@@ -34,18 +33,6 @@
       "id": "84dc53f964ec4c8c"
     },
     {
-      "source": "Decrypt",
-      "title": "Five of the Best-Performing Crypto Stocks of 2026",
-      "link": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
-      "summary": "Despite a brutal crypto winter, several crypto-related companies delivered impressive gains in 2026, driven by multibillion-dollar AI deals, alternative cryptocurrency investments, and new business models beyond traditional Bitcoin mining.",
-      "time": "2026-12-22T19:01:02Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "1f67bca651cf9f4e"
-    },
-    {
       "source": "Cointelegraph",
       "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
       "link": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -58,84 +45,11 @@
         "etf"
       ],
       "id": "189589c5f3de1646"
-    },
-    {
-      "source": "Decrypt",
-      "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
-      "link": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
-      "summary": "Futures and options positions sit at record highs in coin terms, while most Bitcoin is now held at a loss, according to the analytics firm.",
-      "time": "2026-12-22T15:18:13Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "9c6c5f8ca0c97aed"
-    },
-    {
-      "source": "The Block",
-      "title": "Circle backs Variational with $300 million as Omni moves to Arc",
-      "link": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579",
-      "summary": "Circle has committed $300 million to a strategic partnership with derivatives platform Variational, including a $100 million investment in its Series B round.",
-      "time": "2026-12-22T15:07:29Z",
-      "coins": [],
-      "hot": [
-        "partnership"
-      ],
-      "id": "dd498285dc99e35f"
-    },
-    {
-      "source": "Decrypt",
-      "title": "Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?",
-      "link": "https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
-      "summary": "Tom Lee's Bitmine finally reached his goal of accumulating 5% of the ETH supply. So what is he focused on next?",
-      "time": "2026-12-22T13:06:49Z",
-      "coins": [
-        "ETH"
-      ],
-      "hot": [],
-      "id": "f6d348bde0e47c48"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
-      "link": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Fireblocks CEO Michael Shaulov says Bitcoin investors have a financial incentive to support a chain that opts to freeze vulnerable coins.",
-      "time": "2026-12-22T13:00:00Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "53bbc2dfef6294a3"
     }
   ],
-  "movers": [
-    {
-      "symbol": "BTCUSDT",
-      "change_pct": 5.53,
-      "last": 48066.0
-    },
-    {
-      "symbol": "ETHUSDT",
-      "change_pct": 5.01,
-      "last": 1549.27
-    },
-    {
-      "symbol": "ARBUSDT",
-      "change_pct": 7.24,
-      "last": 0.10801
-    },
-    {
-      "symbol": "DOGEUSDT",
-      "change_pct": 7.5,
-      "last": 0.05128
-    },
-    {
-      "symbol": "ZECUSDT",
-      "change_pct": 28.93,
-      "last": 787.66
-    }
-  ],
+  "movers": [],
   "errors": [
-    "CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests)"
+    "CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests)",
+    "Decrypt: Could not read https://decrypt.co/feed (The read operation timed out)"
   ]
 }
