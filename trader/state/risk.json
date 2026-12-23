@@ -1,20 +1,11 @@
 {
   "verdicts": [
     {
-      "day": "2026-12-20",
-      "time": "2026-12-20T00:16:58Z",
-      "fingerprint": "mexc|futures|RIVERUSDT|BUY|LIMIT|40.3|1.2247|1.2004|1.2732|3.0",
+      "day": "2026-12-23",
+      "time": "2026-12-23T23:21:00Z",
+      "fingerprint": "mexc|futures|ANTHROPICUSDT|BUY|LIMIT|0.578|155.7|154.28|158.54|3.0",
       "verdict": "PASS",
-      "symbol": "RIVERUSDT",
-      "fails": [],
-      "source": "autopilot"
-    },
-    {
-      "day": "2026-12-20",
-      "time": "2026-12-20T05:26:11Z",
-      "fingerprint": "mexc|futures|MMTUSDT|BUY|LIMIT|119.0|0.1572|0.1489|0.1738|3.0",
-      "verdict": "PASS",
-      "symbol": "MMTUSDT",
+      "symbol": "ANTHROPICUSDT",
       "fails": [],
       "source": "autopilot"
     }

@@ -296,7 +296,45 @@
       "mode": "paper",
       "reason": "stop",
       "id": "MMTUSDT-26"
+    },
+    {
+      "time": "2026-12-23T23:21:00Z",
+      "day": "2026-12-23",
+      "kind": "approved",
+      "fp": "mexc|futures|ANTHROPICUSDT|BUY|LIMIT|0.578|155.7|154.28|158.54|3.0",
+      "symbol": "ANTHROPICUSDT",
+      "reply": "AUTO PAPER (no real money)"
+    },
+    {
+      "time": "2026-12-23T23:21:00Z",
+      "day": "2026-12-23",
+      "kind": "opened",
+      "fp": "mexc|futures|ANTHROPICUSDT|BUY|LIMIT|0.578|155.7|154.28|158.54|3.0",
+      "symbol": "ANTHROPICUSDT",
+      "side": "long",
+      "qty": 0.578,
+      "price": 155.79,
+      "mode": "paper"
     }
   ],
-  "positions": []
+  "positions": [
+    {
+      "id": "ANTHROPICUSDT-29",
+      "symbol": "ANTHROPICUSDT",
+      "exchange": "mexc",
+      "market": "futures",
+      "side": "long",
+      "qty": 0.578,
+      "entry": 155.79,
+      "stop": 154.28,
+      "target": 158.54,
+      "leverage": 3.0,
+      "fee_pct": 0.02,
+      "mode": "paper",
+      "opened": "2026-12-23T23:21:00Z",
+      "opened_ms": 1798068060923,
+      "fp": "mexc|futures|ANTHROPICUSDT|BUY|LIMIT|0.578|155.7|154.28|158.54|3.0",
+      "auto": true
+    }
+  ]
 }

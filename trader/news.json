@@ -1,15 +1,51 @@
 {
-  "created": "2026-12-23T18:23:30Z",
+  "created": "2026-12-23T23:21:01Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "ANTHROPIC",
-    "TAO",
     "SOXL",
-    "SPX500"
+    "ANTHROPIC",
+    "SNXX",
+    "SPY"
   ],
   "items": [
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "time": "2026-12-23T21:19:00Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "043a2bf5f6f78168"
+    },
+    {
+      "source": "Decrypt",
+      "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
+      "link": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
+      "summary": "Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list.",
+      "time": "2026-12-23T21:01:03Z",
+      "coins": [
+        "ETH"
+      ],
+      "hot": [],
+      "id": "ecd83ff9a3f1ce0d"
+    },
+    {
+      "source": "Decrypt",
+      "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
+      "link": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
+      "summary": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.",
+      "time": "2026-12-23T20:01:02Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "f0e1866da24b6e3b"
+    },
     {
       "source": "Cointelegraph",
       "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
@@ -75,59 +111,20 @@
         "upgrade"
       ],
       "id": "12b38cd2e7a7ae40"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "How to survive a merry little crypto interrogation this Christmas",
-      "link": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, Wall Street and gambling.",
-      "time": "2026-12-23T11:00:00Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "35151e4605915969"
-    },
-    {
-      "source": "Decrypt",
-      "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
-      "link": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
-      "summary": "Privacy coin Zcash jumped double digits as the AI firm singled out its cryptography as \"perhaps the most sophisticated\" deployed.",
-      "time": "2026-12-23T10:43:50Z",
-      "coins": [
-        "BTC",
-        "ANTHROPIC"
-      ],
-      "hot": [],
-      "id": "363b895fcfa68755"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
-      "link": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets.",
-      "time": "2026-12-23T09:38:14Z",
-      "coins": [
-        "BTC",
-        "ANTHROPIC"
-      ],
-      "hot": [],
-      "id": "e1b38990bff3f9c9"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "China takes another swing at Bitcoin mining, this time targets rig production",
-      "link": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "China’s proposed definition of crypto mining would also cover the storage and repair of mining rigs, as well as mining pool operations.",
-      "time": "2026-12-23T09:00:17Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "4d07341df53f4aa0"
     }
   ],
-  "movers": [],
+  "movers": [
+    {
+      "symbol": "SOXLUSDT",
+      "change_pct": 8.55,
+      "last": 40.59
+    },
+    {
+      "symbol": "SNXXUSDT",
+      "change_pct": 6.49,
+      "last": 14.93
+    }
+  ],
   "errors": [
     "CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests)"
   ]

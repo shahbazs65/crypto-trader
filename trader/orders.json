@@ -1,34 +1,36 @@
 {
-  "created": "2026-12-20T05:26:11Z",
+  "created": "2026-12-23T23:21:00Z",
   "source": "autopilot",
   "orders": [
     {
       "exchange": "mexc",
       "market": "futures",
-      "symbol": "MMTUSDT",
+      "symbol": "ANTHROPICUSDT",
       "side": "BUY",
       "position": "long",
       "type": "LIMIT",
-      "qty": 119.0,
-      "price": 0.1572,
-      "entry_ref": 0.1572,
-      "stop_loss": 0.1489,
-      "take_profit": 0.1738,
+      "qty": 0.578,
+      "price": 155.7,
+      "entry_ref": 155.7,
+      "stop_loss": 154.28,
+      "take_profit": 158.54,
       "leverage": 3.0,
       "margin_mode": "isolated",
-      "notional_usdt": 18.71,
-      "margin_usdt": 6.24,
-      "max_loss_usdt": 1.0,
-      "max_loss_pct_of_account": 1.0,
-      "reward_usdt": 1.97,
-      "reward_risk_after_fees": 1.98,
-      "liquidation_est": 0.10558600000000001,
+      "notional_usdt": 89.99,
+      "margin_usdt": 30.0,
+      "max_loss_usdt": 0.86,
+      "max_loss_pct_of_account": 0.86,
+      "reward_usdt": 1.61,
+      "reward_risk_after_fees": 1.87,
+      "liquidation_est": 104.5785,
       "fee_pct_per_side": 0.02,
       "account_usdt": 100.0,
-      "notes": [],
-      "created": "2026-12-20T05:26:08Z",
-      "contracts": 119,
-      "contract_size": 1.0
+      "notes": [
+        "size capped so margin stays under 30% of the account ($30.00)"
+      ],
+      "created": "2026-12-23T23:20:52Z",
+      "contracts": 578,
+      "contract_size": 0.001
     }
   ]
 }
