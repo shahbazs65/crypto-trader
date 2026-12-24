@@ -1,14 +1,109 @@
 {
-  "created": "2026-12-24T10:54:57Z",
+  "created": "2026-12-24T17:29:23Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "INJ",
     "LINK",
-    "BNB"
+    "KORU",
+    "BNB",
+    "EWY"
   ],
   "items": [
+    {
+      "source": "The Block",
+      "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+      "link": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+      "summary": "Newer altcoin ETFs are showing strong investor demand despite their shorter trading histories.",
+      "time": "2026-12-24T17:01:02Z",
+      "coins": [
+        "SOL"
+      ],
+      "hot": [
+        "etf"
+      ],
+      "id": "f804221565fcd9dc"
+    },
+    {
+      "source": "The Block",
+      "title": "One Token Is a Third of Tokenized Commodities",
+      "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
+      "summary": "One Share, Two Formats SEC staff opened a path last week for the same security to exist as both a traditional share and a token, with investors free to switch between the two. The first letter came on Dec. 15. It lets WisdomTree offer tokenized and traditional shares inside a single ETF. The shares ",
+      "time": "2026-12-24T17:00:00Z",
+      "coins": [],
+      "hot": [
+        "etf",
+        "sec"
+      ],
+      "id": "fa0cb48570f5046a"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+      "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
+      "time": "2026-12-24T16:26:00Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [
+        "etf"
+      ],
+      "id": "3f52218fae9f7f1b"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
+      "link": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
+      "summary": "From an international affair scandal that shook Wall Street to AI agents finding religion and a $43 billion Bitcoin giveaway, 2026 was anything but a normal year in tech.",
+      "time": "2026-12-24T16:01:02Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "81c3651b0fc64f6c"
+    },
+    {
+      "source": "Decrypt",
+      "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
+      "link": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
+      "summary": "Solana shipped the biggest upgrade in its history and won over Western Union, but SOL couldn't escape the market's slide.",
+      "time": "2026-12-24T14:01:03Z",
+      "coins": [
+        "SOL"
+      ],
+      "hot": [
+        "upgrade"
+      ],
+      "id": "1418c3fbc7123dba"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "time": "2026-12-24T13:25:01Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "043a2bf5f6f78168"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Russia’s largest bank Sberbank rolls out crypto trading",
+      "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.",
+      "time": "2026-12-24T12:24:16Z",
+      "coins": [
+        "BTC",
+        "ETH"
+      ],
+      "hot": [
+        "ban"
+      ],
+      "id": "eeba9a43a67c95f2"
+    },
     {
       "source": "Cointelegraph",
       "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
@@ -35,39 +130,9 @@
         "partnership"
       ],
       "id": "56b8d53cf4d2a8a2"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "time": "2026-12-24T06:00:00Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "043a2bf5f6f78168"
-    },
-    {
-      "source": "The Block",
-      "title": "From CZ to Crypto Mom: 10 standout interviews from The Block in 2026",
-      "link": "https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017",
-      "summary": "From post-quantum security and crypto regulation to prediction markets, institutional adoption and Bitcoin's future, here are 10 standout interviews from the past year.",
-      "time": "2026-12-23T23:31:02Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "e7575ac24ee5395c"
     }
   ],
-  "movers": [
-    {
-      "symbol": "INJUSDT",
-      "change_pct": 7.6,
-      "last": 5.32
-    }
-  ],
+  "movers": [],
   "errors": [
     "CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests)"
   ]

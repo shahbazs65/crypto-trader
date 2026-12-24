@@ -1,3 +1,72 @@
 {
-  "orders": []
+  "orders": [
+    {
+      "symbol": "KORUUSDT",
+      "side": "long",
+      "trigger": 6.746,
+      "plan": {
+        "side": "long",
+        "entry": 6.746,
+        "stop": 6.686,
+        "target": 6.865,
+        "risk_pct": 0.885,
+        "reward_pct": 1.771,
+        "reward_risk": 2.0,
+        "reward_risk_after_fees": 1.87,
+        "breakeven_winrate_pct": 34.8,
+        "fee_pct_per_side": 0.02,
+        "atr": 0.03982328107038059,
+        "leverage": 3.0,
+        "liquidation_est": 4.531063333333334,
+        "liq_distance_pct": 32.83,
+        "stop_to_liq_ratio": 37.08,
+        "symbol": "KORUUSDT",
+        "exchange": "mexc",
+        "market": "futures",
+        "interval": "15m",
+        "stop_rule": "atr:1.5",
+        "target_rule": "r:2",
+        "created": "2026-12-24T17:29:17Z",
+        "warnings": []
+      },
+      "verdict": "SLIGHT EDGE",
+      "win_pct": 38.1,
+      "created": "2026-12-24T17:29:22Z",
+      "expires_ms": 1798147750132
+    },
+    {
+      "symbol": "LINKUSDT",
+      "side": "long",
+      "trigger": 8.055,
+      "plan": {
+        "side": "long",
+        "entry": 8.055,
+        "stop": 7.978,
+        "target": 8.209,
+        "risk_pct": 0.959,
+        "reward_pct": 1.918,
+        "reward_risk": 2.0,
+        "reward_risk_after_fees": 1.88,
+        "breakeven_winrate_pct": 34.7,
+        "fee_pct_per_side": 0.02,
+        "atr": 0.051489883487903884,
+        "leverage": 3.0,
+        "liquidation_est": 5.410275,
+        "liq_distance_pct": 32.83,
+        "stop_to_liq_ratio": 34.24,
+        "symbol": "LINKUSDT",
+        "exchange": "mexc",
+        "market": "futures",
+        "interval": "15m",
+        "stop_rule": "atr:1.5",
+        "target_rule": "r:2",
+        "created": "2026-12-24T17:29:20Z",
+        "warnings": []
+      },
+      "verdict": "SLIGHT EDGE",
+      "win_pct": 36.7,
+      "created": "2026-12-24T17:29:22Z",
+      "expires_ms": 1798147750132
+    }
+  ]
 }
