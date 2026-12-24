@@ -1,13 +1,53 @@
 {
-  "created": "2026-12-24T03:32:15Z",
+  "created": "2026-12-24T10:54:57Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "Q",
-    "SOXS"
+    "INJ",
+    "LINK",
+    "BNB"
   ],
   "items": [
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+      "link": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
+      "time": "2026-12-24T09:08:08Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [
+        "tariff"
+      ],
+      "id": "3f7812ff0a6cd150"
+    },
+    {
+      "source": "The Block",
+      "title": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
+      "link": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681",
+      "summary": "In July, Ondo and SBI Holdings announced a strategic partnership to tokenize Japanese equities through Ondo Global Markets",
+      "time": "2026-12-24T08:25:11Z",
+      "coins": [],
+      "hot": [
+        "etf",
+        "partnership"
+      ],
+      "id": "56b8d53cf4d2a8a2"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "time": "2026-12-24T06:00:00Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "043a2bf5f6f78168"
+    },
     {
       "source": "The Block",
       "title": "From CZ to Crypto Mom: 10 standout interviews from The Block in 2026",
@@ -19,75 +59,13 @@
       ],
       "hot": [],
       "id": "e7575ac24ee5395c"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "time": "2026-12-23T21:19:00Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "043a2bf5f6f78168"
-    },
-    {
-      "source": "Decrypt",
-      "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
-      "link": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
-      "summary": "Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list.",
-      "time": "2026-12-23T21:01:03Z",
-      "coins": [
-        "ETH"
-      ],
-      "hot": [],
-      "id": "ecd83ff9a3f1ce0d"
-    },
-    {
-      "source": "Decrypt",
-      "title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
-      "link": "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
-      "summary": "Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.",
-      "time": "2026-12-23T20:01:02Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "f0e1866da24b6e3b"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-      "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December.",
-      "time": "2026-12-23T17:40:18Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [
-        "etf"
-      ],
-      "id": "3f5a45c045e9849a"
-    },
-    {
-      "source": "The Block",
-      "title": "Bitcoin’s Attention Vacuum",
-      "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563",
-      "summary": "Predicting 2026 Prediction markets saw really impressive growth in 2026, with combined trading volume across Kalshi, Polymarket and Polymarket US surpassing $600 billion through November, up more than 15-fold year-over-year. However, the composition of trading activity has been increasingly focused ",
-      "time": "2026-12-23T17:27:00Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "52c2994112619d2b"
     }
   ],
   "movers": [
     {
-      "symbol": "SOXSUSDT",
-      "change_pct": -5.3,
-      "last": 36.59
+      "symbol": "INJUSDT",
+      "change_pct": 7.6,
+      "last": 5.32
     }
   ],
   "errors": [
