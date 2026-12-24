@@ -1,15 +1,25 @@
 {
-  "created": "2026-12-23T23:21:01Z",
+  "created": "2026-12-24T03:32:15Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "SOXL",
-    "ANTHROPIC",
-    "SNXX",
-    "SPY"
+    "Q",
+    "SOXS"
   ],
   "items": [
+    {
+      "source": "The Block",
+      "title": "From CZ to Crypto Mom: 10 standout interviews from The Block in 2026",
+      "link": "https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017",
+      "summary": "From post-quantum security and crypto regulation to prediction markets, institutional adoption and Bitcoin's future, here are 10 standout interviews from the past year.",
+      "time": "2026-12-23T23:31:02Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "e7575ac24ee5395c"
+    },
     {
       "source": "Cointelegraph",
       "title": "Here’s what happened in crypto today",
@@ -71,58 +81,13 @@
       ],
       "hot": [],
       "id": "52c2994112619d2b"
-    },
-    {
-      "source": "The Block",
-      "title": "Ethereum Foundation tests whether AI can handle the network’s future upgrades",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
-      "summary": "The Ethereum Foundation tested 17 AI models across five major Ethereum clients to measure their ability to implement new upgrades.",
-      "time": "2026-12-23T14:55:49Z",
-      "coins": [
-        "ETH"
-      ],
-      "hot": [
-        "upgrade"
-      ],
-      "id": "d85435d8cb4c8b19"
-    },
-    {
-      "source": "Decrypt",
-      "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
-      "link": "https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room",
-      "summary": "Live prices, launches and where the money's moving across Solana, Robinhood Chain and Arc. The Trenches is open, brought to you by Phantom.",
-      "time": "2026-12-23T12:40:51Z",
-      "coins": [
-        "SOL"
-      ],
-      "hot": [],
-      "id": "229df4abb91d41de"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
-      "link": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "PQ Orbit would introduce quantum-resistant validator signatures on Ethereum, but smaller validators could face greater fluctuations in staking rewards.",
-      "time": "2026-12-23T12:30:44Z",
-      "coins": [
-        "ETH"
-      ],
-      "hot": [
-        "upgrade"
-      ],
-      "id": "12b38cd2e7a7ae40"
     }
   ],
   "movers": [
     {
-      "symbol": "SOXLUSDT",
-      "change_pct": 8.55,
-      "last": 40.59
-    },
-    {
-      "symbol": "SNXXUSDT",
-      "change_pct": 6.49,
-      "last": 14.93
+      "symbol": "SOXSUSDT",
+      "change_pct": -5.3,
+      "last": 36.59
     }
   ],
   "errors": [

@@ -315,26 +315,21 @@
       "qty": 0.578,
       "price": 155.79,
       "mode": "paper"
-    }
-  ],
-  "positions": [
+    },
     {
-      "id": "ANTHROPICUSDT-29",
+      "time": "2026-12-24T03:31:59Z",
+      "day": "2026-12-24",
+      "kind": "closed",
       "symbol": "ANTHROPICUSDT",
-      "exchange": "mexc",
-      "market": "futures",
       "side": "long",
       "qty": 0.578,
       "entry": 155.79,
-      "stop": 154.28,
-      "target": 158.54,
-      "leverage": 3.0,
-      "fee_pct": 0.02,
+      "price": 154.28,
+      "pnl_usdt": -0.9086,
       "mode": "paper",
-      "opened": "2026-12-23T23:21:00Z",
-      "opened_ms": 1798068060923,
-      "fp": "mexc|futures|ANTHROPICUSDT|BUY|LIMIT|0.578|155.7|154.28|158.54|3.0",
-      "auto": true
+      "reason": "stop",
+      "id": "ANTHROPICUSDT-29"
     }
-  ]
+  ],
+  "positions": []
 }
