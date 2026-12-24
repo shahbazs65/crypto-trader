@@ -1,15 +1,25 @@
 {
-  "created": "2026-12-24T17:29:23Z",
+  "created": "2026-12-24T22:07:33Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "LINK",
-    "KORU",
-    "BNB",
-    "EWY"
+    "SOXS",
+    "SILVER"
   ],
   "items": [
+    {
+      "source": "The Block",
+      "title": "The year in data: 5 charts that show how crypto changed in 2026",
+      "link": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
+      "summary": "Tracking crypto's biggest shifts, from ETF withdrawals and stalled stablecoin growth to prediction market records and corporate treasuries.",
+      "time": "2026-12-24T20:01:02Z",
+      "coins": [],
+      "hot": [
+        "etf"
+      ],
+      "id": "1ce50044b2865bd5"
+    },
     {
       "source": "The Block",
       "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
@@ -103,33 +113,6 @@
         "ban"
       ],
       "id": "eeba9a43a67c95f2"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
-      "link": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
-      "time": "2026-12-24T09:08:08Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [
-        "tariff"
-      ],
-      "id": "3f7812ff0a6cd150"
-    },
-    {
-      "source": "The Block",
-      "title": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
-      "link": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681",
-      "summary": "In July, Ondo and SBI Holdings announced a strategic partnership to tokenize Japanese equities through Ondo Global Markets",
-      "time": "2026-12-24T08:25:11Z",
-      "coins": [],
-      "hot": [
-        "etf",
-        "partnership"
-      ],
-      "id": "56b8d53cf4d2a8a2"
     }
   ],
   "movers": [],
