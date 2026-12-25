@@ -1,6 +1,6 @@
 {
   "_help": "Edit these to match you. exchange: binance or mexc. market: futures or spot. account_usdt: money you trade with.",
-  "exchange": "binance",
+  "exchange": "mexc",
   "market": "futures",
   "account_usdt": 100.0,
   "risk_per_trade_pct": 1.0,

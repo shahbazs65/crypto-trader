@@ -1,14 +1,62 @@
 {
-  "created": "2026-12-25T09:29:41Z",
+  "created": "2026-12-25T16:45:50Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "SUI",
-    "BTW",
-    "MU"
+    "SOXS",
+    "SPY",
+    "BTW"
   ],
   "items": [
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+      "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
+      "time": "2026-12-25T16:04:58Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "3a3a4bd45f795b1e"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "time": "2026-12-25T13:33:38Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "043a2bf5f6f78168"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+      "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts.",
+      "time": "2026-12-25T13:31:41Z",
+      "coins": [],
+      "hot": [
+        "exploit"
+      ],
+      "id": "81af5abef590f088"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+      "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
+      "time": "2026-12-25T09:42:25Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "9d1260268133d451"
+    },
     {
       "source": "Cointelegraph",
       "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
@@ -22,18 +70,6 @@
         "etf"
       ],
       "id": "ee9808a2de329a14"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "time": "2026-12-25T06:00:00Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "043a2bf5f6f78168"
     }
   ],
   "movers": [],
