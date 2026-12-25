@@ -1,14 +1,40 @@
 {
-  "created": "2026-12-25T16:45:50Z",
+  "created": "2026-12-25T21:44:35Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "SOXS",
-    "SPY",
-    "BTW"
+    "WLD",
+    "TAO",
+    "LINK"
   ],
   "items": [
+    {
+      "source": "The Block",
+      "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+      "link": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+      "summary": "This Christmas, we look back at 12 of the biggest stories that defined the crypto industry in 2026, from bitcoin's downturn to record hacks.",
+      "time": "2026-12-25T19:01:02Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [
+        "hack"
+      ],
+      "id": "2ee3530b4aaceba0"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+      "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
+      "time": "2026-12-25T18:00:00Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "8bef92f62ab31f86"
+    },
     {
       "source": "Cointelegraph",
       "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
@@ -44,32 +70,6 @@
         "exploit"
       ],
       "id": "81af5abef590f088"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-      "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
-      "time": "2026-12-25T09:42:25Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "9d1260268133d451"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-      "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
-      "time": "2026-12-25T08:44:07Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [
-        "etf"
-      ],
-      "id": "ee9808a2de329a14"
     }
   ],
   "movers": [],

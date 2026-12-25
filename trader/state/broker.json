@@ -329,7 +329,45 @@
       "mode": "paper",
       "reason": "stop",
       "id": "ANTHROPICUSDT-29"
+    },
+    {
+      "time": "2026-12-25T21:44:34Z",
+      "day": "2026-12-25",
+      "kind": "approved",
+      "fp": "mexc|futures|WLDUSDT|BUY|LIMIT|348.0|0.258|0.2558|0.2624|3.0",
+      "symbol": "WLDUSDT",
+      "reply": "AUTO PAPER (no real money)"
+    },
+    {
+      "time": "2026-12-25T21:44:34Z",
+      "day": "2026-12-25",
+      "kind": "opened",
+      "fp": "mexc|futures|WLDUSDT|BUY|LIMIT|348.0|0.258|0.2558|0.2624|3.0",
+      "symbol": "WLDUSDT",
+      "side": "long",
+      "qty": 348.0,
+      "price": 0.258,
+      "mode": "paper"
     }
   ],
-  "positions": []
+  "positions": [
+    {
+      "id": "WLDUSDT-32",
+      "symbol": "WLDUSDT",
+      "exchange": "mexc",
+      "market": "futures",
+      "side": "long",
+      "qty": 348.0,
+      "entry": 0.258,
+      "stop": 0.2558,
+      "target": 0.2624,
+      "leverage": 3.0,
+      "fee_pct": 0.02,
+      "mode": "paper",
+      "opened": "2026-12-25T21:44:34Z",
+      "opened_ms": 1798235074951,
+      "fp": "mexc|futures|WLDUSDT|BUY|LIMIT|348.0|0.258|0.2558|0.2624|3.0",
+      "auto": true
+    }
+  ]
 }
