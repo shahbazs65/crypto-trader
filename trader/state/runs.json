@@ -383,6 +383,12 @@
       "exchange": "mexc",
       "ok": true,
       "opened": false
+    },
+    {
+      "time": "2026-12-25T09:29:25Z",
+      "exchange": "binance",
+      "ok": true,
+      "opened": false
     }
   ]
 }

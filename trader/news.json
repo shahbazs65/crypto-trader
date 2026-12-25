@@ -1,93 +1,42 @@
 {
-  "created": "2026-12-25T02:30:39Z",
+  "created": "2026-12-25T09:29:41Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "PUMPFUN",
-    "ZEC",
-    "SOXL"
+    "SUI",
+    "BTW",
+    "MU"
   ],
   "items": [
     {
-      "source": "The Block",
-      "title": "The year in data: 5 charts that show how crypto changed in 2026",
-      "link": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
-      "summary": "Tracking crypto's biggest shifts, from ETF withdrawals and stalled stablecoin growth to prediction market records and corporate treasuries.",
-      "time": "2026-12-24T20:01:02Z",
-      "coins": [],
-      "hot": [
-        "etf"
-      ],
-      "id": "1ce50044b2865bd5"
-    },
-    {
-      "source": "The Block",
-      "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
-      "link": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
-      "summary": "Newer altcoin ETFs are showing strong investor demand despite their shorter trading histories.",
-      "time": "2026-12-24T17:01:02Z",
-      "coins": [
-        "SOL",
-        "ZEC"
-      ],
-      "hot": [
-        "etf"
-      ],
-      "id": "f804221565fcd9dc"
-    },
-    {
-      "source": "The Block",
-      "title": "One Token Is a Third of Tokenized Commodities",
-      "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
-      "summary": "One Share, Two Formats SEC staff opened a path last week for the same security to exist as both a traditional share and a token, with investors free to switch between the two. The first letter came on Dec. 15. It lets WisdomTree offer tokenized and traditional shares inside a single ETF. The shares ",
-      "time": "2026-12-24T17:00:00Z",
-      "coins": [],
-      "hot": [
-        "etf",
-        "sec"
-      ],
-      "id": "fa0cb48570f5046a"
-    },
-    {
       "source": "Cointelegraph",
-      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-      "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
-      "time": "2026-12-24T16:26:00Z",
+      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+      "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
+      "time": "2026-12-25T08:44:07Z",
       "coins": [
         "BTC"
       ],
       "hot": [
         "etf"
       ],
-      "id": "3f52218fae9f7f1b"
+      "id": "ee9808a2de329a14"
     },
     {
-      "source": "Decrypt",
-      "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
-      "link": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
-      "summary": "From an international affair scandal that shook Wall Street to AI agents finding religion and a $43 billion Bitcoin giveaway, 2026 was anything but a normal year in tech.",
-      "time": "2026-12-24T16:01:02Z",
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "time": "2026-12-25T06:00:00Z",
       "coins": [
         "BTC"
       ],
       "hot": [],
-      "id": "81c3651b0fc64f6c"
+      "id": "043a2bf5f6f78168"
     }
   ],
-  "movers": [
-    {
-      "symbol": "PUMPFUNUSDT",
-      "change_pct": 5.03,
-      "last": 0.00321
-    },
-    {
-      "symbol": "ZECUSDT",
-      "change_pct": 5.48,
-      "last": 810.67
-    }
-  ],
+  "movers": [],
   "errors": [
     "CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests)"
   ]
