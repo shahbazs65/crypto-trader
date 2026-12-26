@@ -1,35 +1,13 @@
 {
-  "created": "2026-12-26T07:56:53Z",
+  "created": "2026-12-26T14:37:12Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "UNI",
-    "SKYAI",
-    "ARB",
-    "XLM"
+    "BNB"
   ],
-  "items": [
-    {
-      "source": "Cointelegraph",
-      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-      "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
-      "time": "2026-12-25T21:50:46Z",
-      "coins": [
-        "ETH"
-      ],
-      "hot": [],
-      "id": "625f928363d3e61e"
-    }
-  ],
-  "movers": [
-    {
-      "symbol": "SKYAIUSDT",
-      "change_pct": 19.62,
-      "last": 0.0944
-    }
-  ],
+  "items": [],
+  "movers": [],
   "errors": [
     "CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests)"
   ]
