@@ -362,7 +362,45 @@
       "mode": "paper",
       "reason": "target",
       "id": "WLDUSDT-32"
+    },
+    {
+      "time": "2026-12-26T07:56:53Z",
+      "day": "2026-12-26",
+      "kind": "approved",
+      "fp": "mexc|futures|SKYAIUSDT|BUY|LIMIT|300.0|0.09512|0.09189|0.10158|3.0",
+      "symbol": "SKYAIUSDT",
+      "reply": "AUTO PAPER (no real money)"
+    },
+    {
+      "time": "2026-12-26T07:56:53Z",
+      "day": "2026-12-26",
+      "kind": "opened",
+      "fp": "mexc|futures|SKYAIUSDT|BUY|LIMIT|300.0|0.09512|0.09189|0.10158|3.0",
+      "symbol": "SKYAIUSDT",
+      "side": "long",
+      "qty": 300.0,
+      "price": 0.0944,
+      "mode": "paper"
     }
   ],
-  "positions": []
+  "positions": [
+    {
+      "id": "SKYAIUSDT-35",
+      "symbol": "SKYAIUSDT",
+      "exchange": "mexc",
+      "market": "futures",
+      "side": "long",
+      "qty": 300.0,
+      "entry": 0.0944,
+      "stop": 0.09189,
+      "target": 0.10158,
+      "leverage": 3.0,
+      "fee_pct": 0.02,
+      "mode": "paper",
+      "opened": "2026-12-26T07:56:53Z",
+      "opened_ms": 1798271813564,
+      "fp": "mexc|futures|SKYAIUSDT|BUY|LIMIT|300.0|0.09512|0.09189|0.10158|3.0",
+      "auto": true
+    }
+  ]
 }

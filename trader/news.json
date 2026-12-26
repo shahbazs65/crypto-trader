@@ -1,13 +1,13 @@
 {
-  "created": "2026-12-26T01:47:56Z",
+  "created": "2026-12-26T07:56:53Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "ENA",
-    "PUMPFUN",
-    "AT",
-    "LTC"
+    "UNI",
+    "SKYAI",
+    "ARB",
+    "XLM"
   ],
   "items": [
     {
@@ -21,52 +21,13 @@
       ],
       "hot": [],
       "id": "625f928363d3e61e"
-    },
-    {
-      "source": "The Block",
-      "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
-      "link": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
-      "summary": "This Christmas, we look back at 12 of the biggest stories that defined the crypto industry in 2026, from bitcoin's downturn to record hacks.",
-      "time": "2026-12-25T19:01:02Z",
-      "coins": [
-        "BTC",
-        "AT"
-      ],
-      "hot": [
-        "hack"
-      ],
-      "id": "2ee3530b4aaceba0"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
-      "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
-      "time": "2026-12-25T18:00:00Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "8bef92f62ab31f86"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-      "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
-      "time": "2026-12-25T16:04:58Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "3a3a4bd45f795b1e"
     }
   ],
   "movers": [
     {
-      "symbol": "ATUSDT",
-      "change_pct": 27.43,
-      "last": 0.06016
+      "symbol": "SKYAIUSDT",
+      "change_pct": 19.62,
+      "last": 0.0944
     }
   ],
   "errors": [
