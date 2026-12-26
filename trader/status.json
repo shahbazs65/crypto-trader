@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-26T19:05:54Z",
+  "time": "2026-12-26T22:45:39Z",
   "exchange": "mexc",
   "reach": {
     "binance": "HTTP 451 from https://fapi.binance.com/fapi/v1/ticker/24hr. This exchange may be blocked on your network or in your country. Try a VPN or the other exchange.",
     "mexc": "ok"
   },
   "ok": true,
-  "output": "AUTOPILOT  MEXC futures  |  27 Dec 00:05 PKT (19:05 UTC)\n\n[1/6] Open positions\n  No open positions.\n\n[2/6] Scanning the top 40 pairs (15m candles)...\n  0 setups on 38 pairs; analysing the best 0.\n\n[3/6] Entry, exit, odds, crowding, size and risk for each...\n\n[4/6] Best idea\n  No trade passes every check right now. That is a good answer: no edge, no trade.\n\n[5/6] News\n  NEWS for BTC, ETH, SOL (last 12 h, new only)\n  \n  No new headlines about your coins.\n  \n  (CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests))\n  \n  A headline is not a trade. Big news means big wicks: widen stops or stay out.\n\n[6/6] Alerts\n  Nothing rang. 0 alert(s) waiting.\n\nSaved trader/autopilot.json. Nothing was ordered: you decide.\n"
+  "output": "AUTOPILOT  MEXC futures  |  27 Dec 03:45 PKT (22:45 UTC)\n\n[1/6] Open positions\n  No open positions.\n\n[2/6] Scanning the top 40 pairs (15m candles)...\n  2 setups on 38 pairs; analysing the best 2.\n\n[3/6] Entry, exit, odds, crowding, size and risk for each...\n  ANTHROPICUSDT short breakdown NEGATIVE     win 28%, -0.35R\n  PEPEUSDT     long  bounce    COIN FLIP    win 35%, -0.01R\n\n[4/6] Best idea\n  No trade passes every check right now. That is a good answer: no edge, no trade.\n\n[5/6] News\n  NEWS for BTC, ETH, SOL, PEPE, ANTHROPIC (last 12 h, new only)\n  \n  - 27 Dec 00:09 PKT | The Block | market [!] hack\n    North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ\n    https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856\n  \n  (CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests))\n  \n  A headline is not a trade. Big news means big wicks: widen stops or stay out.\n\n[6/6] Alerts\n  Nothing rang. 0 alert(s) waiting.\n\nSaved trader/autopilot.json. Nothing was ordered: you decide.\n"
 }
