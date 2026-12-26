@@ -348,26 +348,21 @@
       "qty": 348.0,
       "price": 0.258,
       "mode": "paper"
-    }
-  ],
-  "positions": [
+    },
     {
-      "id": "WLDUSDT-32",
+      "time": "2026-12-26T01:47:37Z",
+      "day": "2026-12-26",
+      "kind": "closed",
       "symbol": "WLDUSDT",
-      "exchange": "mexc",
-      "market": "futures",
       "side": "long",
       "qty": 348.0,
       "entry": 0.258,
-      "stop": 0.2558,
-      "target": 0.2624,
-      "leverage": 3.0,
-      "fee_pct": 0.02,
+      "price": 0.2624,
+      "pnl_usdt": 1.495,
       "mode": "paper",
-      "opened": "2026-12-25T21:44:34Z",
-      "opened_ms": 1798235074951,
-      "fp": "mexc|futures|WLDUSDT|BUY|LIMIT|348.0|0.258|0.2558|0.2624|3.0",
-      "auto": true
+      "reason": "target",
+      "id": "WLDUSDT-32"
     }
-  ]
+  ],
+  "positions": []
 }

@@ -1,3 +1,72 @@
 {
-  "orders": []
+  "orders": [
+    {
+      "symbol": "ENAUSDT",
+      "side": "long",
+      "trigger": 0.1322,
+      "plan": {
+        "side": "long",
+        "entry": 0.1322,
+        "stop": 0.1311,
+        "target": 0.1344,
+        "risk_pct": 0.832,
+        "reward_pct": 1.664,
+        "reward_risk": 2.0,
+        "reward_risk_after_fees": 1.86,
+        "breakeven_winrate_pct": 34.9,
+        "fee_pct_per_side": 0.02,
+        "atr": 0.0007332210114159917,
+        "leverage": 3.0,
+        "liquidation_est": 0.08879433333333335,
+        "liq_distance_pct": 32.83,
+        "stop_to_liq_ratio": 39.47,
+        "symbol": "ENAUSDT",
+        "exchange": "mexc",
+        "market": "futures",
+        "interval": "15m",
+        "stop_rule": "atr:1.5",
+        "target_rule": "r:2",
+        "created": "2026-12-26T01:47:51Z",
+        "warnings": []
+      },
+      "verdict": "SLIGHT EDGE",
+      "win_pct": 42.0,
+      "created": "2026-12-26T01:47:56Z",
+      "expires_ms": 1798264057387
+    },
+    {
+      "symbol": "PUMPFUNUSDT",
+      "side": "long",
+      "trigger": 0.003195,
+      "plan": {
+        "side": "long",
+        "entry": 0.003195,
+        "stop": 0.003168,
+        "target": 0.003249,
+        "risk_pct": 0.839,
+        "reward_pct": 1.679,
+        "reward_risk": 2.0,
+        "reward_risk_after_fees": 1.86,
+        "breakeven_winrate_pct": 34.9,
+        "fee_pct_per_side": 0.02,
+        "atr": 1.7880544068667084e-05,
+        "leverage": 3.0,
+        "liquidation_est": 0.002145975,
+        "liq_distance_pct": 32.83,
+        "stop_to_liq_ratio": 39.11,
+        "symbol": "PUMPFUNUSDT",
+        "exchange": "mexc",
+        "market": "futures",
+        "interval": "15m",
+        "stop_rule": "atr:1.5",
+        "target_rule": "r:2",
+        "created": "2026-12-26T01:47:53Z",
+        "warnings": []
+      },
+      "verdict": "SLIGHT EDGE",
+      "win_pct": 41.6,
+      "created": "2026-12-26T01:47:56Z",
+      "expires_ms": 1798264057387
+    }
+  ]
 }

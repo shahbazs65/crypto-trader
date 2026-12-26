@@ -1,14 +1,27 @@
 {
-  "created": "2026-12-25T21:44:35Z",
+  "created": "2026-12-26T01:47:56Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "WLD",
-    "TAO",
-    "LINK"
+    "ENA",
+    "PUMPFUN",
+    "AT",
+    "LTC"
   ],
   "items": [
+    {
+      "source": "Cointelegraph",
+      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+      "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
+      "time": "2026-12-25T21:50:46Z",
+      "coins": [
+        "ETH"
+      ],
+      "hot": [],
+      "id": "625f928363d3e61e"
+    },
     {
       "source": "The Block",
       "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
@@ -16,7 +29,8 @@
       "summary": "This Christmas, we look back at 12 of the biggest stories that defined the crypto industry in 2026, from bitcoin's downturn to record hacks.",
       "time": "2026-12-25T19:01:02Z",
       "coins": [
-        "BTC"
+        "BTC",
+        "AT"
       ],
       "hot": [
         "hack"
@@ -46,33 +60,15 @@
       ],
       "hot": [],
       "id": "3a3a4bd45f795b1e"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "time": "2026-12-25T13:33:38Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "043a2bf5f6f78168"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
-      "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts.",
-      "time": "2026-12-25T13:31:41Z",
-      "coins": [],
-      "hot": [
-        "exploit"
-      ],
-      "id": "81af5abef590f088"
     }
   ],
-  "movers": [],
+  "movers": [
+    {
+      "symbol": "ATUSDT",
+      "change_pct": 27.43,
+      "last": 0.06016
+    }
+  ],
   "errors": [
     "CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests)"
   ]
