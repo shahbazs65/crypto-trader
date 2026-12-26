@@ -1,10 +1,9 @@
 {
-  "created": "2026-12-26T14:37:12Z",
+  "created": "2026-12-26T19:06:00Z",
   "coins": [
     "BTC",
     "ETH",
-    "SOL",
-    "BNB"
+    "SOL"
   ],
   "items": [],
   "movers": [],
