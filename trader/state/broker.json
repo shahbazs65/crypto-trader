@@ -447,25 +447,58 @@
       "qty": 690.0,
       "price": 0.12913,
       "mode": "paper"
+    },
+    {
+      "time": "2026-12-27T15:40:11Z",
+      "day": "2026-12-27",
+      "kind": "closed",
+      "symbol": "ENAUSDT",
+      "side": "long",
+      "qty": 690.0,
+      "entry": 0.12913,
+      "price": 0.13104,
+      "pnl_usdt": 1.282,
+      "mode": "paper",
+      "reason": "target",
+      "id": "ENAUSDT-41"
+    },
+    {
+      "time": "2026-12-27T15:40:29Z",
+      "day": "2026-12-27",
+      "kind": "approved",
+      "fp": "mexc|futures|BEATUSDT|BUY|LIMIT|644.0|0.05295|0.05142|0.05601|3.0",
+      "symbol": "BEATUSDT",
+      "reply": "AUTO PAPER (no real money)"
+    },
+    {
+      "time": "2026-12-27T15:40:29Z",
+      "day": "2026-12-27",
+      "kind": "opened",
+      "fp": "mexc|futures|BEATUSDT|BUY|LIMIT|644.0|0.05295|0.05142|0.05601|3.0",
+      "symbol": "BEATUSDT",
+      "side": "long",
+      "qty": 644.0,
+      "price": 0.053,
+      "mode": "paper"
     }
   ],
   "positions": [
     {
-      "id": "ENAUSDT-41",
-      "symbol": "ENAUSDT",
+      "id": "BEATUSDT-44",
+      "symbol": "BEATUSDT",
       "exchange": "mexc",
       "market": "futures",
       "side": "long",
-      "qty": 690.0,
-      "entry": 0.12913,
-      "stop": 0.12818,
-      "target": 0.13104,
+      "qty": 644.0,
+      "entry": 0.053,
+      "stop": 0.05142,
+      "target": 0.05601,
       "leverage": 3.0,
       "fee_pct": 0.02,
       "mode": "paper",
-      "opened": "2026-12-27T08:44:10Z",
-      "opened_ms": 1798361050708,
-      "fp": "mexc|futures|ENAUSDT|BUY|LIMIT|690.0|0.12913|0.12818|0.13104|3.0",
+      "opened": "2026-12-27T15:40:29Z",
+      "opened_ms": 1798386029848,
+      "fp": "mexc|futures|BEATUSDT|BUY|LIMIT|644.0|0.05295|0.05142|0.05601|3.0",
       "auto": true
     }
   ]
