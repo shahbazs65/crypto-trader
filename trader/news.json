@@ -1,14 +1,27 @@
 {
-  "created": "2026-12-27T20:00:10Z",
+  "created": "2026-12-27T23:33:08Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "PUMPFUN",
-    "SKYAI",
-    "ZEC"
+    "AVAX",
+    "ADA",
+    "DOGE",
+    "BNB"
   ],
   "items": [
+    {
+      "source": "The Block",
+      "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
+      "summary": "Miner revenue hit an all-time low earlier this month, per Luxor's hashprice estimate, as more and more BTC miners pivot to AI.",
+      "time": "2026-12-27T21:20:35Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "d5eed9736cce90ac"
+    },
     {
       "source": "The Block",
       "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
@@ -49,13 +62,7 @@
       "id": "81f2ad03218a363f"
     }
   ],
-  "movers": [
-    {
-      "symbol": "PUMPFUNUSDT",
-      "change_pct": 6.6,
-      "last": 0.003359
-    }
-  ],
+  "movers": [],
   "errors": [
     "CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests)"
   ]

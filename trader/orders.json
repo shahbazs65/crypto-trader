@@ -1,34 +1,36 @@
 {
-  "created": "2026-12-27T15:40:29Z",
+  "created": "2026-12-27T23:33:08Z",
   "source": "autopilot",
   "orders": [
     {
       "exchange": "mexc",
       "market": "futures",
-      "symbol": "BEATUSDT",
-      "side": "BUY",
-      "position": "long",
+      "symbol": "AVAXUSDT",
+      "side": "SELL",
+      "position": "short",
       "type": "LIMIT",
-      "qty": 644.0,
-      "price": 0.05295,
-      "entry_ref": 0.05295,
-      "stop_loss": 0.05142,
-      "take_profit": 0.05601,
+      "qty": 15.8,
+      "price": 5.668,
+      "entry_ref": 5.668,
+      "stop_loss": 5.711,
+      "take_profit": 5.581,
       "leverage": 3.0,
       "margin_mode": "isolated",
-      "notional_usdt": 34.1,
-      "margin_usdt": 11.37,
-      "max_loss_usdt": 1.0,
-      "max_loss_pct_of_account": 1.0,
-      "reward_usdt": 1.96,
-      "reward_risk_after_fees": 1.96,
-      "liquidation_est": 0.03556475,
+      "notional_usdt": 89.55,
+      "margin_usdt": 29.85,
+      "max_loss_usdt": 0.72,
+      "max_loss_pct_of_account": 0.72,
+      "reward_usdt": 1.34,
+      "reward_risk_after_fees": 1.85,
+      "liquidation_est": 7.528993333333334,
       "fee_pct_per_side": 0.02,
       "account_usdt": 100.0,
-      "notes": [],
-      "created": "2026-12-27T15:40:27Z",
-      "contracts": 644,
-      "contract_size": 1.0
+      "notes": [
+        "size capped so margin stays under 30% of the account ($30.00)"
+      ],
+      "created": "2026-12-27T23:33:07Z",
+      "contracts": 158,
+      "contract_size": 0.1
     }
   ]
 }
