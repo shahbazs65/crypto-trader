@@ -8,6 +8,15 @@
       "symbol": "ETHUSDT",
       "fails": [],
       "source": "autopilot"
+    },
+    {
+      "day": "2026-12-27",
+      "time": "2026-12-27T08:44:10Z",
+      "fingerprint": "mexc|futures|ENAUSDT|BUY|LIMIT|690.0|0.12913|0.12818|0.13104|3.0",
+      "verdict": "PASS",
+      "symbol": "ENAUSDT",
+      "fails": [],
+      "source": "autopilot"
     }
   ]
 }

@@ -414,25 +414,58 @@
       "qty": 0.05,
       "price": 1582.1,
       "mode": "paper"
+    },
+    {
+      "time": "2026-12-27T08:43:52Z",
+      "day": "2026-12-27",
+      "kind": "closed",
+      "symbol": "ETHUSDT",
+      "side": "long",
+      "qty": 0.05,
+      "entry": 1582.1,
+      "price": 1576.4,
+      "pnl_usdt": -0.3166,
+      "mode": "paper",
+      "reason": "stop",
+      "id": "ETHUSDT-38"
+    },
+    {
+      "time": "2026-12-27T08:44:10Z",
+      "day": "2026-12-27",
+      "kind": "approved",
+      "fp": "mexc|futures|ENAUSDT|BUY|LIMIT|690.0|0.12913|0.12818|0.13104|3.0",
+      "symbol": "ENAUSDT",
+      "reply": "AUTO PAPER (no real money)"
+    },
+    {
+      "time": "2026-12-27T08:44:10Z",
+      "day": "2026-12-27",
+      "kind": "opened",
+      "fp": "mexc|futures|ENAUSDT|BUY|LIMIT|690.0|0.12913|0.12818|0.13104|3.0",
+      "symbol": "ENAUSDT",
+      "side": "long",
+      "qty": 690.0,
+      "price": 0.12913,
+      "mode": "paper"
     }
   ],
   "positions": [
     {
-      "id": "ETHUSDT-38",
-      "symbol": "ETHUSDT",
+      "id": "ENAUSDT-41",
+      "symbol": "ENAUSDT",
       "exchange": "mexc",
       "market": "futures",
       "side": "long",
-      "qty": 0.05,
-      "entry": 1582.1,
-      "stop": 1576.4,
-      "target": 1593.47,
+      "qty": 690.0,
+      "entry": 0.12913,
+      "stop": 0.12818,
+      "target": 0.13104,
       "leverage": 3.0,
       "fee_pct": 0.02,
       "mode": "paper",
-      "opened": "2026-12-27T02:06:52Z",
-      "opened_ms": 1798337212489,
-      "fp": "mexc|futures|ETHUSDT|BUY|LIMIT|0.05|1582.09|1576.4|1593.47|3.0",
+      "opened": "2026-12-27T08:44:10Z",
+      "opened_ms": 1798361050708,
+      "fp": "mexc|futures|ENAUSDT|BUY|LIMIT|690.0|0.12913|0.12818|0.13104|3.0",
       "auto": true
     }
   ]

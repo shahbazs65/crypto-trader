@@ -1,27 +1,13 @@
 {
-  "created": "2026-12-27T02:06:52Z",
+  "created": "2026-12-27T08:44:10Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "ARB",
-    "BNB",
-    "STRK"
+    "ENA",
+    "WLD"
   ],
-  "items": [
-    {
-      "source": "The Block",
-      "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
-      "link": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
-      "summary": "The hackers also accessed sensitive data from investors, founders, and staff of other crypto companies, including Tether.",
-      "time": "2026-12-26T19:09:56Z",
-      "coins": [],
-      "hot": [
-        "hack"
-      ],
-      "id": "a5a638c276e083b0"
-    }
-  ],
+  "items": [],
   "movers": [],
   "errors": [
     "CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests)"
