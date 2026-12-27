@@ -480,26 +480,21 @@
       "qty": 644.0,
       "price": 0.053,
       "mode": "paper"
-    }
-  ],
-  "positions": [
+    },
     {
-      "id": "BEATUSDT-44",
+      "time": "2026-12-27T19:59:46Z",
+      "day": "2026-12-27",
+      "kind": "closed",
       "symbol": "BEATUSDT",
-      "exchange": "mexc",
-      "market": "futures",
       "side": "long",
       "qty": 644.0,
       "entry": 0.053,
-      "stop": 0.05142,
-      "target": 0.05601,
-      "leverage": 3.0,
-      "fee_pct": 0.02,
+      "price": 0.05142,
+      "pnl_usdt": -1.031,
       "mode": "paper",
-      "opened": "2026-12-27T15:40:29Z",
-      "opened_ms": 1798386029848,
-      "fp": "mexc|futures|BEATUSDT|BUY|LIMIT|644.0|0.05295|0.05142|0.05601|3.0",
-      "auto": true
+      "reason": "stop",
+      "id": "BEATUSDT-44"
     }
-  ]
+  ],
+  "positions": []
 }
