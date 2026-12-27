@@ -1,11 +1,11 @@
 {
   "verdicts": [
     {
-      "day": "2026-12-26",
-      "time": "2026-12-26T07:56:53Z",
-      "fingerprint": "mexc|futures|SKYAIUSDT|BUY|LIMIT|300.0|0.09512|0.09189|0.10158|3.0",
+      "day": "2026-12-27",
+      "time": "2026-12-27T02:06:52Z",
+      "fingerprint": "mexc|futures|ETHUSDT|BUY|LIMIT|0.05|1582.09|1576.4|1593.47|3.0",
       "verdict": "PASS",
-      "symbol": "SKYAIUSDT",
+      "symbol": "ETHUSDT",
       "fails": [],
       "source": "autopilot"
     }

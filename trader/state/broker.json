@@ -395,7 +395,45 @@
       "mode": "paper",
       "reason": "target",
       "id": "SKYAIUSDT-35"
+    },
+    {
+      "time": "2026-12-27T02:06:52Z",
+      "day": "2026-12-27",
+      "kind": "approved",
+      "fp": "mexc|futures|ETHUSDT|BUY|LIMIT|0.05|1582.09|1576.4|1593.47|3.0",
+      "symbol": "ETHUSDT",
+      "reply": "AUTO PAPER (no real money)"
+    },
+    {
+      "time": "2026-12-27T02:06:52Z",
+      "day": "2026-12-27",
+      "kind": "opened",
+      "fp": "mexc|futures|ETHUSDT|BUY|LIMIT|0.05|1582.09|1576.4|1593.47|3.0",
+      "symbol": "ETHUSDT",
+      "side": "long",
+      "qty": 0.05,
+      "price": 1582.1,
+      "mode": "paper"
     }
   ],
-  "positions": []
+  "positions": [
+    {
+      "id": "ETHUSDT-38",
+      "symbol": "ETHUSDT",
+      "exchange": "mexc",
+      "market": "futures",
+      "side": "long",
+      "qty": 0.05,
+      "entry": 1582.1,
+      "stop": 1576.4,
+      "target": 1593.47,
+      "leverage": 3.0,
+      "fee_pct": 0.02,
+      "mode": "paper",
+      "opened": "2026-12-27T02:06:52Z",
+      "opened_ms": 1798337212489,
+      "fp": "mexc|futures|ETHUSDT|BUY|LIMIT|0.05|1582.09|1576.4|1593.47|3.0",
+      "auto": true
+    }
+  ]
 }
