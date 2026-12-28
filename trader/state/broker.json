@@ -513,26 +513,21 @@
       "qty": 15.8,
       "price": 5.668,
       "mode": "paper"
-    }
-  ],
-  "positions": [
+    },
     {
-      "id": "AVAXUSDT-47",
+      "time": "2026-12-28T03:17:36Z",
+      "day": "2026-12-28",
+      "kind": "closed",
       "symbol": "AVAXUSDT",
-      "exchange": "mexc",
-      "market": "futures",
       "side": "short",
       "qty": 15.8,
       "entry": 5.668,
-      "stop": 5.711,
-      "target": 5.581,
-      "leverage": 3.0,
-      "fee_pct": 0.02,
+      "price": 5.711,
+      "pnl_usdt": -0.7154,
       "mode": "paper",
-      "opened": "2026-12-27T23:33:08Z",
-      "opened_ms": 1798414388408,
-      "fp": "mexc|futures|AVAXUSDT|SELL|LIMIT|15.8|5.668|5.711|5.581|3.0",
-      "auto": true
+      "reason": "stop",
+      "id": "AVAXUSDT-47"
     }
-  ]
+  ],
+  "positions": []
 }

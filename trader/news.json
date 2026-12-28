@@ -1,15 +1,30 @@
 {
-  "created": "2026-12-27T23:33:08Z",
+  "created": "2026-12-28T03:17:56Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "AVAX",
-    "ADA",
-    "DOGE",
-    "BNB"
+    "XRP",
+    "TAO",
+    "BIGTIME"
   ],
   "items": [
+    {
+      "source": "Cointelegraph",
+      "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+      "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.",
+      "time": "2026-12-28T01:41:23Z",
+      "coins": [
+        "BTC",
+        "ETH"
+      ],
+      "hot": [
+        "exploit",
+        "hack"
+      ],
+      "id": "38781698eb3c0eb7"
+    },
     {
       "source": "The Block",
       "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
@@ -36,33 +51,15 @@
         "etf"
       ],
       "id": "7d6759f269e3c192"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "The West is building walls. Build your plan B first",
-      "link": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "I sold my apartment and moved my savings into Bitcoin, but taking my money with me turned out to be easier than finding a place to call home.",
-      "time": "2026-12-27T14:00:00Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "c3599bfe2f992c0a"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
-      "link": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
-      "time": "2026-12-27T12:00:00Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "81f2ad03218a363f"
     }
   ],
-  "movers": [],
+  "movers": [
+    {
+      "symbol": "BIGTIMEUSDT",
+      "change_pct": -7.83,
+      "last": 0.004506
+    }
+  ],
   "errors": [
     "CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests)"
   ]
