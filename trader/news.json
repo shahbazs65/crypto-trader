@@ -1,14 +1,60 @@
 {
-  "created": "2026-12-28T03:17:56Z",
+  "created": "2026-12-28T12:00:26Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "XRP",
-    "TAO",
-    "BIGTIME"
+    "ARB"
   ],
   "items": [
+    {
+      "source": "Cointelegraph",
+      "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
+      "link": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets.",
+      "time": "2026-12-28T10:36:35Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "e80278675ee6d8a1"
+    },
+    {
+      "source": "The Block",
+      "title": "Mt. Gox moves $1.66 billion worth of bitcoin to fresh wallets after six-month pause",
+      "link": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
+      "summary": "The receiving wallets have since forwarded the bitcoin to other fresh addresses with no prior transaction history.",
+      "time": "2026-12-28T07:01:42Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "f49f005fcda1565e"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "time": "2026-12-28T06:00:00Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "043a2bf5f6f78168"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+      "link": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years.",
+      "time": "2026-12-28T03:28:24Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "29fa278b605824f4"
+    },
     {
       "source": "Cointelegraph",
       "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
@@ -24,40 +70,13 @@
         "hack"
       ],
       "id": "38781698eb3c0eb7"
-    },
-    {
-      "source": "The Block",
-      "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
-      "summary": "Miner revenue hit an all-time low earlier this month, per Luxor's hashprice estimate, as more and more BTC miners pivot to AI.",
-      "time": "2026-12-27T21:20:35Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "d5eed9736cce90ac"
-    },
-    {
-      "source": "The Block",
-      "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
-      "link": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
-      "summary": "Bitcoin and Ethereum ETFs saw modest inflows, but Grayscale's Zcash ETF outperformed all crypto funds last trading week.",
-      "time": "2026-12-27T18:59:19Z",
-      "coins": [
-        "BTC",
-        "ETH"
-      ],
-      "hot": [
-        "etf"
-      ],
-      "id": "7d6759f269e3c192"
     }
   ],
   "movers": [
     {
-      "symbol": "BIGTIMEUSDT",
-      "change_pct": -7.83,
-      "last": 0.004506
+      "symbol": "ARBUSDT",
+      "change_pct": -8.23,
+      "last": 0.09524
     }
   ],
   "errors": [

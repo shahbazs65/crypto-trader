@@ -527,7 +527,45 @@
       "mode": "paper",
       "reason": "stop",
       "id": "AVAXUSDT-47"
+    },
+    {
+      "time": "2026-12-28T12:00:25Z",
+      "day": "2026-12-28",
+      "kind": "approved",
+      "fp": "mexc|futures|ARBUSDT|SELL|LIMIT|944.0|0.0953|0.09612|0.09367|3.0",
+      "symbol": "ARBUSDT",
+      "reply": "AUTO PAPER (no real money)"
+    },
+    {
+      "time": "2026-12-28T12:00:25Z",
+      "day": "2026-12-28",
+      "kind": "opened",
+      "fp": "mexc|futures|ARBUSDT|SELL|LIMIT|944.0|0.0953|0.09612|0.09367|3.0",
+      "symbol": "ARBUSDT",
+      "side": "short",
+      "qty": 944.0,
+      "price": 0.0953,
+      "mode": "paper"
     }
   ],
-  "positions": []
+  "positions": [
+    {
+      "id": "ARBUSDT-50",
+      "symbol": "ARBUSDT",
+      "exchange": "mexc",
+      "market": "futures",
+      "side": "short",
+      "qty": 944.0,
+      "entry": 0.0953,
+      "stop": 0.09612,
+      "target": 0.09367,
+      "leverage": 3.0,
+      "fee_pct": 0.02,
+      "mode": "paper",
+      "opened": "2026-12-28T12:00:25Z",
+      "opened_ms": 1798459225601,
+      "fp": "mexc|futures|ARBUSDT|SELL|LIMIT|944.0|0.0953|0.09612|0.09367|3.0",
+      "auto": true
+    }
+  ]
 }

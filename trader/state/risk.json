@@ -1,38 +1,11 @@
 {
   "verdicts": [
     {
-      "day": "2026-12-27",
-      "time": "2026-12-27T02:06:52Z",
-      "fingerprint": "mexc|futures|ETHUSDT|BUY|LIMIT|0.05|1582.09|1576.4|1593.47|3.0",
+      "day": "2026-12-28",
+      "time": "2026-12-28T12:00:25Z",
+      "fingerprint": "mexc|futures|ARBUSDT|SELL|LIMIT|944.0|0.0953|0.09612|0.09367|3.0",
       "verdict": "PASS",
-      "symbol": "ETHUSDT",
-      "fails": [],
-      "source": "autopilot"
-    },
-    {
-      "day": "2026-12-27",
-      "time": "2026-12-27T08:44:10Z",
-      "fingerprint": "mexc|futures|ENAUSDT|BUY|LIMIT|690.0|0.12913|0.12818|0.13104|3.0",
-      "verdict": "PASS",
-      "symbol": "ENAUSDT",
-      "fails": [],
-      "source": "autopilot"
-    },
-    {
-      "day": "2026-12-27",
-      "time": "2026-12-27T15:40:29Z",
-      "fingerprint": "mexc|futures|BEATUSDT|BUY|LIMIT|644.0|0.05295|0.05142|0.05601|3.0",
-      "verdict": "PASS",
-      "symbol": "BEATUSDT",
-      "fails": [],
-      "source": "autopilot"
-    },
-    {
-      "day": "2026-12-27",
-      "time": "2026-12-27T23:33:08Z",
-      "fingerprint": "mexc|futures|AVAXUSDT|SELL|LIMIT|15.8|5.668|5.711|5.581|3.0",
-      "verdict": "PASS",
-      "symbol": "AVAXUSDT",
+      "symbol": "ARBUSDT",
       "fails": [],
       "source": "autopilot"
     }
