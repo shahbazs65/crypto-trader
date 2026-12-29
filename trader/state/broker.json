@@ -560,7 +560,45 @@
       "mode": "paper",
       "reason": "stop",
       "id": "ARBUSDT-50"
+    },
+    {
+      "time": "2026-12-29T04:12:40Z",
+      "day": "2026-12-29",
+      "kind": "approved",
+      "fp": "mexc|futures|SUIUSDT|SELL|LIMIT|160.0|0.5624|0.5671|0.5531|3.0",
+      "symbol": "SUIUSDT",
+      "reply": "AUTO PAPER (no real money)"
+    },
+    {
+      "time": "2026-12-29T04:12:40Z",
+      "day": "2026-12-29",
+      "kind": "opened",
+      "fp": "mexc|futures|SUIUSDT|SELL|LIMIT|160.0|0.5624|0.5671|0.5531|3.0",
+      "symbol": "SUIUSDT",
+      "side": "short",
+      "qty": 160.0,
+      "price": 0.5624,
+      "mode": "paper"
     }
   ],
-  "positions": []
+  "positions": [
+    {
+      "id": "SUIUSDT-53",
+      "symbol": "SUIUSDT",
+      "exchange": "mexc",
+      "market": "futures",
+      "side": "short",
+      "qty": 160.0,
+      "entry": 0.5624,
+      "stop": 0.5671,
+      "target": 0.5531,
+      "leverage": 3.0,
+      "fee_pct": 0.02,
+      "mode": "paper",
+      "opened": "2026-12-29T04:12:40Z",
+      "opened_ms": 1798517560003,
+      "fp": "mexc|futures|SUIUSDT|SELL|LIMIT|160.0|0.5624|0.5671|0.5531|3.0",
+      "auto": true
+    }
+  ]
 }

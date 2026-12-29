@@ -1,14 +1,29 @@
 {
-  "created": "2026-12-28T22:07:13Z",
+  "created": "2026-12-29T04:12:40Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "MAGMA",
-    "SOXS",
-    "SOXL"
+    "SUI",
+    "PEPE",
+    "WLD",
+    "EWY"
   ],
   "items": [
+    {
+      "source": "Cointelegraph",
+      "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+      "link": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Nearly two-thirds of the loans are backed by Kelp DAO’s rsETH, the token at the center of April’s $292 million exploit.",
+      "time": "2026-12-29T00:20:45Z",
+      "coins": [
+        "ETH"
+      ],
+      "hot": [
+        "exploit"
+      ],
+      "id": "a3f599294fda487d"
+    },
     {
       "source": "Cointelegraph",
       "title": "Here’s what happened in crypto today",
@@ -113,59 +128,13 @@
       ],
       "hot": [],
       "id": "0e97bd79cdf965d6"
-    },
-    {
-      "source": "The Block",
-      "title": "Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC",
-      "link": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923",
-      "summary": "Strategy and Strive take different approaches to deploying capital as both sell more common stock.",
-      "time": "2026-12-28T15:58:28Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "151aa34b8b8759f7"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
-      "link": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Strategy raised $300 million through common stock sales, using the proceeds to repurchase preferred shares and add $57.4 million to its cash balance.",
-      "time": "2026-12-28T14:17:03Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "cd45c4399824874a"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
-      "link": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets.",
-      "time": "2026-12-28T10:36:35Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "e80278675ee6d8a1"
     }
   ],
   "movers": [
     {
-      "symbol": "MAGMAUSDT",
-      "change_pct": 61.14,
-      "last": 1.1868
-    },
-    {
-      "symbol": "SOXSUSDT",
-      "change_pct": -5.56,
-      "last": 36.17
-    },
-    {
-      "symbol": "SOXLUSDT",
-      "change_pct": 5.1,
-      "last": 39.29
+      "symbol": "WLDUSDT",
+      "change_pct": 5.98,
+      "last": 0.255
     }
   ],
   "errors": [
