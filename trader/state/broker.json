@@ -579,26 +579,21 @@
       "qty": 160.0,
       "price": 0.5624,
       "mode": "paper"
-    }
-  ],
-  "positions": [
+    },
     {
-      "id": "SUIUSDT-53",
+      "time": "2026-12-29T12:28:41Z",
+      "day": "2026-12-29",
+      "kind": "closed",
       "symbol": "SUIUSDT",
-      "exchange": "mexc",
-      "market": "futures",
       "side": "short",
       "qty": 160.0,
       "entry": 0.5624,
-      "stop": 0.5671,
-      "target": 0.5531,
-      "leverage": 3.0,
-      "fee_pct": 0.02,
+      "price": 0.5531,
+      "pnl_usdt": 1.4523,
       "mode": "paper",
-      "opened": "2026-12-29T04:12:40Z",
-      "opened_ms": 1798517560003,
-      "fp": "mexc|futures|SUIUSDT|SELL|LIMIT|160.0|0.5624|0.5671|0.5531|3.0",
-      "auto": true
+      "reason": "target",
+      "id": "SUIUSDT-53"
     }
-  ]
+  ],
+  "positions": []
 }

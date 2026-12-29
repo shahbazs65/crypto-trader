@@ -1,140 +1,76 @@
 {
-  "created": "2026-12-29T04:12:40Z",
+  "created": "2026-12-29T12:28:59Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "SUI",
-    "PEPE",
-    "WLD",
-    "EWY"
+    "PUMPFUN",
+    "SNXX",
+    "KORU",
+    "MAGMA"
   ],
   "items": [
     {
       "source": "Cointelegraph",
-      "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
-      "link": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Nearly two-thirds of the loans are backed by Kelp DAO’s rsETH, the token at the center of April’s $292 million exploit.",
-      "time": "2026-12-29T00:20:45Z",
-      "coins": [
-        "ETH"
-      ],
-      "hot": [
-        "exploit"
-      ],
-      "id": "a3f599294fda487d"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "time": "2026-12-28T21:59:07Z",
+      "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+      "link": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Kazakhstan is adding Bitcoin from its first strategic mining project to its national crypto reserve, whose current size remains unclear.",
+      "time": "2026-12-29T12:11:54Z",
       "coins": [
         "BTC"
       ],
       "hot": [],
-      "id": "043a2bf5f6f78168"
+      "id": "5572cd493abafaf5"
     },
     {
       "source": "Cointelegraph",
-      "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-      "link": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks.",
-      "time": "2026-12-28T20:56:12Z",
+      "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
+      "link": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Bitcoin rebounded 25% from its December low of $40,800, but investors continued to realize losses as previously purchased coins changed hands at lower prices.",
+      "time": "2026-12-29T11:00:20Z",
       "coins": [
-        "ETH"
+        "BTC"
       ],
-      "hot": [
-        "exploit"
-      ],
-      "id": "765453a3afa679ac"
+      "hot": [],
+      "id": "005b79a3fbb40927"
     },
     {
       "source": "Cointelegraph",
-      "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
-      "link": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development.",
-      "time": "2026-12-28T19:40:06Z",
+      "title": "Crypto’s biggest market winners and losers of 2026",
+      "link": "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Buybacks and privacy propelled projects like Hyperliquid, Pump.fun, Zcash and Monero, while Bitcoin, XRP and the Trump-linked WLFI struggled throughout 2026.",
+      "time": "2026-12-29T11:00:00Z",
       "coins": [
-        "ETH"
+        "BTC"
       ],
-      "hot": [
-        "mainnet"
-      ],
-      "id": "0a970fe9676ab847"
+      "hot": [],
+      "id": "63cb82a000c8cab9"
     },
     {
       "source": "Cointelegraph",
-      "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
-      "link": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face their first year of net outflows.",
-      "time": "2026-12-28T19:17:10Z",
+      "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
+      "link": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "CoinShares’ James Butterfill said the year’s withdrawals amount to just 13% of the net inflows US spot Bitcoin ETFs attracted in their first two years.",
+      "time": "2026-12-29T08:29:09Z",
       "coins": [
         "BTC"
       ],
       "hot": [
-        "ban",
         "etf"
       ],
-      "id": "28975112910dd342"
-    },
-    {
-      "source": "Decrypt",
-      "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
-      "link": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
-      "summary": "Bitcoin is struggling to reclaim $50,000 as US airstrikes on Cuba and fresh restrictions on AI chip exports to China give investors more reasons to dump risky assets before year-end.",
-      "time": "2026-12-28T17:50:47Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "4dd222331af8fc3b"
-    },
-    {
-      "source": "Decrypt",
-      "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
-      "link": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
-      "summary": "Mt. Gox-linked wallets sent about 34,358 BTC to new, unlabeled addresses late Sunday, according to Arkham, which would leave the estate with just 28.8 BTC if the coins have left its control.",
-      "time": "2026-12-28T16:58:01Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "9acafdd757bd30e7"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
-      "link": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "The US dollar held near a 21-month high, while Bitcoin traders faced potential short liquidations around $49,000 as geopolitical uncertainty weighed on markets.",
-      "time": "2026-12-28T16:43:29Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [
-        "liquidation"
-      ],
-      "id": "97165bf9a76e2aa6"
-    },
-    {
-      "source": "Decrypt",
-      "title": "Michael Saylor’s Strategy Raises $300 Million, Buys Zero Bitcoin",
-      "link": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin",
-      "summary": "The world's largest corporate Bitcoin holder raised $300 million selling common shares last week, spending most of the proceeds on preferred stock buybacks and keeping the rest in cash reserves.",
-      "time": "2026-12-28T16:22:15Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "0e97bd79cdf965d6"
+      "id": "c2ea6d1210bdc08c"
     }
   ],
   "movers": [
     {
-      "symbol": "WLDUSDT",
-      "change_pct": 5.98,
-      "last": 0.255
+      "symbol": "PUMPFUNUSDT",
+      "change_pct": 8.19,
+      "last": 0.003418
+    },
+    {
+      "symbol": "MAGMAUSDT",
+      "change_pct": 108.79,
+      "last": 1.5378
     }
   ],
   "errors": [
