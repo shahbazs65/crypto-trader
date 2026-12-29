@@ -1,15 +1,116 @@
 {
-  "created": "2026-12-29T12:28:59Z",
+  "created": "2026-12-29T20:17:49Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "PUMPFUN",
-    "SNXX",
+    "SOXS",
     "KORU",
-    "MAGMA"
+    "EWY",
+    "WLD"
   ],
   "items": [
+    {
+      "source": "Decrypt",
+      "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
+      "link": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
+      "summary": "Under Kazakhstan's new \"strategic mining\" program, investors who build unsubsidized data centers hand 10% of the Bitcoin they mine to the state—deepening the country's year-long push to build a national crypto reserve.",
+      "time": "2026-12-29T19:16:03Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "cdaa93f6ce7347ed"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Argentina rules out crypto payments for citizenship amid economic recession",
+      "link": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "The decision comes as Bitcoin heads for a second consecutive annual loss and Argentina seeks foreign capital to meet its debt obligations.",
+      "time": "2026-12-29T19:07:10Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "e1dcb8b9e8cb4739"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+      "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "The incident comes less than three weeks after the Brazilian exchange published its first proof-of-reserves report following a court order.",
+      "time": "2026-12-29T17:41:49Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [
+        "hack",
+        "halt"
+      ],
+      "id": "b35445e68544b25b"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
+      "link": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Bitcoin could fall toward $45,000 as geopolitical uncertainty and monetary policy concerns drive long-term government bond yields higher.",
+      "time": "2026-12-29T16:52:31Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "4e060dee27e411b4"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
+      "link": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
+      "summary": "Having hit its self-imposed 5% cap on Ethereum's supply, the Tom Lee-led treasury company ended a 76-week buying streak—pivoting to share buybacks and staking yield.",
+      "time": "2026-12-29T16:34:37Z",
+      "coins": [
+        "ETH"
+      ],
+      "hot": [],
+      "id": "f7a1407be044377f"
+    },
+    {
+      "source": "The Block",
+      "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+      "summary": "Initia is shutting down its blockchain after three exploits cost the network roughly $6.8 million.",
+      "time": "2026-12-29T16:17:58Z",
+      "coins": [
+        "ETH"
+      ],
+      "hot": [
+        "exploit"
+      ],
+      "id": "1cadd0c50e57c5af"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
+      "link": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "The planned credit card will reward everyday spending with Bitcoin and allow customers to repay their balances using the yen-pegged JPYC stablecoin.",
+      "time": "2026-12-29T13:46:45Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "e80a598161cc01ed"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "time": "2026-12-29T13:28:28Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "043a2bf5f6f78168"
+    },
     {
       "source": "Cointelegraph",
       "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
@@ -61,18 +162,7 @@
       "id": "c2ea6d1210bdc08c"
     }
   ],
-  "movers": [
-    {
-      "symbol": "PUMPFUNUSDT",
-      "change_pct": 8.19,
-      "last": 0.003418
-    },
-    {
-      "symbol": "MAGMAUSDT",
-      "change_pct": 108.79,
-      "last": 1.5378
-    }
-  ],
+  "movers": [],
   "errors": [
     "CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests)"
   ]

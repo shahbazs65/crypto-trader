@@ -1,3 +1,38 @@
 {
-  "orders": []
+  "orders": [
+    {
+      "symbol": "SOXSUSDT",
+      "side": "long",
+      "trigger": 38.45,
+      "plan": {
+        "side": "long",
+        "entry": 38.45,
+        "stop": 38.0,
+        "target": 39.34,
+        "risk_pct": 1.16,
+        "reward_pct": 2.319,
+        "reward_risk": 2.0,
+        "reward_risk_after_fees": 1.9,
+        "breakeven_winrate_pct": 34.5,
+        "fee_pct_per_side": 0.02,
+        "atr": 0.2972497900227962,
+        "leverage": 3.0,
+        "liquidation_est": 25.825583333333338,
+        "liq_distance_pct": 32.83,
+        "stop_to_liq_ratio": 28.31,
+        "symbol": "SOXSUSDT",
+        "exchange": "mexc",
+        "market": "futures",
+        "interval": "15m",
+        "stop_rule": "atr:1.5",
+        "target_rule": "r:2",
+        "created": "2026-12-29T20:17:44Z",
+        "warnings": []
+      },
+      "verdict": "SLIGHT EDGE",
+      "win_pct": 36.8,
+      "created": "2026-12-29T20:17:49Z",
+      "expires_ms": 1798589856018
+    }
+  ]
 }
