@@ -1,38 +1,38 @@
 {
   "orders": [
     {
-      "symbol": "SOXSUSDT",
+      "symbol": "PUMPFUNUSDT",
       "side": "long",
-      "trigger": 38.45,
+      "trigger": 0.003436,
       "plan": {
         "side": "long",
-        "entry": 38.45,
-        "stop": 38.0,
-        "target": 39.34,
-        "risk_pct": 1.16,
-        "reward_pct": 2.319,
+        "entry": 0.003436,
+        "stop": 0.003399,
+        "target": 0.003511,
+        "risk_pct": 1.089,
+        "reward_pct": 2.178,
         "reward_risk": 2.0,
-        "reward_risk_after_fees": 1.9,
-        "breakeven_winrate_pct": 34.5,
+        "reward_risk_after_fees": 1.89,
+        "breakeven_winrate_pct": 34.6,
         "fee_pct_per_side": 0.02,
-        "atr": 0.2972497900227962,
+        "atr": 2.4946593671671642e-05,
         "leverage": 3.0,
-        "liquidation_est": 25.825583333333338,
+        "liquidation_est": 0.002307846666666667,
         "liq_distance_pct": 32.83,
-        "stop_to_liq_ratio": 28.31,
-        "symbol": "SOXSUSDT",
+        "stop_to_liq_ratio": 30.15,
+        "symbol": "PUMPFUNUSDT",
         "exchange": "mexc",
         "market": "futures",
         "interval": "15m",
         "stop_rule": "atr:1.5",
         "target_rule": "r:2",
-        "created": "2026-12-29T20:17:44Z",
+        "created": "2026-12-30T01:26:00Z",
         "warnings": []
       },
       "verdict": "SLIGHT EDGE",
-      "win_pct": 36.8,
-      "created": "2026-12-29T20:17:49Z",
-      "expires_ms": 1798589856018
+      "win_pct": 38.9,
+      "created": "2026-12-30T01:26:08Z",
+      "expires_ms": 1798608346201
     }
   ]
 }

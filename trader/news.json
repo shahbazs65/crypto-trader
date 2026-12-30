@@ -1,15 +1,82 @@
 {
-  "created": "2026-12-29T20:17:49Z",
+  "created": "2026-12-30T01:26:09Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "SOXS",
-    "KORU",
-    "EWY",
-    "WLD"
+    "PUMPFUN",
+    "ARB",
+    "SUI",
+    "STRK"
   ],
   "items": [
+    {
+      "source": "Cointelegraph",
+      "title": "21Shares to shutter 9 US crypto ETFs in January",
+      "link": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "The latest closures include Ethereum and Solana staking ETFs and a Dogecoin ETF, following a “routine review” of the asset manager’s US product lineup.",
+      "time": "2026-12-29T23:02:40Z",
+      "coins": [
+        "ETH",
+        "SOL"
+      ],
+      "hot": [
+        "etf"
+      ],
+      "id": "b30d56183ccb4b5c"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "time": "2026-12-29T22:19:46Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "043a2bf5f6f78168"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+      "link": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its investment in Bitcoin.",
+      "time": "2026-12-29T22:12:43Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "b8a734873fe38ba1"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Solana lender Save to shut down after exploit, citing AI security risks",
+      "link": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Save is winding down after more than five years of operations, following a $10,000 exploit affecting three of its lending pools.",
+      "time": "2026-12-29T21:59:45Z",
+      "coins": [
+        "SOL"
+      ],
+      "hot": [
+        "exploit"
+      ],
+      "id": "dd465a9f299553d7"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Ethereum to pause attester slashing amid AI security concerns",
+      "link": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "The Jan. 7 upgrade aims to protect validators from mass financial penalties while Ethereum transitions to quantum-resistant signatures.",
+      "time": "2026-12-29T20:35:54Z",
+      "coins": [
+        "ETH"
+      ],
+      "hot": [
+        "upgrade"
+      ],
+      "id": "535aae2f0527215d"
+    },
     {
       "source": "Decrypt",
       "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
@@ -98,68 +165,6 @@
       ],
       "hot": [],
       "id": "e80a598161cc01ed"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "time": "2026-12-29T13:28:28Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "043a2bf5f6f78168"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
-      "link": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Kazakhstan is adding Bitcoin from its first strategic mining project to its national crypto reserve, whose current size remains unclear.",
-      "time": "2026-12-29T12:11:54Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "5572cd493abafaf5"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
-      "link": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Bitcoin rebounded 25% from its December low of $40,800, but investors continued to realize losses as previously purchased coins changed hands at lower prices.",
-      "time": "2026-12-29T11:00:20Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "005b79a3fbb40927"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Crypto’s biggest market winners and losers of 2026",
-      "link": "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Buybacks and privacy propelled projects like Hyperliquid, Pump.fun, Zcash and Monero, while Bitcoin, XRP and the Trump-linked WLFI struggled throughout 2026.",
-      "time": "2026-12-29T11:00:00Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "63cb82a000c8cab9"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
-      "link": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "CoinShares’ James Butterfill said the year’s withdrawals amount to just 13% of the net inflows US spot Bitcoin ETFs attracted in their first two years.",
-      "time": "2026-12-29T08:29:09Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [
-        "etf"
-      ],
-      "id": "c2ea6d1210bdc08c"
     }
   ],
   "movers": [],

@@ -1,11 +1,11 @@
 {
   "verdicts": [
     {
-      "day": "2026-12-29",
-      "time": "2026-12-29T04:12:39Z",
-      "fingerprint": "mexc|futures|SUIUSDT|SELL|LIMIT|160.0|0.5624|0.5671|0.5531|3.0",
+      "day": "2026-12-30",
+      "time": "2026-12-30T01:26:08Z",
+      "fingerprint": "mexc|futures|ARBUSDT|SELL|LIMIT|949.0|0.09482|0.09551|0.09343|3.0",
       "verdict": "PASS",
-      "symbol": "SUIUSDT",
+      "symbol": "ARBUSDT",
       "fails": [],
       "source": "autopilot"
     }
