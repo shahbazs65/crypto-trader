@@ -612,26 +612,21 @@
       "qty": 949.0,
       "price": 0.09482,
       "mode": "paper"
-    }
-  ],
-  "positions": [
+    },
     {
-      "id": "ARBUSDT-56",
+      "time": "2026-12-30T08:08:25Z",
+      "day": "2026-12-30",
+      "kind": "closed",
       "symbol": "ARBUSDT",
-      "exchange": "mexc",
-      "market": "futures",
       "side": "short",
       "qty": 949.0,
       "entry": 0.09482,
-      "stop": 0.09551,
-      "target": 0.09343,
-      "leverage": 3.0,
-      "fee_pct": 0.02,
+      "price": 0.09551,
+      "pnl_usdt": -0.6909,
       "mode": "paper",
-      "opened": "2026-12-30T01:26:09Z",
-      "opened_ms": 1798593969120,
-      "fp": "mexc|futures|ARBUSDT|SELL|LIMIT|949.0|0.09482|0.09551|0.09343|3.0",
-      "auto": true
+      "reason": "stop",
+      "id": "ARBUSDT-56"
     }
-  ]
+  ],
+  "positions": []
 }
