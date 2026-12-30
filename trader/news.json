@@ -1,15 +1,161 @@
 {
-  "created": "2026-12-30T16:00:51Z",
+  "created": "2026-12-30T22:01:56Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "HOME",
-    "KORU",
-    "SOXS",
-    "SOXL"
+    "ANTHROPIC",
+    "NEAR",
+    "UNI",
+    "SPX500"
   ],
   "items": [
+    {
+      "source": "The Block",
+      "title": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
+      "summary": "A second test network for Ethereum's forthcoming Hegota upgrade, which developers decided to split in two, went live Tuesday morning.",
+      "time": "2026-12-30T22:00:42Z",
+      "coins": [
+        "ETH"
+      ],
+      "hot": [
+        "upgrade"
+      ],
+      "id": "6917134645dc39eb"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Fed officials float larger rate hikes as inflation progress stalls",
+      "link": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Almost all Fed policymakers anticipated further monetary tightening, while Bitcoin held near $48,500 following the release of the December meeting minutes.",
+      "time": "2026-12-30T21:46:13Z",
+      "coins": [
+        "BTC",
+        "NEAR"
+      ],
+      "hot": [
+        "fed"
+      ],
+      "id": "653658c6ce1ba942"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
+      "link": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Zcash’s native token ZEC is up more than 80% this year as ETF inflows exceed $260 million and developers work to improve network security.",
+      "time": "2026-12-30T20:04:25Z",
+      "coins": [],
+      "hot": [
+        "etf"
+      ],
+      "id": "3e7f6c45b54605e9"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+      "link": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat.",
+      "time": "2026-12-30T19:09:45Z",
+      "coins": [
+        "BTC",
+        "ETH"
+      ],
+      "hot": [],
+      "id": "48f988699a7cc7a2"
+    },
+    {
+      "source": "Decrypt",
+      "title": "An Anonymous GitHub User May Have Solved One of Math’s Biggest Problems With Claude",
+      "link": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude",
+      "summary": "An MIT mathematician has already run eight checks on the mysterious submission, with six passing and none failing. Some clues point to Anthropic’s Claude having a hand in the proof.",
+      "time": "2026-12-30T18:46:04Z",
+      "coins": [
+        "ANTHROPIC"
+      ],
+      "hot": [],
+      "id": "9b3767a5d923948f"
+    },
+    {
+      "source": "Decrypt",
+      "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
+      "link": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+      "summary": "SpaceX reportedly cut off employees’ access to Claude in November after Anthropic complained about how engineers were using its AI. Tesla staff lost access for a few days as well.",
+      "time": "2026-12-30T17:46:32Z",
+      "coins": [
+        "ANTHROPIC"
+      ],
+      "hot": [],
+      "id": "89850f3e96b2bf7e"
+    },
+    {
+      "source": "The Block",
+      "title": "The Trillion-Dollar Haircut",
+      "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-30-the-trillion-dollar-haircut-etf-carnage-456572",
+      "summary": "The Trillion-Dollar Haircut Total crypto market cap stands at $1.8 trillion, down 58% from its 2025 peak of $4.3 trillion. Bitcoin fell below $41K in early December 2026, its lowest since January 2024, while its market cap briefly dropped under $1T, also a first since 2024. Centralized exchange (CEX",
+      "time": "2026-12-30T17:35:00Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "1967b9e174296cf4"
+    },
+    {
+      "source": "Decrypt",
+      "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
+      "link": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+      "summary": "The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after launching them to muted demand.",
+      "time": "2026-12-30T17:01:02Z",
+      "coins": [
+        "ETH",
+        "SOL"
+      ],
+      "hot": [
+        "etf"
+      ],
+      "id": "75c996e904a5ca97"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
+      "link": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
+      "summary": "An attacker exploited a bug in the company's Solana deposit software to withdraw the funds, Coinbase says.",
+      "time": "2026-12-30T16:36:58Z",
+      "coins": [
+        "SOL"
+      ],
+      "hot": [
+        "exploit",
+        "hack"
+      ],
+      "id": "bb843092359382e6"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
+      "link": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "A legal challenge by CME could force Coinbase to seek a new clearing partner for its leveraged Bitcoin perpetuals business in the US.",
+      "time": "2026-12-30T16:21:32Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "47ea81db522bc1e7"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
+      "link": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Bitcoin gained ground as investors weighed the outlook for monetary tightening in early 2027.",
+      "time": "2026-12-30T15:59:01Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [
+        "fed"
+      ],
+      "id": "01c84bae1b4519d7"
+    },
     {
       "source": "The Block",
       "title": "Ethereum researcher says AI-assisted method beats standard attack on two elliptic curves, withholds details",
@@ -53,7 +199,8 @@
       "summary": "The Bitcoin network has seen a near 100% uptime since it launched, and its advocates say not even a zombie apocalypse could bring it down",
       "time": "2026-12-30T13:03:00Z",
       "coins": [
-        "BTC"
+        "BTC",
+        "NEAR"
       ],
       "hot": [],
       "id": "cc4a84b84c292559"
@@ -103,7 +250,8 @@
       "summary": "Buyers could propel Bitcoin past $50,000 amid relatively weak selling pressure near the top of its trading range, according to Glassnode.",
       "time": "2026-12-30T10:25:56Z",
       "coins": [
-        "BTC"
+        "BTC",
+        "NEAR"
       ],
       "hot": [],
       "id": "d39c89d9faf25d6d"
