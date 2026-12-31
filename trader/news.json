@@ -1,15 +1,66 @@
 {
-  "created": "2026-12-30T22:01:56Z",
+  "created": "2026-12-31T02:35:53Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "ANTHROPIC",
-    "NEAR",
-    "UNI",
-    "SPX500"
+    "MAGMA",
+    "INJ",
+    "ENA",
+    "LINK"
   ],
   "items": [
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+      "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
+      "time": "2026-12-31T02:14:05Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [
+        "fed",
+        "liquidated"
+      ],
+      "id": "d63866b017a6d1e1"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "US agencies name cryptographic algorithms at risk from AI advances",
+      "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Cryptography professor Matthew Green says the warning reinforces the urgency of Ethereum’s planned move to quantum-resistant validator signatures.",
+      "time": "2026-12-30T23:26:58Z",
+      "coins": [
+        "ETH"
+      ],
+      "hot": [],
+      "id": "2b55910352f6af57"
+    },
+    {
+      "source": "The Block",
+      "title": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
+      "link": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
+      "summary": "Crypto heads into 2027 with hopes of a market recovery and a focus on real-world adoption.",
+      "time": "2026-12-30T22:31:02Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "70b667d88122dc38"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "time": "2026-12-30T22:19:54Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "043a2bf5f6f78168"
+    },
     {
       "source": "The Block",
       "title": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
@@ -31,8 +82,7 @@
       "summary": "Almost all Fed policymakers anticipated further monetary tightening, while Bitcoin held near $48,500 following the release of the December meeting minutes.",
       "time": "2026-12-30T21:46:13Z",
       "coins": [
-        "BTC",
-        "NEAR"
+        "BTC"
       ],
       "hot": [
         "fed"
@@ -63,30 +113,6 @@
       ],
       "hot": [],
       "id": "48f988699a7cc7a2"
-    },
-    {
-      "source": "Decrypt",
-      "title": "An Anonymous GitHub User May Have Solved One of Math’s Biggest Problems With Claude",
-      "link": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude",
-      "summary": "An MIT mathematician has already run eight checks on the mysterious submission, with six passing and none failing. Some clues point to Anthropic’s Claude having a hand in the proof.",
-      "time": "2026-12-30T18:46:04Z",
-      "coins": [
-        "ANTHROPIC"
-      ],
-      "hot": [],
-      "id": "9b3767a5d923948f"
-    },
-    {
-      "source": "Decrypt",
-      "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
-      "link": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
-      "summary": "SpaceX reportedly cut off employees’ access to Claude in November after Anthropic complained about how engineers were using its AI. Tesla staff lost access for a few days as well.",
-      "time": "2026-12-30T17:46:32Z",
-      "coins": [
-        "ANTHROPIC"
-      ],
-      "hot": [],
-      "id": "89850f3e96b2bf7e"
     },
     {
       "source": "The Block",
@@ -179,85 +205,15 @@
       ],
       "hot": [],
       "id": "3fdbc0e34f776311"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "time": "2026-12-30T13:20:30Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "043a2bf5f6f78168"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
-      "link": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "The Bitcoin network has seen a near 100% uptime since it launched, and its advocates say not even a zombie apocalypse could bring it down",
-      "time": "2026-12-30T13:03:00Z",
-      "coins": [
-        "BTC",
-        "NEAR"
-      ],
-      "hot": [],
-      "id": "cc4a84b84c292559"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
-      "link": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Coinbase director Conor Grogan analyzed Bitcoin’s earliest mining activity and identified another 20,800 BTC potentially belonging to Satoshi Nakamoto.",
-      "time": "2026-12-30T11:44:23Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "6d854a715a1adadb"
-    },
-    {
-      "source": "Decrypt",
-      "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
-      "link": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
-      "summary": "Morgan Stanley, BlackRock and Bitwise all launched new crypto funds this year. Meanwhile, spot Bitcoin ETFs are all but certain to post their first year of net outflows.",
-      "time": "2026-12-30T11:01:03Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [
-        "etf"
-      ],
-      "id": "db3c7c35f62f8413"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
-      "link": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Tokenized financial assets, institutional Bitcoin investments and prediction markets emerging as new financial data tools are some of the crypto trends that may shape the sector’s adoption in 2027.",
-      "time": "2026-12-30T11:00:00Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "e79b50a7f91d51de"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
-      "link": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Buyers could propel Bitcoin past $50,000 amid relatively weak selling pressure near the top of its trading range, according to Glassnode.",
-      "time": "2026-12-30T10:25:56Z",
-      "coins": [
-        "BTC",
-        "NEAR"
-      ],
-      "hot": [],
-      "id": "d39c89d9faf25d6d"
     }
   ],
-  "movers": [],
+  "movers": [
+    {
+      "symbol": "MAGMAUSDT",
+      "change_pct": -28.86,
+      "last": 4.375
+    }
+  ],
   "errors": [
     "CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests)"
   ]
