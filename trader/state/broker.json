@@ -645,26 +645,21 @@
       "qty": 1290.0,
       "price": 0.010204,
       "mode": "paper"
-    }
-  ],
-  "positions": [
+    },
     {
-      "id": "HOMEUSDT-59",
+      "time": "2026-12-31T22:51:18Z",
+      "day": "2026-12-31",
+      "kind": "closed",
       "symbol": "HOMEUSDT",
-      "exchange": "mexc",
-      "market": "futures",
       "side": "long",
       "qty": 1290.0,
       "entry": 0.010204,
-      "stop": 0.009437,
-      "target": 0.011739,
-      "leverage": 3.0,
-      "fee_pct": 0.02,
+      "price": 0.009437,
+      "pnl_usdt": -0.9945,
       "mode": "paper",
-      "opened": "2026-12-31T17:36:54Z",
-      "opened_ms": 1798738614447,
-      "fp": "mexc|futures|HOMEUSDT|BUY|LIMIT|1290.0|0.010204|0.009437|0.011739|3.0",
-      "auto": true
+      "reason": "stop",
+      "id": "HOMEUSDT-59"
     }
-  ]
+  ],
+  "positions": []
 }

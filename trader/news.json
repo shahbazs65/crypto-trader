@@ -1,14 +1,53 @@
 {
-  "created": "2026-12-31T17:36:54Z",
+  "created": "2026-12-31T22:51:34Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "HOME",
-    "UNI",
-    "BNB"
+    "RIVER",
+    "XRP",
+    "KORU",
+    "TQQQ"
   ],
   "items": [
+    {
+      "source": "The Block",
+      "title": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
+      "link": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106",
+      "summary": "CryptoQuant's downside, base, and upside estimates for bitcoin's 2027 high are $74,000, $84,000, and $99,000.",
+      "time": "2026-12-31T19:01:38Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [
+        "fed"
+      ],
+      "id": "a0271c1a15c09c2c"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
+      "link": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
+      "summary": "In 2026, crypto treasury companies and Bitcoin miners sold billions of dollars in tokens to chase AI. Here's why they did it, and how the bet is going so far.",
+      "time": "2026-12-31T18:01:03Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "5e5e60ae2d1d3ccd"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+      "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year’s last Wall Street trading session.",
+      "time": "2026-12-31T17:32:01Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "4abb720ceb21efdb"
+    },
     {
       "source": "The Block",
       "title": "Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It",
@@ -58,51 +97,13 @@
       ],
       "hot": [],
       "id": "043a2bf5f6f78168"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
-      "link": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week.",
-      "time": "2026-12-31T10:25:50Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "de35e739f08c1a0c"
-    },
-    {
-      "source": "The Block",
-      "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
-      "link": "https://www.theblock.co/news/regulation/2026-12-31-cambodia-detains-north-korean-man-bitcoin-458079",
-      "summary": "The North Korean man allegedly took part in an organized online fraud scheme targeting American and Canadian nationals.",
-      "time": "2026-12-31T09:13:35Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "8360627b4e95c775"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
-      "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.",
-      "time": "2026-12-31T08:38:29Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [
-        "etf"
-      ],
-      "id": "dac931006d32acc5"
     }
   ],
   "movers": [
     {
-      "symbol": "HOMEUSDT",
-      "change_pct": 13.57,
-      "last": 0.010204
+      "symbol": "RIVERUSDT",
+      "change_pct": -14.93,
+      "last": 1.2
     }
   ],
   "errors": [
