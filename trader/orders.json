@@ -1,36 +1,34 @@
 {
-  "created": "2026-12-30T01:26:08Z",
+  "created": "2026-12-31T17:36:54Z",
   "source": "autopilot",
   "orders": [
     {
       "exchange": "mexc",
       "market": "futures",
-      "symbol": "ARBUSDT",
-      "side": "SELL",
-      "position": "short",
+      "symbol": "HOMEUSDT",
+      "side": "BUY",
+      "position": "long",
       "type": "LIMIT",
-      "qty": 949.0,
-      "price": 0.09482,
-      "entry_ref": 0.09482,
-      "stop_loss": 0.09551,
-      "take_profit": 0.09343,
+      "qty": 1290.0,
+      "price": 0.010204,
+      "entry_ref": 0.010204,
+      "stop_loss": 0.009437,
+      "take_profit": 0.011739,
       "leverage": 3.0,
       "margin_mode": "isolated",
-      "notional_usdt": 89.98,
-      "margin_usdt": 29.99,
-      "max_loss_usdt": 0.69,
-      "max_loss_pct_of_account": 0.69,
-      "reward_usdt": 1.28,
-      "reward_risk_after_fees": 1.84,
-      "liquidation_est": 0.12595256666666668,
+      "notional_usdt": 13.16,
+      "margin_usdt": 4.39,
+      "max_loss_usdt": 0.99,
+      "max_loss_pct_of_account": 0.99,
+      "reward_usdt": 1.97,
+      "reward_risk_after_fees": 1.98,
+      "liquidation_est": 0.0068536866666666675,
       "fee_pct_per_side": 0.02,
       "account_usdt": 100.0,
-      "notes": [
-        "size capped so margin stays under 30% of the account ($30.00)"
-      ],
-      "created": "2026-12-30T01:26:08Z",
-      "contracts": 949,
-      "contract_size": 1.0
+      "notes": [],
+      "created": "2026-12-31T17:36:49Z",
+      "contracts": 129,
+      "contract_size": 10.0
     }
   ]
 }

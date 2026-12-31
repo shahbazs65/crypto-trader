@@ -1,14 +1,76 @@
 {
-  "created": "2026-12-31T09:51:09Z",
+  "created": "2026-12-31T17:36:54Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "BTW",
-    "MUU",
-    "SPX500"
+    "HOME",
+    "UNI",
+    "BNB"
   ],
   "items": [
+    {
+      "source": "The Block",
+      "title": "Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It",
+      "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979",
+      "summary": "RWA Value Rises 65% as Treasuries Flatline Tokenized RWAs had another big year in 2026. Onchain RWA value, excluding stablecoins, went from roughly $25 billion at the start of the year to $41.6 billion by the end of November. In 2025, most of the growth was fueled by tokenized Treasuries. In 2026, T",
+      "time": "2026-12-31T17:00:00Z",
+      "coins": [
+        "ETH"
+      ],
+      "hot": [],
+      "id": "f3eec80745b112c1"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+      "link": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Justin Drake warned that pools relying on the BN254 elliptic curve could be drained within days or weeks, though he provided no publicly verifiable proof.",
+      "time": "2026-12-31T16:59:29Z",
+      "coins": [
+        "ETH"
+      ],
+      "hot": [
+        "drained"
+      ],
+      "id": "b7b3b8e03aa87744"
+    },
+    {
+      "source": "Decrypt",
+      "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
+      "link": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
+      "summary": "In one week in December, a government warning and a vague disclosure from AI labs sent Bitcoin below $50,000. Here's what happened, what's actually at risk, and what comes next.",
+      "time": "2026-12-31T16:01:03Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "0c46e6224fa85f3a"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "time": "2026-12-31T14:10:18Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "043a2bf5f6f78168"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+      "link": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week.",
+      "time": "2026-12-31T10:25:50Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "de35e739f08c1a0c"
+    },
     {
       "source": "The Block",
       "title": "Cambodia detains North Korean man over fraud, money laundering charges linked to $1.2 billion in bitcoin transfers: report",
@@ -34,90 +96,13 @@
         "etf"
       ],
       "id": "dac931006d32acc5"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "time": "2026-12-31T06:00:00Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "043a2bf5f6f78168"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
-      "link": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option.",
-      "time": "2026-12-31T05:09:07Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "f4399dbef4826d3b"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
-      "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
-      "time": "2026-12-31T02:14:05Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [
-        "fed",
-        "liquidated"
-      ],
-      "id": "d63866b017a6d1e1"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "NSA names cryptographic algorithms at risk from AI advances",
-      "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Cryptography professor Matthew Green says the warning reinforces the urgency of Ethereum’s planned move to quantum-resistant validator signatures.",
-      "time": "2026-12-30T23:26:58Z",
-      "coins": [
-        "ETH"
-      ],
-      "hot": [],
-      "id": "2b55910352f6af57"
-    },
-    {
-      "source": "The Block",
-      "title": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
-      "link": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
-      "summary": "Crypto heads into 2027 with hopes of a market recovery and a focus on real-world adoption.",
-      "time": "2026-12-30T22:31:02Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "70b667d88122dc38"
-    },
-    {
-      "source": "The Block",
-      "title": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
-      "summary": "A second test network for Ethereum's forthcoming Hegota upgrade, which developers decided to split in two, went live Tuesday morning.",
-      "time": "2026-12-30T22:00:42Z",
-      "coins": [
-        "ETH"
-      ],
-      "hot": [
-        "upgrade"
-      ],
-      "id": "6917134645dc39eb"
     }
   ],
   "movers": [
     {
-      "symbol": "BTWUSDT",
-      "change_pct": -31.41,
-      "last": 0.2856
+      "symbol": "HOMEUSDT",
+      "change_pct": 13.57,
+      "last": 0.010204
     }
   ],
   "errors": [

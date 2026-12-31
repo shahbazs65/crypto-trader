@@ -626,7 +626,45 @@
       "mode": "paper",
       "reason": "stop",
       "id": "ARBUSDT-56"
+    },
+    {
+      "time": "2026-12-31T17:36:54Z",
+      "day": "2026-12-31",
+      "kind": "approved",
+      "fp": "mexc|futures|HOMEUSDT|BUY|LIMIT|1290.0|0.010204|0.009437|0.011739|3.0",
+      "symbol": "HOMEUSDT",
+      "reply": "AUTO PAPER (no real money)"
+    },
+    {
+      "time": "2026-12-31T17:36:54Z",
+      "day": "2026-12-31",
+      "kind": "opened",
+      "fp": "mexc|futures|HOMEUSDT|BUY|LIMIT|1290.0|0.010204|0.009437|0.011739|3.0",
+      "symbol": "HOMEUSDT",
+      "side": "long",
+      "qty": 1290.0,
+      "price": 0.010204,
+      "mode": "paper"
     }
   ],
-  "positions": []
+  "positions": [
+    {
+      "id": "HOMEUSDT-59",
+      "symbol": "HOMEUSDT",
+      "exchange": "mexc",
+      "market": "futures",
+      "side": "long",
+      "qty": 1290.0,
+      "entry": 0.010204,
+      "stop": 0.009437,
+      "target": 0.011739,
+      "leverage": 3.0,
+      "fee_pct": 0.02,
+      "mode": "paper",
+      "opened": "2026-12-31T17:36:54Z",
+      "opened_ms": 1798738614447,
+      "fp": "mexc|futures|HOMEUSDT|BUY|LIMIT|1290.0|0.010204|0.009437|0.011739|3.0",
+      "auto": true
+    }
+  ]
 }
