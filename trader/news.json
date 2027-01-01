@@ -1,20 +1,107 @@
 {
-  "created": "2027-01-01T11:34:19Z",
+  "created": "2027-01-01T19:01:43Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "FARTCOIN",
-    "LINK",
-    "SOXL",
-    "ONDO"
+    "ENA",
+    "WLD",
+    "QNT",
+    "ANTHROPIC"
   ],
-  "items": [],
+  "items": [
+    {
+      "source": "Decrypt",
+      "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+      "link": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
+      "summary": "From a record-breaking batch of 2009 mining rewards to a miner who once called Craig Wright a fraud, Bitcoin's oldest coins moved at an unusual pace in 2026. Here's who moved, and why it may be happening now.",
+      "time": "2027-01-01T18:01:03Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "b663f9008b9aab58"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+      "link": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging.",
+      "time": "2027-01-01T16:14:13Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "1b87d3ce80bd987f"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
+      "link": "https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check",
+      "summary": "Bitcoin's quantum scare cost holders dearly in December. Learn what's at risk, what isn't, and how to check your own wallet for free.",
+      "time": "2027-01-01T16:01:04Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "0a3050d1d65204d3"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
+      "link": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
+      "summary": "After a brutal 2026, experts say a Bitcoin recovery is possible, but it hinges on the Fed, quantum fears, and how you define a comeback.",
+      "time": "2027-01-01T14:01:03Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "7e3abe12826e8417"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+      "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%.",
+      "time": "2027-01-01T13:33:03Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [
+        "etf"
+      ],
+      "id": "e65665b6b8989da8"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "time": "2027-01-01T13:31:03Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "043a2bf5f6f78168"
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+      "link": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Bitcoin fell below $50,000 just hours before the end of 2026, closing the year down 43.6% after losing 17.2% in December alone.",
+      "time": "2027-01-01T12:20:41Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "b54799fe25a88e48"
+    }
+  ],
   "movers": [
     {
-      "symbol": "FARTCOINUSDT",
-      "change_pct": 14.42,
-      "last": 0.06648
+      "symbol": "QNTUSDT",
+      "change_pct": 5.11,
+      "last": 123.18
     }
   ],
   "errors": [
