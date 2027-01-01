@@ -678,26 +678,21 @@
       "qty": 600.0,
       "price": 0.1378,
       "mode": "paper"
-    }
-  ],
-  "positions": [
+    },
     {
-      "id": "ONDOUSDT-62",
+      "time": "2027-01-01T11:33:59Z",
+      "day": "2027-01-01",
+      "kind": "closed",
       "symbol": "ONDOUSDT",
-      "exchange": "mexc",
-      "market": "futures",
       "side": "short",
       "qty": 600.0,
       "entry": 0.1378,
-      "stop": 0.1394,
-      "target": 0.1346,
-      "leverage": 3.0,
-      "fee_pct": 0.02,
+      "price": 0.1394,
+      "pnl_usdt": -0.9933,
       "mode": "paper",
-      "opened": "2027-01-01T03:24:49Z",
-      "opened_ms": 1798773889971,
-      "fp": "mexc|futures|ONDOUSDT|SELL|LIMIT|600.0|0.1378|0.1394|0.1346|3.0",
-      "auto": true
+      "reason": "stop",
+      "id": "ONDOUSDT-62"
     }
-  ]
+  ],
+  "positions": []
 }

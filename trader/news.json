@@ -1,91 +1,22 @@
 {
-  "created": "2027-01-01T03:24:50Z",
+  "created": "2027-01-01T11:34:19Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "ONDO",
-    "SPX500"
+    "FARTCOIN",
+    "LINK",
+    "SOXL",
+    "ONDO"
   ],
-  "items": [
+  "items": [],
+  "movers": [
     {
-      "source": "The Block",
-      "title": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
-      "link": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106",
-      "summary": "CryptoQuant's downside, base, and upside estimates for bitcoin's 2027 high are $74,000, $84,000, and $99,000.",
-      "time": "2026-12-31T19:01:38Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [
-        "fed"
-      ],
-      "id": "a0271c1a15c09c2c"
-    },
-    {
-      "source": "Decrypt",
-      "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
-      "link": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
-      "summary": "In 2026, crypto treasury companies and Bitcoin miners sold billions of dollars in tokens to chase AI. Here's why they did it, and how the bet is going so far.",
-      "time": "2026-12-31T18:01:03Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "5e5e60ae2d1d3ccd"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
-      "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year’s last Wall Street trading session.",
-      "time": "2026-12-31T17:32:01Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "4abb720ceb21efdb"
-    },
-    {
-      "source": "The Block",
-      "title": "Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It",
-      "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979",
-      "summary": "RWA Value Rises 65% as Treasuries Flatline Tokenized RWAs had another big year in 2026. Onchain RWA value, excluding stablecoins, went from roughly $25 billion at the start of the year to $41.6 billion by the end of November. In 2025, most of the growth was fueled by tokenized Treasuries. In 2026, T",
-      "time": "2026-12-31T17:00:00Z",
-      "coins": [
-        "ETH"
-      ],
-      "hot": [],
-      "id": "f3eec80745b112c1"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
-      "link": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Justin Drake warned that pools relying on the BN254 elliptic curve could be drained within days or weeks, though he provided no publicly verifiable proof.",
-      "time": "2026-12-31T16:59:29Z",
-      "coins": [
-        "ETH"
-      ],
-      "hot": [
-        "drained"
-      ],
-      "id": "b7b3b8e03aa87744"
-    },
-    {
-      "source": "Decrypt",
-      "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
-      "link": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
-      "summary": "In one week in December, a government warning and a vague disclosure from AI labs sent Bitcoin below $50,000. Here's what happened, what's actually at risk, and what comes next.",
-      "time": "2026-12-31T16:01:03Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "0c46e6224fa85f3a"
+      "symbol": "FARTCOINUSDT",
+      "change_pct": 14.42,
+      "last": 0.06648
     }
   ],
-  "movers": [],
   "errors": [
     "CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests)"
   ]
