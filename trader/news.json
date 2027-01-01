@@ -1,13 +1,11 @@
 {
-  "created": "2026-12-31T22:51:34Z",
+  "created": "2027-01-01T03:24:50Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "RIVER",
-    "XRP",
-    "KORU",
-    "TQQQ"
+    "ONDO",
+    "SPX500"
   ],
   "items": [
     {
@@ -85,27 +83,9 @@
       ],
       "hot": [],
       "id": "0c46e6224fa85f3a"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-      "time": "2026-12-31T14:10:18Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "043a2bf5f6f78168"
     }
   ],
-  "movers": [
-    {
-      "symbol": "RIVERUSDT",
-      "change_pct": -14.93,
-      "last": 1.2
-    }
-  ],
+  "movers": [],
   "errors": [
     "CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests)"
   ]
