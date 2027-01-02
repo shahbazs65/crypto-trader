@@ -692,7 +692,45 @@
       "mode": "paper",
       "reason": "stop",
       "id": "ONDOUSDT-62"
+    },
+    {
+      "time": "2027-01-02T07:07:24Z",
+      "day": "2027-01-02",
+      "kind": "approved",
+      "fp": "mexc|futures|ZECUSDT|BUY|LIMIT|0.06|904.15|888.5|935.45|3.0",
+      "symbol": "ZECUSDT",
+      "reply": "AUTO PAPER (no real money)"
+    },
+    {
+      "time": "2027-01-02T07:07:24Z",
+      "day": "2027-01-02",
+      "kind": "opened",
+      "fp": "mexc|futures|ZECUSDT|BUY|LIMIT|0.06|904.15|888.5|935.45|3.0",
+      "symbol": "ZECUSDT",
+      "side": "long",
+      "qty": 0.06,
+      "price": 904.73,
+      "mode": "paper"
     }
   ],
-  "positions": []
+  "positions": [
+    {
+      "id": "ZECUSDT-65",
+      "symbol": "ZECUSDT",
+      "exchange": "mexc",
+      "market": "futures",
+      "side": "long",
+      "qty": 0.06,
+      "entry": 904.73,
+      "stop": 888.5,
+      "target": 935.45,
+      "leverage": 3.0,
+      "fee_pct": 0.02,
+      "mode": "paper",
+      "opened": "2027-01-02T07:07:24Z",
+      "opened_ms": 1798873644489,
+      "fp": "mexc|futures|ZECUSDT|BUY|LIMIT|0.06|904.15|888.5|935.45|3.0",
+      "auto": true
+    }
+  ]
 }
