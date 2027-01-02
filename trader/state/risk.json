@@ -8,6 +8,15 @@
       "symbol": "ZECUSDT",
       "fails": [],
       "source": "autopilot"
+    },
+    {
+      "day": "2027-01-02",
+      "time": "2027-01-02T14:26:16Z",
+      "fingerprint": "mexc|futures|SOXLUSDT|SELL|LIMIT|2.91|30.91|31.2|30.32|3.0",
+      "verdict": "PASS",
+      "symbol": "SOXLUSDT",
+      "fails": [],
+      "source": "autopilot"
     }
   ]
 }

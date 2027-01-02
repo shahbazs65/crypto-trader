@@ -1,40 +1,52 @@
 {
-  "created": "2027-01-02T07:07:24Z",
+  "created": "2027-01-02T14:26:17Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "ZEC",
-    "ENA",
-    "QNT",
-    "KORU"
+    "SOXL",
+    "DOGE",
+    "SUI"
   ],
-  "items": [],
+  "items": [
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "time": "2027-01-02T13:53:00Z",
+      "coins": [
+        "BTC"
+      ],
+      "hot": [],
+      "id": "043a2bf5f6f78168"
+    }
+  ],
   "movers": [
     {
       "symbol": "ETHUSDT",
-      "change_pct": -5.62,
-      "last": 1525.22
+      "change_pct": -6.38,
+      "last": 1512.91
     },
     {
       "symbol": "SOLUSDT",
-      "change_pct": -5.11,
-      "last": 57.45
+      "change_pct": -5.49,
+      "last": 57.22
     },
     {
-      "symbol": "ZECUSDT",
-      "change_pct": -11.6,
-      "last": 904.73
+      "symbol": "SOXLUSDT",
+      "change_pct": -8.16,
+      "last": 30.91
     },
     {
-      "symbol": "ENAUSDT",
-      "change_pct": -7.59,
-      "last": 0.11579
+      "symbol": "DOGEUSDT",
+      "change_pct": -5.88,
+      "last": 0.0435
     },
     {
-      "symbol": "KORUUSDT",
-      "change_pct": -7.58,
-      "last": 5.382
+      "symbol": "SUIUSDT",
+      "change_pct": -7.67,
+      "last": 0.5181
     }
   ],
   "errors": [

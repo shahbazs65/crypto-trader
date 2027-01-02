@@ -711,25 +711,58 @@
       "qty": 0.06,
       "price": 904.73,
       "mode": "paper"
+    },
+    {
+      "time": "2027-01-02T14:25:55Z",
+      "day": "2027-01-02",
+      "kind": "closed",
+      "symbol": "ZECUSDT",
+      "side": "long",
+      "qty": 0.06,
+      "entry": 904.73,
+      "price": 888.5,
+      "pnl_usdt": -0.9953,
+      "mode": "paper",
+      "reason": "stop",
+      "id": "ZECUSDT-65"
+    },
+    {
+      "time": "2027-01-02T14:26:16Z",
+      "day": "2027-01-02",
+      "kind": "approved",
+      "fp": "mexc|futures|SOXLUSDT|SELL|LIMIT|2.91|30.91|31.2|30.32|3.0",
+      "symbol": "SOXLUSDT",
+      "reply": "AUTO PAPER (no real money)"
+    },
+    {
+      "time": "2027-01-02T14:26:16Z",
+      "day": "2027-01-02",
+      "kind": "opened",
+      "fp": "mexc|futures|SOXLUSDT|SELL|LIMIT|2.91|30.91|31.2|30.32|3.0",
+      "symbol": "SOXLUSDT",
+      "side": "short",
+      "qty": 2.91,
+      "price": 30.91,
+      "mode": "paper"
     }
   ],
   "positions": [
     {
-      "id": "ZECUSDT-65",
-      "symbol": "ZECUSDT",
+      "id": "SOXLUSDT-68",
+      "symbol": "SOXLUSDT",
       "exchange": "mexc",
       "market": "futures",
-      "side": "long",
-      "qty": 0.06,
-      "entry": 904.73,
-      "stop": 888.5,
-      "target": 935.45,
+      "side": "short",
+      "qty": 2.91,
+      "entry": 30.91,
+      "stop": 31.2,
+      "target": 30.32,
       "leverage": 3.0,
       "fee_pct": 0.02,
       "mode": "paper",
-      "opened": "2027-01-02T07:07:24Z",
-      "opened_ms": 1798873644489,
-      "fp": "mexc|futures|ZECUSDT|BUY|LIMIT|0.06|904.15|888.5|935.45|3.0",
+      "opened": "2027-01-02T14:26:16Z",
+      "opened_ms": 1798899976841,
+      "fp": "mexc|futures|SOXLUSDT|SELL|LIMIT|2.91|30.91|31.2|30.32|3.0",
       "auto": true
     }
   ]
