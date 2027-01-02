@@ -744,26 +744,21 @@
       "qty": 2.91,
       "price": 30.91,
       "mode": "paper"
-    }
-  ],
-  "positions": [
+    },
     {
-      "id": "SOXLUSDT-68",
+      "time": "2027-01-02T19:33:54Z",
+      "day": "2027-01-02",
+      "kind": "closed",
       "symbol": "SOXLUSDT",
-      "exchange": "mexc",
-      "market": "futures",
       "side": "short",
       "qty": 2.91,
       "entry": 30.91,
-      "stop": 31.2,
-      "target": 30.32,
-      "leverage": 3.0,
-      "fee_pct": 0.02,
+      "price": 30.32,
+      "pnl_usdt": 1.6813,
       "mode": "paper",
-      "opened": "2027-01-02T14:26:16Z",
-      "opened_ms": 1798899976841,
-      "fp": "mexc|futures|SOXLUSDT|SELL|LIMIT|2.91|30.91|31.2|30.32|3.0",
-      "auto": true
+      "reason": "target",
+      "id": "SOXLUSDT-68"
     }
-  ]
+  ],
+  "positions": []
 }

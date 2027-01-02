@@ -1,14 +1,41 @@
 {
-  "created": "2027-01-02T14:26:17Z",
+  "created": "2027-01-02T19:34:19Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "SOXL",
-    "DOGE",
-    "SUI"
+    "HYPE",
+    "AAVE",
+    "QNT"
   ],
   "items": [
+    {
+      "source": "Cointelegraph",
+      "title": "AI meets crypto in 2027: Beyond the hype, where is the demand?",
+      "link": "https://cointelegraph.com/magazine/ai-crypto-2027-what-works-beyond-hype?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "Trading and stablecoin payments are emerging as practical uses for AI and crypto, but wider adoption will depend on demand, security and accountability.",
+      "time": "2027-01-02T18:00:00Z",
+      "coins": [
+        "HYPE"
+      ],
+      "hot": [],
+      "id": "1e080bf0f5b28d52"
+    },
+    {
+      "source": "Decrypt",
+      "title": "Post-Quantum Crypto 101: What Every Holder Should Know Heading Into 2027",
+      "link": "https://decrypt.co/385851/post-quantum-crypto-101-what-every-holder-should-know-2027",
+      "summary": "Exchanges are migrating wallets, Ethereum is planning a quantum-focused upgrade, and Bitcoin developers owe the community proposals by the end of January. Here's what's actually at risk, what's being done, and what holders can do now.",
+      "time": "2027-01-02T16:01:04Z",
+      "coins": [
+        "BTC",
+        "ETH"
+      ],
+      "hot": [
+        "upgrade"
+      ],
+      "id": "5aefec83d9ef0fca"
+    },
     {
       "source": "Cointelegraph",
       "title": "Here’s what happened in crypto today",
@@ -22,33 +49,7 @@
       "id": "043a2bf5f6f78168"
     }
   ],
-  "movers": [
-    {
-      "symbol": "ETHUSDT",
-      "change_pct": -6.38,
-      "last": 1512.91
-    },
-    {
-      "symbol": "SOLUSDT",
-      "change_pct": -5.49,
-      "last": 57.22
-    },
-    {
-      "symbol": "SOXLUSDT",
-      "change_pct": -8.16,
-      "last": 30.91
-    },
-    {
-      "symbol": "DOGEUSDT",
-      "change_pct": -5.88,
-      "last": 0.0435
-    },
-    {
-      "symbol": "SUIUSDT",
-      "change_pct": -7.67,
-      "last": 0.5181
-    }
-  ],
+  "movers": [],
   "errors": [
     "CoinDesk: Could not read https://www.coindesk.com/arc/outboundfeeds/rss/ (HTTP Error 429: Too Many Requests)"
   ]

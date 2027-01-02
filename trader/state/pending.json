@@ -1,3 +1,38 @@
 {
-  "orders": []
+  "orders": [
+    {
+      "symbol": "HYPEUSDT",
+      "side": "long",
+      "trigger": 70.6,
+      "plan": {
+        "side": "long",
+        "entry": 70.6,
+        "stop": 69.849,
+        "target": 72.101,
+        "risk_pct": 1.063,
+        "reward_pct": 2.127,
+        "reward_risk": 2.0,
+        "reward_risk_after_fees": 1.89,
+        "breakeven_winrate_pct": 34.6,
+        "fee_pct_per_side": 0.02,
+        "atr": 0.5004467316785103,
+        "leverage": 3.0,
+        "liquidation_est": 47.41966666666667,
+        "liq_distance_pct": 32.83,
+        "stop_to_liq_ratio": 30.88,
+        "symbol": "HYPEUSDT",
+        "exchange": "mexc",
+        "market": "futures",
+        "interval": "15m",
+        "stop_rule": "atr:1.5",
+        "target_rule": "r:2",
+        "created": "2027-01-02T19:34:14Z",
+        "warnings": []
+      },
+      "verdict": "SLIGHT EDGE",
+      "win_pct": 33.6,
+      "created": "2027-01-02T19:34:19Z",
+      "expires_ms": 1798932834817
+    }
+  ]
 }
