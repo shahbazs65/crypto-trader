@@ -1,13 +1,12 @@
 {
-  "created": "2027-01-01T19:01:43Z",
+  "created": "2027-01-02T00:40:37Z",
   "coins": [
     "BTC",
     "ETH",
     "SOL",
-    "ENA",
-    "WLD",
-    "QNT",
-    "ANTHROPIC"
+    "AVAX",
+    "SOXL",
+    "STRK"
   ],
   "items": [
     {
@@ -83,25 +82,28 @@
       ],
       "hot": [],
       "id": "043a2bf5f6f78168"
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
-      "link": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "Bitcoin fell below $50,000 just hours before the end of 2026, closing the year down 43.6% after losing 17.2% in December alone.",
-      "time": "2027-01-01T12:20:41Z",
-      "coins": [
-        "BTC"
-      ],
-      "hot": [],
-      "id": "b54799fe25a88e48"
     }
   ],
   "movers": [
     {
-      "symbol": "QNTUSDT",
-      "change_pct": 5.11,
-      "last": 123.18
+      "symbol": "ETHUSDT",
+      "change_pct": -5.38,
+      "last": 1529.07
+    },
+    {
+      "symbol": "SOLUSDT",
+      "change_pct": -5.26,
+      "last": 57.36
+    },
+    {
+      "symbol": "AVAXUSDT",
+      "change_pct": -6.17,
+      "last": 5.304
+    },
+    {
+      "symbol": "STRKUSDT",
+      "change_pct": -9.66,
+      "last": 0.07191
     }
   ],
   "errors": [
